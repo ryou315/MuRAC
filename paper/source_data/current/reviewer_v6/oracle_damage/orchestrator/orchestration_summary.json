@@ -1,0 +1,215 @@
+{
+  "base_model_generation_invoked": false,
+  "code_commit": "d452d750196a4a1c4d6ffeaa96106e21c7f13d5d",
+  "completed_unit_count": 20,
+  "expected_unit_count": 20,
+  "failure_count": 0,
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "start_gate_sha256": "eaf73bab06fc468e564a3b4f9685b753e47835668c194544233af1545ca0d1b9",
+  "status": "ok",
+  "total_checkpoint_scores": 54565,
+  "total_item_units": 7000,
+  "total_trajectories": 14000,
+  "units": [
+    {
+      "checkpoint_score_count": 1514,
+      "item_count": 200,
+      "operating_point_count": 2782,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/deepseek-r1-distill-llama-8b/seed-20260804/oracle_damage_report.json",
+      "report_sha256": "a93a24fccf44f7fc482729aa1a2738c2cc60fd0d1600079adcd159ef376c933d",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--deepseek-r1-distill-llama-8b--seed-20260804"
+    },
+    {
+      "checkpoint_score_count": 1514,
+      "item_count": 200,
+      "operating_point_count": 3358,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/deepseek-r1-distill-llama-8b/seed-20260811/oracle_damage_report.json",
+      "report_sha256": "b1324d98df87aa8f746d7ff5f5c0bd26fcde4708f803b4ceb3d2d5a69914347f",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--deepseek-r1-distill-llama-8b--seed-20260811"
+    },
+    {
+      "checkpoint_score_count": 1514,
+      "item_count": 200,
+      "operating_point_count": 2884,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/deepseek-r1-distill-llama-8b/seed-20260818/oracle_damage_report.json",
+      "report_sha256": "83109654c8c83e3fe47c0df9e770cdc9a03d3a46c5796c8e81df1c0a4c43fd19",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--deepseek-r1-distill-llama-8b--seed-20260818"
+    },
+    {
+      "checkpoint_score_count": 1514,
+      "item_count": 200,
+      "operating_point_count": 2636,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/deepseek-r1-distill-llama-8b/seed-20260825/oracle_damage_report.json",
+      "report_sha256": "797899a7fd7b66ecfdc98a7aea02de79f014d0bc92897793729d076dcec1b00e",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--deepseek-r1-distill-llama-8b--seed-20260825"
+    },
+    {
+      "checkpoint_score_count": 1514,
+      "item_count": 200,
+      "operating_point_count": 2649,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/deepseek-r1-distill-llama-8b/seed-20260901/oracle_damage_report.json",
+      "report_sha256": "b19ef951afbae4858b478c5b25e490f82d8eb473cb42790c98184d5c06c835d4",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--deepseek-r1-distill-llama-8b--seed-20260901"
+    },
+    {
+      "checkpoint_score_count": 1600,
+      "item_count": 200,
+      "operating_point_count": 4356,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/qwen3-8b/seed-20260804/oracle_damage_report.json",
+      "report_sha256": "1f19510404a93a76670c85c764c1144ffa97729880faa2179cf9e5da458bde26",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--qwen3-8b--seed-20260804"
+    },
+    {
+      "checkpoint_score_count": 1600,
+      "item_count": 200,
+      "operating_point_count": 4551,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/qwen3-8b/seed-20260811/oracle_damage_report.json",
+      "report_sha256": "322db4239886b36ae49a983f7b0b5cdef099704c8510cceb96fa944d48a45d7a",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--qwen3-8b--seed-20260811"
+    },
+    {
+      "checkpoint_score_count": 1600,
+      "item_count": 200,
+      "operating_point_count": 4313,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/qwen3-8b/seed-20260818/oracle_damage_report.json",
+      "report_sha256": "77dd632b0c8b20cbddc6a97d135dd71f33b97fffce72c15a041a475877a8831b",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--qwen3-8b--seed-20260818"
+    },
+    {
+      "checkpoint_score_count": 1600,
+      "item_count": 200,
+      "operating_point_count": 4718,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/qwen3-8b/seed-20260825/oracle_damage_report.json",
+      "report_sha256": "e05bff64562afb617fe692e54994190143a7a9a8a5c9adfe10fde4182017e397",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--qwen3-8b--seed-20260825"
+    },
+    {
+      "checkpoint_score_count": 1600,
+      "item_count": 200,
+      "operating_point_count": 4258,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/confirmation_corrected/qwen3-8b/seed-20260901/oracle_damage_report.json",
+      "report_sha256": "bf7849782f59892dd8f6e8bd2d3950e82d446b579b16677951d7923c5d5a12b0",
+      "status": "ok",
+      "trajectory_count": 400,
+      "unit": "confirmation_corrected--qwen3-8b--seed-20260901"
+    },
+    {
+      "checkpoint_score_count": 3799,
+      "item_count": 500,
+      "operating_point_count": 6899,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/deepseek-r1-distill-llama-8b/seed-20260804/oracle_damage_report.json",
+      "report_sha256": "41f7140662aa1418817daf2b4ed9c1412b15d3de365c9ff2e060a39d2f4a8211",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--deepseek-r1-distill-llama-8b--seed-20260804"
+    },
+    {
+      "checkpoint_score_count": 3799,
+      "item_count": 500,
+      "operating_point_count": 8514,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/deepseek-r1-distill-llama-8b/seed-20260811/oracle_damage_report.json",
+      "report_sha256": "6015402377290c7f79e1f3e81af68304525d0255a283eb8a1335330f571efdcb",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--deepseek-r1-distill-llama-8b--seed-20260811"
+    },
+    {
+      "checkpoint_score_count": 3799,
+      "item_count": 500,
+      "operating_point_count": 7271,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/deepseek-r1-distill-llama-8b/seed-20260818/oracle_damage_report.json",
+      "report_sha256": "97e3a71395003b00fa00dafdc7907815ba21d25fdfb0ebd42aed28dfdd3a627b",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--deepseek-r1-distill-llama-8b--seed-20260818"
+    },
+    {
+      "checkpoint_score_count": 3799,
+      "item_count": 500,
+      "operating_point_count": 6611,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/deepseek-r1-distill-llama-8b/seed-20260825/oracle_damage_report.json",
+      "report_sha256": "74360af8bc6fc98c4d0e3eb6d77dc9c23d81e0a605afda5324aabb5f35b87f49",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--deepseek-r1-distill-llama-8b--seed-20260825"
+    },
+    {
+      "checkpoint_score_count": 3799,
+      "item_count": 500,
+      "operating_point_count": 6668,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/deepseek-r1-distill-llama-8b/seed-20260901/oracle_damage_report.json",
+      "report_sha256": "45ce439edb64171e123a0db205158c3b7fe04ad0578da21562451de1ff17f27d",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--deepseek-r1-distill-llama-8b--seed-20260901"
+    },
+    {
+      "checkpoint_score_count": 4000,
+      "item_count": 500,
+      "operating_point_count": 10754,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/qwen3-8b/seed-20260804/oracle_damage_report.json",
+      "report_sha256": "aeff8f2a95090f49dcf9754f91b4242f273bf5b6b0c4e6037efd4c865e78c5de",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--qwen3-8b--seed-20260804"
+    },
+    {
+      "checkpoint_score_count": 4000,
+      "item_count": 500,
+      "operating_point_count": 11417,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/qwen3-8b/seed-20260811/oracle_damage_report.json",
+      "report_sha256": "6ce9d704126350fe46b0d9696ed6dd2978028e07d3e6d836497742e7542ca7a7",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--qwen3-8b--seed-20260811"
+    },
+    {
+      "checkpoint_score_count": 4000,
+      "item_count": 500,
+      "operating_point_count": 10709,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/qwen3-8b/seed-20260818/oracle_damage_report.json",
+      "report_sha256": "1af47ca7d9e4d63fa09fdae0559f231a934139b0b3157ffeb76a8ec1ad69d06d",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--qwen3-8b--seed-20260818"
+    },
+    {
+      "checkpoint_score_count": 4000,
+      "item_count": 500,
+      "operating_point_count": 11727,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/qwen3-8b/seed-20260825/oracle_damage_report.json",
+      "report_sha256": "82edf28cfb4a66b7e0242a951cd55eb98ee979a4eba8a05a18addf6a6b21d2d6",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--qwen3-8b--seed-20260825"
+    },
+    {
+      "checkpoint_score_count": 4000,
+      "item_count": 500,
+      "operating_point_count": 10658,
+      "report": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage/math500/qwen3-8b/seed-20260901/oracle_damage_report.json",
+      "report_sha256": "c3580bec23827413e076d4288ffff747d832eeccf8d7b8cbb83db171ef2483c8",
+      "status": "ok",
+      "trajectory_count": 1000,
+      "unit": "math500--qwen3-8b--seed-20260901"
+    }
+  ]
+}

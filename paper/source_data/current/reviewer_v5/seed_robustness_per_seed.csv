@@ -1,0 +1,201 @@
+model,method,training_seed,metric,estimate,lower,upper
+qwen3-8b,damage-enabled controller,20260804,accuracy,0.35,0.311,0.39
+qwen3-8b,damage-enabled controller,20260804,total_tokens,445.819,436.631225,454.65094999999997
+qwen3-8b,damage-enabled controller,20260804,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,damage-enabled controller,20260804,premature_stop_error_rate,0.21,0.181,0.24
+qwen3-8b,damage-enabled controller,20260804,prevented_full_budget_damage_rate,0.024,0.014,0.035
+qwen3-8b,damage-enabled controller,20260811,accuracy,0.305,0.266975,0.342
+qwen3-8b,damage-enabled controller,20260811,total_tokens,370.73,362.47790000000003,379.22395
+qwen3-8b,damage-enabled controller,20260811,negative_flip_incident_rate,0.027,0.016,0.04
+qwen3-8b,damage-enabled controller,20260811,premature_stop_error_rate,0.251,0.219,0.284
+qwen3-8b,damage-enabled controller,20260811,prevented_full_budget_damage_rate,0.02,0.011,0.03
+qwen3-8b,damage-enabled controller,20260818,accuracy,0.36,0.321,0.4
+qwen3-8b,damage-enabled controller,20260818,total_tokens,466.822,458.6605,474.584575
+qwen3-8b,damage-enabled controller,20260818,negative_flip_incident_rate,0.027,0.016,0.039
+qwen3-8b,damage-enabled controller,20260818,premature_stop_error_rate,0.2,0.171,0.229
+qwen3-8b,damage-enabled controller,20260818,prevented_full_budget_damage_rate,0.024,0.014,0.035
+qwen3-8b,damage-enabled controller,20260825,accuracy,0.391,0.35,0.433
+qwen3-8b,damage-enabled controller,20260825,total_tokens,512.886,509.66845,515.859075
+qwen3-8b,damage-enabled controller,20260825,negative_flip_incident_rate,0.029,0.018,0.041
+qwen3-8b,damage-enabled controller,20260825,premature_stop_error_rate,0.173,0.145,0.201
+qwen3-8b,damage-enabled controller,20260825,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,damage-enabled controller,20260901,accuracy,0.403,0.363,0.445
+qwen3-8b,damage-enabled controller,20260901,total_tokens,547.671,534.993325,562.1394250000001
+qwen3-8b,damage-enabled controller,20260901,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,damage-enabled controller,20260901,premature_stop_error_rate,0.16,0.134,0.187
+qwen3-8b,damage-enabled controller,20260901,prevented_full_budget_damage_rate,0.027,0.016,0.039
+qwen3-8b,damage-disabled controller,20260804,accuracy,0.364,0.326,0.404
+qwen3-8b,damage-disabled controller,20260804,total_tokens,488.463,471.00825000000003,505.94440000000003
+qwen3-8b,damage-disabled controller,20260804,negative_flip_incident_rate,0.029,0.018,0.042
+qwen3-8b,damage-disabled controller,20260804,premature_stop_error_rate,0.199,0.17097500000000002,0.228
+qwen3-8b,damage-disabled controller,20260804,prevented_full_budget_damage_rate,0.027,0.016,0.039
+qwen3-8b,damage-disabled controller,20260811,accuracy,0.379,0.339,0.419
+qwen3-8b,damage-disabled controller,20260811,total_tokens,501.911,496.066925,507.54815
+qwen3-8b,damage-disabled controller,20260811,negative_flip_incident_rate,0.03,0.018,0.042
+qwen3-8b,damage-disabled controller,20260811,premature_stop_error_rate,0.185,0.157,0.213
+qwen3-8b,damage-disabled controller,20260811,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,damage-disabled controller,20260818,accuracy,0.423,0.384,0.464
+qwen3-8b,damage-disabled controller,20260818,total_tokens,629.499,609.6627,648.921675
+qwen3-8b,damage-disabled controller,20260818,negative_flip_incident_rate,0.029,0.018,0.042
+qwen3-8b,damage-disabled controller,20260818,premature_stop_error_rate,0.135,0.111,0.16
+qwen3-8b,damage-disabled controller,20260818,prevented_full_budget_damage_rate,0.022,0.013,0.032
+qwen3-8b,damage-disabled controller,20260825,accuracy,0.28,0.244,0.318
+qwen3-8b,damage-disabled controller,20260825,total_tokens,311.289,302.827725,320.59077499999995
+qwen3-8b,damage-disabled controller,20260825,negative_flip_incident_rate,0.028,0.016,0.042
+qwen3-8b,damage-disabled controller,20260825,premature_stop_error_rate,0.277,0.243,0.3100249999999999
+qwen3-8b,damage-disabled controller,20260825,prevented_full_budget_damage_rate,0.021,0.011,0.032
+qwen3-8b,damage-disabled controller,20260901,accuracy,0.382,0.344,0.421
+qwen3-8b,damage-disabled controller,20260901,total_tokens,505.27,489.776475,521.2100250000001
+qwen3-8b,damage-disabled controller,20260901,negative_flip_incident_rate,0.025,0.014,0.037
+qwen3-8b,damage-disabled controller,20260901,premature_stop_error_rate,0.179,0.152,0.206
+qwen3-8b,damage-disabled controller,20260901,prevented_full_budget_damage_rate,0.025,0.015,0.037
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260804,accuracy,0.397,0.356,0.438
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260804,total_tokens,524.998,519.16785,531.3000499999999
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260804,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260804,premature_stop_error_rate,0.167,0.14,0.194
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260804,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260811,accuracy,0.393,0.351975,0.435
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260811,total_tokens,517.507,516.807925,518.078075
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260811,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260811,premature_stop_error_rate,0.171,0.143,0.19802499999999987
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260811,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260818,accuracy,0.393,0.351975,0.435
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260818,total_tokens,517.818,516.9438,518.730075
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260818,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260818,premature_stop_error_rate,0.171,0.143,0.19802499999999987
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260818,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260825,accuracy,0.4,0.358,0.442
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260825,total_tokens,550.491,541.8588500000001,559.404425
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260825,negative_flip_incident_rate,0.029,0.018,0.042
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260825,premature_stop_error_rate,0.163,0.137,0.19
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260825,prevented_full_budget_damage_rate,0.027,0.016,0.039
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260901,accuracy,0.394,0.353975,0.4350249999999999
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260901,total_tokens,529.541,524.816475,535.0239750000001
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260901,negative_flip_incident_rate,0.028,0.017,0.04
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260901,premature_stop_error_rate,0.17,0.142,0.197
+qwen3-8b,future-reward forecaster (common-framework adaptation),20260901,prevented_full_budget_damage_rate,0.028,0.017,0.04
+qwen3-8b,current-correctness probe,20260804,accuracy,0.368,0.331,0.406
+qwen3-8b,current-correctness probe,20260804,total_tokens,523.129,497.48825,546.29415
+qwen3-8b,current-correctness probe,20260804,negative_flip_incident_rate,0.021,0.011,0.032
+qwen3-8b,current-correctness probe,20260804,premature_stop_error_rate,0.185,0.157,0.21202499999999985
+qwen3-8b,current-correctness probe,20260804,prevented_full_budget_damage_rate,0.017,0.009,0.027
+qwen3-8b,current-correctness probe,20260811,accuracy,0.368,0.331,0.406
+qwen3-8b,current-correctness probe,20260811,total_tokens,523.129,497.48825,546.29415
+qwen3-8b,current-correctness probe,20260811,negative_flip_incident_rate,0.021,0.011,0.032
+qwen3-8b,current-correctness probe,20260811,premature_stop_error_rate,0.185,0.157,0.21202499999999985
+qwen3-8b,current-correctness probe,20260811,prevented_full_budget_damage_rate,0.017,0.009,0.027
+qwen3-8b,current-correctness probe,20260818,accuracy,0.368,0.331,0.406
+qwen3-8b,current-correctness probe,20260818,total_tokens,523.129,497.48825,546.29415
+qwen3-8b,current-correctness probe,20260818,negative_flip_incident_rate,0.021,0.011,0.032
+qwen3-8b,current-correctness probe,20260818,premature_stop_error_rate,0.185,0.157,0.21202499999999985
+qwen3-8b,current-correctness probe,20260818,prevented_full_budget_damage_rate,0.017,0.009,0.027
+qwen3-8b,current-correctness probe,20260825,accuracy,0.368,0.331,0.406
+qwen3-8b,current-correctness probe,20260825,total_tokens,523.129,497.48825,546.29415
+qwen3-8b,current-correctness probe,20260825,negative_flip_incident_rate,0.021,0.011,0.032
+qwen3-8b,current-correctness probe,20260825,premature_stop_error_rate,0.185,0.157,0.21202499999999985
+qwen3-8b,current-correctness probe,20260825,prevented_full_budget_damage_rate,0.017,0.009,0.027
+qwen3-8b,current-correctness probe,20260901,accuracy,0.368,0.331,0.406
+qwen3-8b,current-correctness probe,20260901,total_tokens,523.129,497.48825,546.29415
+qwen3-8b,current-correctness probe,20260901,negative_flip_incident_rate,0.021,0.011,0.032
+qwen3-8b,current-correctness probe,20260901,premature_stop_error_rate,0.185,0.157,0.21202499999999985
+qwen3-8b,current-correctness probe,20260901,prevented_full_budget_damage_rate,0.017,0.009,0.027
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260804,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260804,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260804,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260804,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260804,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260811,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260811,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260811,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260811,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260811,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260818,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260818,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260818,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260818,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260818,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260825,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260825,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260825,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260825,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260825,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260901,accuracy,0.387,0.348975,0.429
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260901,total_tokens,608.983,594.276875,623.493875
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260901,negative_flip_incident_rate,0.027,0.017,0.039
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260901,premature_stop_error_rate,0.1,0.08,0.123
+deepseek-r1-distill-llama-8b,damage-enabled controller,20260901,prevented_full_budget_damage_rate,0.014,0.007,0.023
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260804,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260804,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260804,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260804,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260804,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260811,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260811,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260811,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260811,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260811,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260818,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260818,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260818,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260818,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260818,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260825,accuracy,0.471,0.432,0.514
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260825,total_tokens,854.438,832.230325,875.90865
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260825,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260825,premature_stop_error_rate,0.002,0.0,0.005
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260825,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260901,accuracy,0.473,0.434,0.516
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260901,total_tokens,857.204,835.08235,878.6318249999999
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260901,negative_flip_incident_rate,0.037,0.025,0.051
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260901,premature_stop_error_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,damage-disabled controller,20260901,prevented_full_budget_damage_rate,0.0,0.0,0.0
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260804,accuracy,0.36,0.322,0.402
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260804,total_tokens,551.353,543.489925,559.74135
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260804,negative_flip_incident_rate,0.026,0.015,0.038
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260804,premature_stop_error_rate,0.13,0.107,0.155
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260804,prevented_full_budget_damage_rate,0.017,0.009,0.026
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260811,accuracy,0.342,0.305975,0.383
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260811,total_tokens,531.844,525.168725,538.62695
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260811,negative_flip_incident_rate,0.026,0.015,0.038
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260811,premature_stop_error_rate,0.149,0.125,0.175
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260811,prevented_full_budget_damage_rate,0.018,0.01,0.028
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260818,accuracy,0.346,0.309,0.386
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260818,total_tokens,537.845,531.4498500000001,544.088475
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260818,negative_flip_incident_rate,0.027,0.016,0.039
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260818,premature_stop_error_rate,0.144,0.12,0.16902499999999987
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260818,prevented_full_budget_damage_rate,0.017,0.009,0.026
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260825,accuracy,0.349,0.312,0.39
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260825,total_tokens,541.631,534.658775,548.22325
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260825,negative_flip_incident_rate,0.027,0.016,0.039
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260825,premature_stop_error_rate,0.141,0.118,0.166
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260825,prevented_full_budget_damage_rate,0.017,0.009,0.026
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260901,accuracy,0.349,0.312,0.39
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260901,total_tokens,539.584,533.1449749999999,546.18605
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260901,negative_flip_incident_rate,0.027,0.016,0.039
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260901,premature_stop_error_rate,0.141,0.117,0.166
+deepseek-r1-distill-llama-8b,future-reward forecaster (common-framework adaptation),20260901,prevented_full_budget_damage_rate,0.017,0.009,0.026
+deepseek-r1-distill-llama-8b,current-correctness probe,20260804,accuracy,0.336,0.3,0.374
+deepseek-r1-distill-llama-8b,current-correctness probe,20260804,total_tokens,587.177,564.6176750000001,610.376225
+deepseek-r1-distill-llama-8b,current-correctness probe,20260804,negative_flip_incident_rate,0.025,0.015,0.036
+deepseek-r1-distill-llama-8b,current-correctness probe,20260804,premature_stop_error_rate,0.148,0.125,0.172
+deepseek-r1-distill-llama-8b,current-correctness probe,20260804,prevented_full_budget_damage_rate,0.011,0.005,0.018
+deepseek-r1-distill-llama-8b,current-correctness probe,20260811,accuracy,0.336,0.3,0.374
+deepseek-r1-distill-llama-8b,current-correctness probe,20260811,total_tokens,587.177,564.6176750000001,610.376225
+deepseek-r1-distill-llama-8b,current-correctness probe,20260811,negative_flip_incident_rate,0.025,0.015,0.036
+deepseek-r1-distill-llama-8b,current-correctness probe,20260811,premature_stop_error_rate,0.148,0.125,0.172
+deepseek-r1-distill-llama-8b,current-correctness probe,20260811,prevented_full_budget_damage_rate,0.011,0.005,0.018
+deepseek-r1-distill-llama-8b,current-correctness probe,20260818,accuracy,0.336,0.3,0.374
+deepseek-r1-distill-llama-8b,current-correctness probe,20260818,total_tokens,587.177,564.6176750000001,610.376225
+deepseek-r1-distill-llama-8b,current-correctness probe,20260818,negative_flip_incident_rate,0.025,0.015,0.036
+deepseek-r1-distill-llama-8b,current-correctness probe,20260818,premature_stop_error_rate,0.148,0.125,0.172
+deepseek-r1-distill-llama-8b,current-correctness probe,20260818,prevented_full_budget_damage_rate,0.011,0.005,0.018
+deepseek-r1-distill-llama-8b,current-correctness probe,20260825,accuracy,0.336,0.3,0.374
+deepseek-r1-distill-llama-8b,current-correctness probe,20260825,total_tokens,587.177,564.6176750000001,610.376225
+deepseek-r1-distill-llama-8b,current-correctness probe,20260825,negative_flip_incident_rate,0.025,0.015,0.036
+deepseek-r1-distill-llama-8b,current-correctness probe,20260825,premature_stop_error_rate,0.148,0.125,0.172
+deepseek-r1-distill-llama-8b,current-correctness probe,20260825,prevented_full_budget_damage_rate,0.011,0.005,0.018
+deepseek-r1-distill-llama-8b,current-correctness probe,20260901,accuracy,0.336,0.3,0.374
+deepseek-r1-distill-llama-8b,current-correctness probe,20260901,total_tokens,587.177,564.6176750000001,610.376225
+deepseek-r1-distill-llama-8b,current-correctness probe,20260901,negative_flip_incident_rate,0.025,0.015,0.036
+deepseek-r1-distill-llama-8b,current-correctness probe,20260901,premature_stop_error_rate,0.148,0.125,0.172
+deepseek-r1-distill-llama-8b,current-correctness probe,20260901,prevented_full_budget_damage_rate,0.011,0.005,0.018

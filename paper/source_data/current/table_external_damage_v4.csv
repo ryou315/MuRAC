@@ -1,0 +1,9 @@
+model,stop_margin,damage_head,damage_penalty,method,accuracy,accuracy_ci95_low,accuracy_ci95_high,mean_total_tokens,tokens_ci95_low,tokens_ci95_high,negative_flip_rate,negative_flip_ci95_low,negative_flip_ci95_high,premature_stop_rate,premature_stop_ci95_low,premature_stop_ci95_high,item_count,trajectory_count,bootstrap_seed,interval_method
+Qwen3-8B,0.0,on,on,murac-open-loop-v4,0.350,0.311,0.390,445.819,436.631,454.651,0.028,0.017,0.040,0.210,0.181,0.240,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+Qwen3-8B,0.0,off,on,damage-head-off,0.377,0.340,0.417,499.792,482.500,518.000,0.027,0.016,0.040,0.183,0.155,0.211,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+Qwen3-8B,0.0,on,off,damage-penalty-off,0.392,0.352,0.435,515.161,506.600,524.100,0.025,0.014,0.037,0.172,0.145,0.200,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+Qwen3-8B,0.0,off,off,damage-both-off,0.364,0.326,0.404,488.463,471.000,505.900,0.029,0.018,0.042,0.199,0.171,0.228,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+DeepSeek-R1-Distill-Llama-8B,0.5,on,on,murac-open-loop-v4,0.473,0.434,0.516,857.204,835.082,878.632,0.037,0.025,0.051,0.000,0.000,0.000,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+DeepSeek-R1-Distill-Llama-8B,0.5,off,on,damage-head-off,0.473,0.434,0.516,857.204,835.082,878.632,0.037,0.025,0.051,0.000,0.000,0.000,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+DeepSeek-R1-Distill-Llama-8B,0.5,on,off,damage-penalty-off,0.473,0.434,0.516,857.204,835.082,878.632,0.037,0.025,0.051,0.000,0.000,0.000,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"
+DeepSeek-R1-Distill-Llama-8B,0.5,off,off,damage-both-off,0.473,0.434,0.516,857.204,835.082,878.632,0.037,0.025,0.051,0.000,0.000,0.000,500,1000,20260804,"item-cluster bootstrap; seeds nested within item"

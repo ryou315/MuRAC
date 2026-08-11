@@ -1,0 +1,38 @@
+\begin{sidewaystable}[p]
+\centering
+\caption{Integrated RTX 5090 serving benchmark on the frozen 24-item systems subset. Latency is seconds/request; energy is raw board kJ/request. Four-replica throughput uses four GPUs. P95 is the empirical request percentile and can fall below the arithmetic mean for a right-skewed sample with an extreme slow request.}
+\label{tab:s-systems}
+\resizebox{\textheight}{!}{%
+\begin{tabular}{lllrrrrr}
+\toprule
+Model & Regime & Policy & Mean latency & P95 latency & Throughput & Reasoning tokens & Energy \\
+\midrule
+Qwen3-8B & Batch 1 & Damage-aware open-loop controller & 10.65 & 12.59 & 0.094 & 437.3 & 3.07 \\
+Qwen3-8B & Batch 1 & Reward-forecasting controller & 12.92 & 12.63 & 0.077 & 533.3 & 3.73 \\
+Qwen3-8B & Batch 1 & Hidden-state confidence controller & 14.62 & 24.77 & 0.068 & 602.7 & 4.22 \\
+Qwen3-8B & Batch 1 & Fixed 512 & 12.09 & 12.26 & 0.083 & 512.0 & 3.50 \\
+Qwen3-8B & Batch 1 & Fixed 1024 & 24.68 & 25.09 & 0.041 & 1023.8 & 7.15 \\
+Qwen3-8B & 4 replicas & Damage-aware open-loop controller & 10.49 & 12.54 & 0.351 & 437.3 & 2.94 \\
+Qwen3-8B & 4 replicas & Reward-forecasting controller & 12.79 & 12.56 & 0.277 & 533.3 & 3.60 \\
+Qwen3-8B & 4 replicas & Hidden-state confidence controller & 14.37 & 24.57 & 0.216 & 602.7 & 4.06 \\
+Qwen3-8B & 4 replicas & Fixed 512 & 12.00 & 12.26 & 0.330 & 512.0 & 3.34 \\
+Qwen3-8B & 4 replicas & Fixed 1024 & 24.28 & 24.67 & 0.163 & 1023.8 & 6.90 \\
+DeepSeek-R1-Distill-Llama-8B & Batch 1 & Damage-aware open-loop controller & 15.82 & 18.13 & 0.063 & 896.0 & 5.06 \\
+DeepSeek-R1-Distill-Llama-8B & Batch 1 & Reward-forecasting controller & 9.24 & 9.37 & 0.108 & 509.9 & 2.95 \\
+DeepSeek-R1-Distill-Llama-8B & Batch 1 & Hidden-state confidence controller & 15.84 & 18.15 & 0.063 & 896.0 & 5.08 \\
+DeepSeek-R1-Distill-Llama-8B & Batch 1 & Fixed 512 & 8.99 & 9.09 & 0.111 & 509.9 & 2.88 \\
+DeepSeek-R1-Distill-Llama-8B & Batch 1 & Fixed 1024 & 15.69 & 18.00 & 0.064 & 896.0 & 5.06 \\
+DeepSeek-R1-Distill-Llama-8B & 4 replicas & Damage-aware open-loop controller & 16.41 & 18.96 & 0.228 & 896.0 & 5.20 \\
+DeepSeek-R1-Distill-Llama-8B & 4 replicas & Reward-forecasting controller & 9.63 & 9.81 & 0.411 & 509.9 & 3.04 \\
+DeepSeek-R1-Distill-Llama-8B & 4 replicas & Hidden-state confidence controller & 16.44 & 18.93 & 0.228 & 896.0 & 5.26 \\
+DeepSeek-R1-Distill-Llama-8B & 4 replicas & Fixed 512 & 9.36 & 9.57 & 0.422 & 509.9 & 2.91 \\
+DeepSeek-R1-Distill-Llama-8B & 4 replicas & Fixed 1024 & 16.34 & 18.85 & 0.229 & 896.0 & 5.25 \\
+\bottomrule
+\end{tabular}%
+}
+\begin{minipage}{\textheight}
+\footnotesize Functional labels denote controlled signal-family adaptations,
+not native reproductions; the mapping to published inspirations is given in
+the main-paper Methods.
+\end{minipage}
+\end{sidewaystable}

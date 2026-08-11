@@ -1,0 +1,2272 @@
+{
+  "analysis_code_commit": "c4adbd92677fab9015a84861e836305142d1cbdf",
+  "cohort_lock_sha256": "b72331430a815851ff2787bec5721b9fdf477b76b2e36aeec27a2dff48500503",
+  "confirmation_data_code_commit": "c4adbd92677fab9015a84861e836305142d1cbdf",
+  "confirmation_replay_code_commit": "c4adbd92677fab9015a84861e836305142d1cbdf",
+  "execution_manifest_sha256": "3925ee713e732101bc0c49002a6d58f137de7d3cf5bf389b8f5c23142b5e0f3c",
+  "models": {
+    "deepseek-r1-distill-llama-8b": {
+      "existence": {
+        "harmful_continuation": {
+          "estimate": 0.125,
+          "lower": 0.09,
+          "upper": 0.165
+        },
+        "item_count": 200,
+        "repair": {
+          "estimate": 0.45,
+          "lower": 0.39,
+          "upper": 0.5125
+        },
+        "trajectory_count": 400
+      },
+      "five_seed_contrasts": {
+        "murac-full_minus_fixed-512": {
+          "accuracy": {
+            "max": 0.1775,
+            "mean": 0.16499999999999998,
+            "min": 0.115,
+            "negative_seed_count": 0,
+            "positive_seed_count": 5,
+            "sample_sd": 0.027950849718747364,
+            "zero_seed_count": 0
+          },
+          "common_evaluation_utility": {
+            "max": 0.07520703125,
+            "mean": -0.03269921875000001,
+            "min": -0.05976171875000001,
+            "negative_seed_count": 4,
+            "positive_seed_count": 1,
+            "sample_sd": 0.06032161119651688,
+            "zero_seed_count": 0
+          },
+          "negative_flip_incident_rate": {
+            "max": -0.01,
+            "mean": -0.014000000000000002,
+            "min": -0.03,
+            "negative_seed_count": 5,
+            "positive_seed_count": 0,
+            "sample_sd": 0.008944271909999158,
+            "zero_seed_count": 0
+          },
+          "premature_stop_error_rate": {
+            "max": -0.12,
+            "mean": -0.186,
+            "min": -0.2025,
+            "negative_seed_count": 5,
+            "positive_seed_count": 0,
+            "sample_sd": 0.03689512162874654,
+            "zero_seed_count": 0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": -0.005,
+            "mean": -0.021,
+            "min": -0.025,
+            "negative_seed_count": 5,
+            "positive_seed_count": 0,
+            "sample_sd": 0.00894427190999916,
+            "zero_seed_count": 0
+          },
+          "total_tokens": {
+            "max": 310.095,
+            "mean": 262.015,
+            "min": 70.135,
+            "negative_seed_count": 0,
+            "positive_seed_count": 5,
+            "sample_sd": 107.2643500889275,
+            "zero_seed_count": 0
+          }
+        },
+        "murac-full_minus_murac-damage-disabled": {
+          "accuracy": {
+            "max": 0.0,
+            "mean": -0.0125,
+            "min": -0.0625,
+            "negative_seed_count": 1,
+            "positive_seed_count": 0,
+            "sample_sd": 0.02795084971874737,
+            "zero_seed_count": 4
+          },
+          "common_evaluation_utility": {
+            "max": 0.13496875,
+            "mean": 0.026951953125,
+            "min": -0.0005527343749999998,
+            "negative_seed_count": 1,
+            "positive_seed_count": 2,
+            "sample_sd": 0.06038407958570976,
+            "zero_seed_count": 2
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.0,
+            "mean": -0.004,
+            "min": -0.02,
+            "negative_seed_count": 1,
+            "positive_seed_count": 0,
+            "sample_sd": 0.00894427190999916,
+            "zero_seed_count": 4
+          },
+          "premature_stop_error_rate": {
+            "max": 0.0825,
+            "mean": 0.0165,
+            "min": 0.0,
+            "negative_seed_count": 0,
+            "positive_seed_count": 1,
+            "sample_sd": 0.03689512162874653,
+            "zero_seed_count": 4
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.02,
+            "mean": 0.004,
+            "min": 0.0,
+            "negative_seed_count": 0,
+            "positive_seed_count": 1,
+            "sample_sd": 0.00894427190999916,
+            "zero_seed_count": 4
+          },
+          "total_tokens": {
+            "max": 0.7075,
+            "mean": -47.9385,
+            "min": -239.96,
+            "negative_seed_count": 2,
+            "positive_seed_count": 1,
+            "sample_sd": 107.34406928773475,
+            "zero_seed_count": 2
+          }
+        }
+      },
+      "five_seed_methods": {
+        "fixed-512": {
+          "accuracy": {
+            "max": 0.31,
+            "mean": 0.31,
+            "min": 0.31,
+            "sample_sd": 0.0
+          },
+          "common_evaluation_utility": {
+            "max": -0.12397460937500003,
+            "mean": -0.12397460937500002,
+            "min": -0.12397460937500003,
+            "sample_sd": 0.0
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.055,
+            "mean": 0.05500000000000001,
+            "min": 0.055,
+            "sample_sd": 0.0
+          },
+          "premature_stop_error_rate": {
+            "max": 0.2025,
+            "mean": 0.20250000000000004,
+            "min": 0.2025,
+            "sample_sd": 0.0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.025,
+            "mean": 0.025,
+            "min": 0.025,
+            "sample_sd": 0.0
+          },
+          "total_tokens": {
+            "max": 520.2875,
+            "mean": 520.2875,
+            "min": 520.2875,
+            "sample_sd": 0.0
+          }
+        },
+        "murac-damage-disabled": {
+          "accuracy": {
+            "max": 0.4875,
+            "mean": 0.4875,
+            "min": 0.4875,
+            "sample_sd": 0.0
+          },
+          "common_evaluation_utility": {
+            "max": -0.18318359375000004,
+            "mean": -0.18362578125000006,
+            "min": -0.18373632812500007,
+            "sample_sd": 0.00024719032720018556
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.045,
+            "mean": 0.045,
+            "min": 0.045,
+            "sample_sd": 0.0
+          },
+          "premature_stop_error_rate": {
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "sample_sd": 0.0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "sample_sd": 0.0
+          },
+          "total_tokens": {
+            "max": 830.3825,
+            "mean": 830.241,
+            "min": 829.675,
+            "sample_sd": 0.31640361881626294
+          }
+        },
+        "murac-full": {
+          "accuracy": {
+            "max": 0.4875,
+            "mean": 0.475,
+            "min": 0.425,
+            "sample_sd": 0.02795084971874737
+          },
+          "common_evaluation_utility": {
+            "max": -0.04876757812500004,
+            "mean": -0.15667382812500005,
+            "min": -0.18373632812500007,
+            "sample_sd": 0.06032161119651688
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.045,
+            "mean": 0.040999999999999995,
+            "min": 0.025,
+            "sample_sd": 0.008944271909999158
+          },
+          "premature_stop_error_rate": {
+            "max": 0.0825,
+            "mean": 0.0165,
+            "min": 0.0,
+            "sample_sd": 0.03689512162874653
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.02,
+            "mean": 0.004,
+            "min": 0.0,
+            "sample_sd": 0.00894427190999916
+          },
+          "total_tokens": {
+            "max": 830.3825,
+            "mean": 782.3025,
+            "min": 590.4225,
+            "sample_sd": 107.2643500889275
+          }
+        }
+      },
+      "per_seed": {
+        "20260804": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260804/attempt-20260809T060522Z-2894933",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260804/attempt-20260809T060137Z-2797126"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.1775,
+                "lower": 0.125,
+                "upper": 0.23
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.05976171875000001,
+                "lower": -0.12649233398437498,
+                "upper": 0.006176708984374953
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.01,
+                "lower": -0.04,
+                "upper": 0.0175
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.2025,
+                "lower": -0.25,
+                "upper": -0.155
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.025,
+                "lower": -0.0425,
+                "upper": -0.01
+              },
+              "total_tokens": {
+                "estimate": 310.095,
+                "lower": 279.768875,
+                "upper": 340.4425
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.31,
+                "lower": 0.2525,
+                "upper": 0.37
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.12397460937500003,
+                "lower": -0.18753994140625005,
+                "upper": -0.05749096679687516
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.2025,
+                "lower": 0.1574375,
+                "upper": 0.25
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.0425
+              },
+              "total_tokens": {
+                "estimate": 520.2875,
+                "lower": 512.453875,
+                "upper": 527.4904375
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260811": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260811/attempt-20260809T060607Z-2914492",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260811/attempt-20260809T060222Z-2816706"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.1775,
+                "lower": 0.125,
+                "upper": 0.23
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.05941796875000001,
+                "lower": -0.12610654296875,
+                "upper": 0.006488085937499946
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.01,
+                "lower": -0.04,
+                "upper": 0.0175
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.2025,
+                "lower": -0.25,
+                "upper": -0.155
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.025,
+                "lower": -0.0425,
+                "upper": -0.01
+              },
+              "total_tokens": {
+                "estimate": 309.655,
+                "lower": 279.04975,
+                "upper": 340.1054375
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.00034374999999999987,
+                "lower": 0.0,
+                "upper": 0.0010312499999999996
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": -0.44,
+                "lower": -1.32,
+                "upper": 0.0
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.31,
+                "lower": 0.2525,
+                "upper": 0.37
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.12397460937500003,
+                "lower": -0.18753994140625005,
+                "upper": -0.05749096679687516
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.2025,
+                "lower": 0.1574375,
+                "upper": 0.25
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.0425
+              },
+              "total_tokens": {
+                "estimate": 520.2875,
+                "lower": 512.453875,
+                "upper": 527.4904375
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18339257812500004,
+                "lower": -0.26260307617187506,
+                "upper": -0.10259877929687508
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 829.9425,
+                "lower": 795.3985,
+                "upper": 866.1474375
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260818": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260818/attempt-20260809T060651Z-2934080",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260818/attempt-20260809T060307Z-2836271"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.1775,
+                "lower": 0.125,
+                "upper": 0.23
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.05976171875000001,
+                "lower": -0.12649233398437498,
+                "upper": 0.006176708984374953
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.01,
+                "lower": -0.04,
+                "upper": 0.0175
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.2025,
+                "lower": -0.25,
+                "upper": -0.155
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.025,
+                "lower": -0.0425,
+                "upper": -0.01
+              },
+              "total_tokens": {
+                "estimate": 310.095,
+                "lower": 279.768875,
+                "upper": 340.4425
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.31,
+                "lower": 0.2525,
+                "upper": 0.37
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.12397460937500003,
+                "lower": -0.18753994140625005,
+                "upper": -0.05749096679687516
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.2025,
+                "lower": 0.1574375,
+                "upper": 0.25
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.0425
+              },
+              "total_tokens": {
+                "estimate": 520.2875,
+                "lower": 512.453875,
+                "upper": 527.4904375
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260825": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T060736Z-2953636",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T060352Z-2855822"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.1775,
+                "lower": 0.125,
+                "upper": 0.23
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.05976171875000001,
+                "lower": -0.12649233398437498,
+                "upper": 0.006176708984374953
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.01,
+                "lower": -0.04,
+                "upper": 0.0175
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.2025,
+                "lower": -0.25,
+                "upper": -0.155
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.025,
+                "lower": -0.0425,
+                "upper": -0.01
+              },
+              "total_tokens": {
+                "estimate": 310.095,
+                "lower": 279.768875,
+                "upper": 340.4425
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.0005527343749999998,
+                "lower": -0.0013437499999999997,
+                "upper": -8.007812500000003e-05
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 0.7075,
+                "lower": 0.1025,
+                "upper": 1.72
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.31,
+                "lower": 0.2525,
+                "upper": 0.37
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.12397460937500003,
+                "lower": -0.18753994140625005,
+                "upper": -0.05749096679687516
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.2025,
+                "lower": 0.1574375,
+                "upper": 0.25
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.0425
+              },
+              "total_tokens": {
+                "estimate": 520.2875,
+                "lower": 512.453875,
+                "upper": 527.4904375
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18318359375000004,
+                "lower": -0.26243579101562503,
+                "upper": -0.10235449218750008
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 829.675,
+                "lower": 795.1676874999999,
+                "upper": 865.8180625
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260901": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260901/attempt-20260809T060821Z-2973213",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260901/attempt-20260809T060437Z-2875382"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.115,
+                "lower": 0.075,
+                "upper": 0.1575
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.07520703125,
+                "lower": 0.032319384765625,
+                "upper": 0.12132656249999996
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.03,
+                "lower": -0.0525,
+                "upper": -0.01
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.12,
+                "lower": -0.16,
+                "upper": -0.0825
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.005,
+                "lower": -0.0125,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 70.135,
+                "lower": 52.619812499999995,
+                "upper": 88.212625
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": -0.0625,
+                "lower": -0.0975,
+                "upper": -0.029937500000000908
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.13496875,
+                "lower": 0.094251416015625,
+                "upper": 0.179826318359375
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.02,
+                "lower": -0.0375,
+                "upper": -0.005
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0825,
+                "lower": 0.0525,
+                "upper": 0.115
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.02,
+                "lower": 0.0075,
+                "upper": 0.0375
+              },
+              "total_tokens": {
+                "estimate": -239.96,
+                "lower": -272.990875,
+                "upper": -207.99631250000002
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.31,
+                "lower": 0.2525,
+                "upper": 0.37
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.12397460937500003,
+                "lower": -0.18753994140625005,
+                "upper": -0.05749096679687516
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.2025,
+                "lower": 0.1574375,
+                "upper": 0.25
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.0425
+              },
+              "total_tokens": {
+                "estimate": 520.2875,
+                "lower": 512.453875,
+                "upper": 527.4904375
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4875,
+                "lower": 0.4299375,
+                "upper": 0.5525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.18373632812500007,
+                "lower": -0.26300644531250006,
+                "upper": -0.10301669921875009
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.045,
+                "lower": 0.025,
+                "upper": 0.0675
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": 830.3825,
+                "lower": 795.62925,
+                "upper": 866.3924374999999
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.425,
+                "lower": 0.3625,
+                "upper": 0.49
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.04876757812500004,
+                "lower": -0.11475864257812506,
+                "upper": 0.02237724609374992
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.04
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0825,
+                "lower": 0.0525,
+                "upper": 0.115
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.02,
+                "lower": 0.0075,
+                "upper": 0.0375
+              },
+              "total_tokens": {
+                "estimate": 590.4225,
+                "lower": 569.9609375,
+                "upper": 610.3110624999999
+              },
+              "trajectory_count": 400
+            }
+          }
+        }
+      }
+    },
+    "qwen3-8b": {
+      "existence": {
+        "harmful_continuation": {
+          "estimate": 0.0625,
+          "lower": 0.04,
+          "upper": 0.09
+        },
+        "item_count": 200,
+        "repair": {
+          "estimate": 0.3475,
+          "lower": 0.2875,
+          "upper": 0.4125
+        },
+        "trajectory_count": 400
+      },
+      "five_seed_contrasts": {
+        "murac-full_minus_fixed-512": {
+          "accuracy": {
+            "max": 0.0125,
+            "mean": -0.011,
+            "min": -0.0475,
+            "negative_seed_count": 3,
+            "positive_seed_count": 2,
+            "sample_sd": 0.023558437978779493,
+            "zero_seed_count": 0
+          },
+          "common_evaluation_utility": {
+            "max": 0.06221484374999999,
+            "mean": 0.023052343749999996,
+            "min": -0.015175781250000004,
+            "negative_seed_count": 1,
+            "positive_seed_count": 4,
+            "sample_sd": 0.029916361420614032,
+            "zero_seed_count": 0
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.0025,
+            "mean": -0.003,
+            "min": -0.0075,
+            "negative_seed_count": 3,
+            "positive_seed_count": 1,
+            "sample_sd": 0.004107919181288746,
+            "zero_seed_count": 1
+          },
+          "premature_stop_error_rate": {
+            "max": 0.055,
+            "mean": 0.015,
+            "min": -0.0125,
+            "negative_seed_count": 2,
+            "positive_seed_count": 3,
+            "sample_sd": 0.026398390102428594,
+            "zero_seed_count": 0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.0075,
+            "mean": 0.004,
+            "min": 0.0,
+            "negative_seed_count": 0,
+            "positive_seed_count": 3,
+            "sample_sd": 0.003791437722025775,
+            "zero_seed_count": 2
+          },
+          "total_tokens": {
+            "max": 33.825,
+            "mean": -41.667,
+            "min": -137.235,
+            "negative_seed_count": 4,
+            "positive_seed_count": 1,
+            "sample_sd": 65.15939421430345,
+            "zero_seed_count": 0
+          }
+        },
+        "murac-full_minus_murac-damage-disabled": {
+          "accuracy": {
+            "max": 0.0625,
+            "mean": -0.0115,
+            "min": -0.0525,
+            "negative_seed_count": 4,
+            "positive_seed_count": 1,
+            "sample_sd": 0.04519402615390667,
+            "zero_seed_count": 0
+          },
+          "common_evaluation_utility": {
+            "max": 0.07664843750000001,
+            "mean": -0.0006671874999999959,
+            "min": -0.08811328125,
+            "negative_seed_count": 2,
+            "positive_seed_count": 3,
+            "sample_sd": 0.06886214608991123,
+            "zero_seed_count": 0
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.01,
+            "mean": 0.0,
+            "min": -0.01,
+            "negative_seed_count": 2,
+            "positive_seed_count": 2,
+            "sample_sd": 0.007288689868556626,
+            "zero_seed_count": 1
+          },
+          "premature_stop_error_rate": {
+            "max": 0.0575,
+            "mean": 0.014499999999999999,
+            "min": -0.0675,
+            "negative_seed_count": 1,
+            "positive_seed_count": 4,
+            "sample_sd": 0.050168466191423476,
+            "zero_seed_count": 0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.01,
+            "mean": 0.003,
+            "min": -0.005,
+            "negative_seed_count": 1,
+            "positive_seed_count": 4,
+            "sample_sd": 0.0054198708471697,
+            "zero_seed_count": 0
+          },
+          "total_tokens": {
+            "max": 186.385,
+            "mean": -13.866000000000003,
+            "min": -146.11,
+            "negative_seed_count": 3,
+            "positive_seed_count": 2,
+            "sample_sd": 138.21662011811387,
+            "zero_seed_count": 0
+          }
+        }
+      },
+      "five_seed_methods": {
+        "fixed-512": {
+          "accuracy": {
+            "max": 0.3875,
+            "mean": 0.3875,
+            "min": 0.3875,
+            "sample_sd": 0.0
+          },
+          "common_evaluation_utility": {
+            "max": -0.028394531250000007,
+            "mean": -0.02839453125000001,
+            "min": -0.028394531250000007,
+            "sample_sd": 0.0
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.0225,
+            "mean": 0.0225,
+            "min": 0.0225,
+            "sample_sd": 0.0
+          },
+          "premature_stop_error_rate": {
+            "max": 0.17,
+            "mean": 0.17,
+            "min": 0.17,
+            "sample_sd": 0.0
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.0275,
+            "mean": 0.027500000000000004,
+            "min": 0.0275,
+            "sample_sd": 0.0
+          },
+          "total_tokens": {
+            "max": 517.945,
+            "mean": 517.945,
+            "min": 517.945,
+            "sample_sd": 0.0
+          }
+        },
+        "murac-damage-disabled": {
+          "accuracy": {
+            "max": 0.4275,
+            "mean": 0.388,
+            "min": 0.3275,
+            "sample_sd": 0.03751666296460813
+          },
+          "common_evaluation_utility": {
+            "max": 0.062732421875,
+            "mean": -0.00467500000000001,
+            "min": -0.07179492187500001,
+            "sample_sd": 0.048394976837597234
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.025,
+            "mean": 0.0195,
+            "min": 0.0125,
+            "sample_sd": 0.004808846015417836
+          },
+          "premature_stop_error_rate": {
+            "max": 0.235,
+            "mean": 0.1705,
+            "min": 0.1275,
+            "sample_sd": 0.04052005676205303
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.0325,
+            "mean": 0.028500000000000004,
+            "min": 0.025,
+            "sample_sd": 0.003354101966249684
+          },
+          "total_tokens": {
+            "max": 623.0975,
+            "mean": 490.14399999999995,
+            "min": 330.9025,
+            "sample_sd": 104.38056373793926
+          }
+        },
+        "murac-full": {
+          "accuracy": {
+            "max": 0.4,
+            "mean": 0.3765,
+            "min": 0.34,
+            "sample_sd": 0.023558437978779493
+          },
+          "common_evaluation_utility": {
+            "max": 0.03382031249999999,
+            "mean": -0.00534218750000001,
+            "min": -0.043570312500000014,
+            "sample_sd": 0.029916361420614036
+          },
+          "negative_flip_incident_rate": {
+            "max": 0.025,
+            "mean": 0.0195,
+            "min": 0.015,
+            "sample_sd": 0.004107919181288746
+          },
+          "premature_stop_error_rate": {
+            "max": 0.225,
+            "mean": 0.185,
+            "min": 0.1575,
+            "sample_sd": 0.026398390102428598
+          },
+          "prevented_full_budget_damage_rate": {
+            "max": 0.035,
+            "mean": 0.0315,
+            "min": 0.0275,
+            "sample_sd": 0.0037914377220257768
+          },
+          "total_tokens": {
+            "max": 551.77,
+            "mean": 476.27799999999996,
+            "min": 380.71,
+            "sample_sd": 65.15939421430345
+          }
+        }
+      },
+      "per_seed": {
+        "20260804": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-damage-disabled/seed-20260804/attempt-20260809T055750Z-2699339",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-full/seed-20260804/attempt-20260809T055401Z-2601573"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": -0.02,
+                "lower": -0.04,
+                "upper": 0.0
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.031960937499999995,
+                "lower": 0.008491845703124997,
+                "upper": 0.056004199218749974
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.005,
+                "lower": -0.015,
+                "upper": 0.005
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.045
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.005,
+                "lower": -0.005,
+                "upper": 0.015
+              },
+              "total_tokens": {
+                "estimate": -63.31,
+                "lower": -75.5475625,
+                "upper": -51.195
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": -0.0175,
+                "lower": -0.0475,
+                "upper": 0.0125
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.007892578125000004,
+                "lower": -0.019650830078125,
+                "upper": 0.03577353515625
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.02,
+                "lower": -0.0075,
+                "upper": 0.0475
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0025,
+                "lower": 0.0,
+                "upper": 0.0075
+              },
+              "total_tokens": {
+                "estimate": -32.5025,
+                "lower": -61.947937499999995,
+                "upper": -5.0885625000000205
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.3875,
+                "lower": 0.325,
+                "upper": 0.4525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.028394531250000007,
+                "lower": -0.09320678710937501,
+                "upper": 0.03666079101562496
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.17,
+                "lower": 0.125,
+                "upper": 0.2175
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.945,
+                "lower": 517.3124375,
+                "upper": 518.6500625
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.385,
+                "lower": 0.3225,
+                "upper": 0.45
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.004326171875000013,
+                "lower": -0.07148715820312501,
+                "upper": 0.06665336914062495
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0175,
+                "lower": 0.0075,
+                "upper": 0.0325
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.175,
+                "lower": 0.1325,
+                "upper": 0.22006249999999966
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.03,
+                "lower": 0.015,
+                "upper": 0.0475
+              },
+              "total_tokens": {
+                "estimate": 487.1375,
+                "lower": 458.71975000000003,
+                "upper": 515.9228125
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.3675,
+                "lower": 0.305,
+                "upper": 0.43
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.003566406249999991,
+                "lower": -0.05809965820312501,
+                "upper": 0.06770190429687499
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0175,
+                "lower": 0.0075,
+                "upper": 0.0325
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.195,
+                "lower": 0.1475,
+                "upper": 0.245
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0325,
+                "lower": 0.0175,
+                "upper": 0.05
+              },
+              "total_tokens": {
+                "estimate": 454.635,
+                "lower": 442.006,
+                "upper": 467.6056875
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260811": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-damage-disabled/seed-20260811/attempt-20260809T055836Z-2718888",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-full/seed-20260811/attempt-20260809T055447Z-2621124"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": -0.0475,
+                "lower": -0.0775,
+                "upper": -0.02
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.06221484374999999,
+                "lower": 0.029687304687499992,
+                "upper": 0.09434121093749998
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.005,
+                "lower": -0.0175,
+                "upper": 0.0075
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.055,
+                "lower": 0.03,
+                "upper": 0.0825
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0075,
+                "lower": -0.0025,
+                "upper": 0.02
+              },
+              "total_tokens": {
+                "estimate": -137.235,
+                "lower": -150.93256250000002,
+                "upper": -123.7249375
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": -0.0525,
+                "lower": -0.0825,
+                "upper": -0.025
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.05144531249999999,
+                "lower": 0.021116455078124995,
+                "upper": 0.081125390625
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.0025,
+                "lower": -0.015,
+                "upper": 0.0075
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0575,
+                "lower": 0.0325,
+                "upper": 0.085
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.005,
+                "lower": -0.005,
+                "upper": 0.015
+              },
+              "total_tokens": {
+                "estimate": -131.45,
+                "lower": -145.5951875,
+                "upper": -117.24487500000001
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.3875,
+                "lower": 0.325,
+                "upper": 0.4525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.028394531250000007,
+                "lower": -0.09320678710937501,
+                "upper": 0.03666079101562496
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.17,
+                "lower": 0.125,
+                "upper": 0.2175
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.945,
+                "lower": 517.3124375,
+                "upper": 518.6500625
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.3925,
+                "lower": 0.33,
+                "upper": 0.4575
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.01762500000000001,
+                "lower": -0.08026914062500001,
+                "upper": 0.04808115234374992
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.02,
+                "lower": 0.005,
+                "upper": 0.04
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.1675,
+                "lower": 0.1225,
+                "upper": 0.215
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.03,
+                "lower": 0.015,
+                "upper": 0.0475
+              },
+              "total_tokens": {
+                "estimate": 512.16,
+                "lower": 502.15181249999995,
+                "upper": 521.93
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.34,
+                "lower": 0.2799375,
+                "upper": 0.4025
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.03382031249999999,
+                "lower": -0.02852480468750001,
+                "upper": 0.0966973144531249
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0175,
+                "lower": 0.007437500000000003,
+                "upper": 0.0325
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.225,
+                "lower": 0.1775,
+                "upper": 0.2775
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.035,
+                "lower": 0.0175,
+                "upper": 0.0525
+              },
+              "total_tokens": {
+                "estimate": 380.71,
+                "lower": 366.8075,
+                "upper": 394.6290625
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260818": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-damage-disabled/seed-20260818/attempt-20260809T055921Z-2738434",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-full/seed-20260818/attempt-20260809T055533Z-2640665"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": -0.0025,
+                "lower": -0.02,
+                "upper": 0.0125
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.03324804687499999,
+                "lower": 0.014007617187499996,
+                "upper": 0.053687841796875004
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.0075,
+                "lower": -0.0175,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.01,
+                "lower": -0.0025,
+                "upper": 0.025
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0075,
+                "lower": 0.0,
+                "upper": 0.0175
+              },
+              "total_tokens": {
+                "estimate": -40.9575,
+                "lower": -51.968,
+                "upper": -29.99725
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": -0.0425,
+                "lower": -0.075,
+                "upper": -0.0125
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.07664843750000001,
+                "lower": 0.042822802734375005,
+                "upper": 0.11159379882812501
+              },
+              "negative_flip_incident_rate": {
+                "estimate": -0.01,
+                "lower": -0.02,
+                "upper": -0.0025
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.0525,
+                "lower": 0.025,
+                "upper": 0.0825
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.01,
+                "lower": 0.0025,
+                "upper": 0.02
+              },
+              "total_tokens": {
+                "estimate": -146.11,
+                "lower": -174.692875,
+                "upper": -118.4374375
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.3875,
+                "lower": 0.325,
+                "upper": 0.4525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.028394531250000007,
+                "lower": -0.09320678710937501,
+                "upper": 0.03666079101562496
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.17,
+                "lower": 0.125,
+                "upper": 0.2175
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.945,
+                "lower": 517.3124375,
+                "upper": 518.6500625
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4275,
+                "lower": 0.365,
+                "upper": 0.49
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.07179492187500001,
+                "lower": -0.143987744140625,
+                "upper": 0.0037695312499999743
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.045
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.1275,
+                "lower": 0.09,
+                "upper": 0.1675
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.04
+              },
+              "total_tokens": {
+                "estimate": 623.0975,
+                "lower": 593.41425,
+                "upper": 654.5313125
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.385,
+                "lower": 0.32,
+                "upper": 0.4475
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.00485351562499999,
+                "lower": -0.05806284179687501,
+                "upper": 0.06905146484374998
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.015,
+                "lower": 0.005,
+                "upper": 0.0275
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.18,
+                "lower": 0.135,
+                "upper": 0.22756249999999967
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.035,
+                "lower": 0.0175,
+                "upper": 0.055
+              },
+              "total_tokens": {
+                "estimate": 476.9875,
+                "lower": 465.8975625,
+                "upper": 488.11593750000003
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260825": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-damage-disabled/seed-20260825/attempt-20260809T060006Z-2757993",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-full/seed-20260825/attempt-20260809T055618Z-2660216"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.0025,
+                "lower": 0.0,
+                "upper": 0.0075
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.003013671875,
+                "lower": -0.0014863281250000007,
+                "upper": 0.008011718749999999
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.0025,
+                "lower": -0.0075,
+                "upper": 0.0
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "upper": 0.0
+              },
+              "total_tokens": {
+                "estimate": -0.6575,
+                "lower": -5.775,
+                "upper": 5.095
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.0625,
+                "lower": 0.0325,
+                "upper": 0.095
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.08811328125,
+                "lower": -0.125278369140625,
+                "upper": -0.051497119140625006
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.01,
+                "lower": -0.0025,
+                "upper": 0.025
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.0675,
+                "lower": -0.0975,
+                "upper": -0.04
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": -0.005,
+                "lower": -0.0225,
+                "upper": 0.01
+              },
+              "total_tokens": {
+                "estimate": 186.385,
+                "lower": 172.87975,
+                "upper": 199.7655625
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.3875,
+                "lower": 0.325,
+                "upper": 0.4525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.028394531250000007,
+                "lower": -0.09320678710937501,
+                "upper": 0.03666079101562496
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.17,
+                "lower": 0.125,
+                "upper": 0.2175
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.945,
+                "lower": 517.3124375,
+                "upper": 518.6500625
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.3275,
+                "lower": 0.2675,
+                "upper": 0.3925
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.062732421875,
+                "lower": 0.00015703124999999187,
+                "upper": 0.12925078124999997
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0125,
+                "lower": 0.0025,
+                "upper": 0.025
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.235,
+                "lower": 0.185,
+                "upper": 0.29
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0325,
+                "lower": 0.015,
+                "upper": 0.0525
+              },
+              "total_tokens": {
+                "estimate": 330.9025,
+                "lower": 317.4035,
+                "upper": 343.87025
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.39,
+                "lower": 0.3275,
+                "upper": 0.455
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.02538085937500001,
+                "lower": -0.09028076171875,
+                "upper": 0.039665234374999934
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.1675,
+                "lower": 0.1225,
+                "upper": 0.215
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.2875,
+                "lower": 512.07975,
+                "upper": 523.4026250000001
+              },
+              "trajectory_count": 400
+            }
+          }
+        },
+        "20260901": {
+          "attempts": {
+            "murac-damage-disabled": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T060051Z-2777544",
+            "murac-full": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/qwen3-8b/murac-full/seed-20260901/attempt-20260809T055703Z-2679762"
+          },
+          "contrasts": {
+            "murac-full_minus_fixed-512": {
+              "accuracy": {
+                "estimate": 0.0125,
+                "lower": -0.0025,
+                "upper": 0.03
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.015175781250000004,
+                "lower": -0.038918017578125005,
+                "upper": 0.007260058593749993
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0025,
+                "lower": -0.005,
+                "upper": 0.0125
+              },
+              "premature_stop_error_rate": {
+                "estimate": -0.0125,
+                "lower": -0.0275,
+                "upper": 0.0025
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0,
+                "lower": -0.0075,
+                "upper": 0.0075
+              },
+              "total_tokens": {
+                "estimate": 33.825,
+                "lower": 13.9349375,
+                "upper": 55.627624999999995
+              }
+            },
+            "murac-full_minus_murac-damage-disabled": {
+              "accuracy": {
+                "estimate": -0.0075,
+                "lower": -0.0275,
+                "upper": 0.0125
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.051208984374999995,
+                "lower": -0.07120727539062499,
+                "upper": -0.03127695312500001
+              },
+              "negative_flip_incident_rate": {
+                "estimate": 0.0025,
+                "lower": 0.0,
+                "upper": 0.0075
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.01,
+                "lower": -0.0075,
+                "upper": 0.03
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0025,
+                "lower": 0.0,
+                "upper": 0.0075
+              },
+              "total_tokens": {
+                "estimate": 54.3475,
+                "lower": 33.317437500000004,
+                "upper": 75.69818749999999
+              }
+            }
+          },
+          "methods": {
+            "fixed-512": {
+              "accuracy": {
+                "estimate": 0.3875,
+                "lower": 0.325,
+                "upper": 0.4525
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.028394531250000007,
+                "lower": -0.09320678710937501,
+                "upper": 0.03666079101562496
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.17,
+                "lower": 0.125,
+                "upper": 0.2175
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 517.945,
+                "lower": 517.3124375,
+                "upper": 518.6500625
+              },
+              "trajectory_count": 400
+            },
+            "murac-damage-disabled": {
+              "accuracy": {
+                "estimate": 0.4075,
+                "lower": 0.345,
+                "upper": 0.4725
+              },
+              "common_evaluation_utility": {
+                "estimate": 0.007638671874999988,
+                "lower": -0.05819482421875001,
+                "upper": 0.0776864746093749
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.0225,
+                "lower": 0.0075,
+                "upper": 0.0425
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.1475,
+                "lower": 0.1075,
+                "upper": 0.1875
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.04
+              },
+              "total_tokens": {
+                "estimate": 497.4225,
+                "lower": 473.911875,
+                "upper": 521.3995
+              },
+              "trajectory_count": 400
+            },
+            "murac-full": {
+              "accuracy": {
+                "estimate": 0.4,
+                "lower": 0.3399375,
+                "upper": 0.4625
+              },
+              "common_evaluation_utility": {
+                "estimate": -0.043570312500000014,
+                "lower": -0.11351962890625002,
+                "upper": 0.028914257812499934
+              },
+              "item_count": 200,
+              "negative_flip_incident_rate": {
+                "estimate": 0.025,
+                "lower": 0.01,
+                "upper": 0.045
+              },
+              "premature_stop_error_rate": {
+                "estimate": 0.1575,
+                "lower": 0.115,
+                "upper": 0.2025
+              },
+              "prevented_full_budget_damage_rate": {
+                "estimate": 0.0275,
+                "lower": 0.0125,
+                "upper": 0.045
+              },
+              "total_tokens": {
+                "estimate": 551.77,
+                "lower": 531.2785,
+                "upper": 574.0848124999999
+              },
+              "trajectory_count": 400
+            }
+          }
+        }
+      }
+    }
+  },
+  "outcome_handling": "reported regardless of direction; no outcome-guided retuning",
+  "seed_manifest_sha256": "b4cd1e51fd8d2c69faf82997366a25d3461a0358b0f8e07c32a35c09d0c0c8fe",
+  "status": "ok",
+  "uncertainty": {
+    "evaluation": "item-clustered 95% percentile bootstrap; decoder seeds nested within item",
+    "training": "five frozen training seeds summarized separately by mean/sample-SD/min/max"
+  }
+}

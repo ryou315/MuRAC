@@ -1,0 +1,37 @@
+run_id: murac-m3-controller-minimal-qwen3-8b-causal-v3
+trajectory_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/development-qwen3-8b/feature_manifest.jsonl
+targets:
+  mode: empirical
+  empirical_backup: open_loop
+  reliability_records: artifacts/m1/expected-labels-minimal-qwen3-8b/merged/reliability_records.jsonl
+# LEGACY CONFIGURATION ONLY: primary v4 configs use `utility`.
+bellman:
+  lambda_cost: 0.8
+  lambda_damage: 0.5
+  controller_overhead_tokens: 0.0
+controller:
+  controller_dim: 128
+  gru_hidden_size: 128
+  gru_layers: 2
+  dropout: 0.1
+  allow_long: false
+  use_gru: true
+loss_weights:
+  policy: 1.0
+  utility: 1.0
+  correctness: 1.0
+  damage: 1.0
+  ranking: 0.2
+  calibration: 0.1
+training:
+  seed: 20260804
+  validation_ratio: 0.2
+  device: cuda:0
+  epochs: 30
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  deterministic: false
+output_dir: artifacts/corrective-v3/training/controller-minimal-qwen3-8b

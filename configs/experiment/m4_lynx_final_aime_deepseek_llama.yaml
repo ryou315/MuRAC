@@ -1,0 +1,12 @@
+run_id: murac-m4-lynx-final-aime-2024-2025-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/features/merged/feature_manifest.jsonl
+calibration_trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+calibration_feature_manifest: artifacts/m3/features-minimal-deepseek-r1-distill-llama-8b/merged/feature_manifest.jsonl
+training_report: artifacts/m4/lynx-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+weights: artifacts/m4/lynx-train-minimal-deepseek-r1-distill-llama-8b/lynx.safetensors
+validation_ratio: 0.2
+evaluation_split: final_test
+confidence: [0.80, 0.90, 0.95]
+device: cuda:0
+output_dir: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/lynx

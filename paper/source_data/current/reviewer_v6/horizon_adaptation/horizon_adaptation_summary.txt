@@ -1,0 +1,2 @@
+Horizon-adapted and historical zero-shot results are separate estimands.
+Existence, predictability, and exploitability are not interchangeable.

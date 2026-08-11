@@ -1,0 +1,108 @@
+schema_version: 1
+analysis_id: murac-reviewer-v6-horizon-matched-frontier
+frozen_before_outcomes: true
+analysis_role: controller_only_post_hoc_descriptive_frontier_analysis
+horizon_protocol: configs/experiment/reviewer_v6/horizon_adaptation_v6.yaml
+horizon_protocol_sha256: 18df7a2455453cb3d9c631177d6848462795975107601c43c7159c3f487ca559
+horizon_code_commit: 54b62083d82754bec2eadf5da38f5ee09000a994
+input_root: /root/murac-reviewer-v6-horizon-results-20260810
+score_output_root: /root/murac-reviewer-v6-horizon-frontier-results-20260810/score-replays
+analysis_output_root: /root/murac-reviewer-v6-horizon-frontier-results-20260810/analysis
+
+models:
+  - qwen3-8b
+  - deepseek-r1-distill-llama-8b
+horizons: [1024, 2048, 4096]
+controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+primary_controllers:
+  - murac-full
+  - murac-damage-disabled
+context_controller:
+  - fixed-full-budget
+
+input_boundary:
+  base_model_generation: forbidden
+  reuse_frozen_final_trajectories: true
+  reuse_horizon_specific_features_normalizers_and_weights: true
+  final_test_margin_calibration: forbidden
+  selected_common_margin_role: raw_primary_point_only
+
+operating_curve:
+  primary_construction: exact_deterministic_margin_enumeration
+  gap: stop_action_value_minus_maximum_valid_continuation_action_value
+  candidates: every_unique_finite_gap_and_nextafter_toward_positive_infinity
+  deduplicate_by: complete_trajectory_stop_index_signature
+  interpolation: none
+  extrapolation: forbidden
+  frozen_grid_for_sensitivity: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5]
+
+matched_token:
+  overlap_scope: intersection_across_both_controllers_and_all_training_seeds_within_model_horizon
+  target_rule: [overlap_25_percent, overlap_50_percent, overlap_75_percent]
+  observed_point_rule: nearest_mean_total_tokens
+  tie_break:
+    - smaller_absolute_token_distance
+    - lower_mean_total_tokens
+    - higher_accuracy
+    - lexicographically_smaller_signature_sha256
+  caliper: max_1_token_or_0.5_percent_of_target
+  unmatched_action: report_na
+
+matched_accuracy:
+  overlap_scope: intersection_across_both_controllers_and_all_training_seeds_within_model_horizon
+  target_grid_step: 0.05
+  include_overlap_endpoints: true
+  point_rule: minimum_mean_total_tokens_with_accuracy_at_least_target
+  interpolation: none
+  extrapolation: forbidden
+
+pareto:
+  objectives:
+    accuracy: maximize
+    mean_total_tokens: minimize
+  strict_dominance: >-
+    A point dominates B only when its accuracy is no lower and its mean total
+    tokens are no higher, with at least one strict inequality.
+  identical_points: shared_frontier_contribution
+
+paired_inference:
+  unit: item
+  decoder_seeds: nested_within_item
+  controller_training_seed_handling: separate_then_mean_sd_min_max_and_sign_counts
+  selected_operating_points:
+    matched_token: overlap_50_percent
+    matched_accuracy: median_of_the_predeclared_common_accuracy_grid
+  metrics:
+    - correct
+    - total_tokens
+    - negative_flip_incident
+    - premature_stop_error
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260804
+  confidence_level: 0.95
+  unmatched_seed_action: retain_as_undefined_not_zero
+
+required_exports:
+  - horizon_matched_token_summary.csv
+  - horizon_matched_accuracy_summary.csv
+  - horizon_pareto_summary.json
+  - horizon_matched_policy_rows.jsonl.gz
+  - horizon_matched_frontier_report.json
+  - input_output_sha256.json
+
+fail_closed_checks:
+  - orchestration_and_horizon_protocol_hashes_match
+  - identical_final_trajectory_and_feature_inputs_within_each_controller_pair
+  - exactly_500_items_and_1000_trajectories_per_model_horizon_seed
+  - no_margin_point_treated_as_an_independent_statistical_sample
+  - no_training_seed_pooled_with_items_or_decoder_seeds
+  - no_target_outside_common_observed_overlap
+  - every_selected_point_has_a_reconstructable_stop_signature
+  - no_question_answer_prompt_generation_text_token_ids_or_hidden_states_exported
+  - every_output_records_input_protocol_and_code_hashes
+
+interpretation_boundaries:
+  - This analysis describes frozen horizon-adapted controller curves; it does not select a deployment policy.
+  - A missing strict-caliper match is reported as N/A and is never imputed or extrapolated.
+  - Same-margin contrasts remain distinct from matched-token and matched-accuracy contrasts.
+  - Historical V5 zero-shot transfer is a separate estimand.

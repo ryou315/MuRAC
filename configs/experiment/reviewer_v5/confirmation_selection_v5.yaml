@@ -1,0 +1,28 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-untouched-confirmation
+frozen_before_outcomes: true
+candidate_dataset: math_test_confirmation
+candidate_repository: EleutherAI/hendrycks_math
+candidate_revision: 21a5633873b6a120296cce3e2df9d5550074f4a3
+candidate_split: test
+exclusion_dataset: math500
+exclusion_repository: HuggingFaceH4/MATH-500
+exclusion_revision: 6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be
+selection_count: 200
+selection_namespace: murac/reviewer-v5/untouched-math-confirmation/2026-08-09
+selection_inputs: [item_id, exact_question_hash]
+selection_forbidden_inputs: [gold_answer, model_output, correctness, controller_score]
+evaluation:
+  checkpoints: [128, 256, 512, 1024]
+  maximum_reasoning_tokens: 1024
+  trajectory_seeds: [0, 1]
+  finalization_seed: 314159
+  controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+  methods: [murac-full, murac-damage-disabled, fixed-512]
+  metrics:
+    - accuracy
+    - total_tokens
+    - negative_flip_incident_rate
+    - premature_stop_error_rate
+    - prevented_full_budget_damage_rate
+  inference: item_clustered_with_decoder_seeds_nested_within_item

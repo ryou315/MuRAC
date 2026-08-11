@@ -1,0 +1,4 @@
+run_id: murac-corrective-v3-features-aime-2024-2025-qwen3-8b
+input_manifest: artifacts/final/aime-2024-2025-qwen3-8b/features/merged/feature_manifest.jsonl
+maximum_reasoning_tokens: 1024
+output_dir: artifacts/corrective-v3/features/aime-2024-2025-qwen3-8b

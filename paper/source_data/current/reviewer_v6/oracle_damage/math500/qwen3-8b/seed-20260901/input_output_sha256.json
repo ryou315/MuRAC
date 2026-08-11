@@ -1,0 +1,66 @@
+{
+  "code_commit": "d452d750196a4a1c4d6ffeaa96106e21c7f13d5d",
+  "cohort": "math500",
+  "inputs": {
+    "murac-damage-disabled_completed": {
+      "path": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T044702Z-1653176/COMPLETED.json",
+      "sha256": "319a79a34921959a17c912dfc0ef0e7cf0b890ad6cefe0feb8f027de031d5d42"
+    },
+    "murac-damage-disabled_evaluation_config": {
+      "path": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T044702Z-1653176/resolved_evaluation_config.json",
+      "sha256": "069e2ad8c73c221027bfb9be4ea7da6157b0f54c1c1a1f2dcc149aad432d9c3c"
+    },
+    "murac-damage-disabled_feature_manifest": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T033011Z-1185155/resolved_inputs/controller-evaluation-feature_manifest.jsonl",
+      "sha256": "532732a0c9a9dc74d2b0d17f13c89d2ad175870bd4e11284298259364f4d66aa"
+    },
+    "murac-damage-disabled_training_report": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T033011Z-1185155/training/training_report.json",
+      "sha256": "3719b7163f55903a623638d59fda05211c37cc129736c2888ebcdc30c15fe35b"
+    },
+    "murac-damage-disabled_trajectory_records": {
+      "path": "/root/murac/artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl",
+      "sha256": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada"
+    },
+    "murac-damage-disabled_weights": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T033011Z-1185155/training/controller.safetensors",
+      "sha256": "1c57471ac8fa7a8b312d6057c21f45029ac5a33ddd487495230419f5de652407"
+    },
+    "murac-full_completed": {
+      "path": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260901/attempt-20260809T043813Z-1409765/COMPLETED.json",
+      "sha256": "942cbef1bfc002accb16c99d3179e32d5e058e1c7d78a28b6cc45763ef55c399"
+    },
+    "murac-full_evaluation_config": {
+      "path": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260901/attempt-20260809T043813Z-1409765/resolved_evaluation_config.json",
+      "sha256": "987bec66451f7ebf5b608fb27253cb8cf594a80122758dc168bc918bb7262fba"
+    },
+    "murac-full_feature_manifest": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-full/seed-20260901/attempt-20260809T032348Z-1180756/resolved_inputs/controller-evaluation-feature_manifest.jsonl",
+      "sha256": "532732a0c9a9dc74d2b0d17f13c89d2ad175870bd4e11284298259364f4d66aa"
+    },
+    "murac-full_training_report": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-full/seed-20260901/attempt-20260809T032348Z-1180756/training/training_report.json",
+      "sha256": "7d7c1c9f9af7a8d9f9ca40ff191543e46d2a2150c7fbf591cdf522429130a9e3"
+    },
+    "murac-full_trajectory_records": {
+      "path": "/root/murac/artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl",
+      "sha256": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada"
+    },
+    "murac-full_weights": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/qwen3-8b/murac-full/seed-20260901/attempt-20260809T032348Z-1180756/training/controller.safetensors",
+      "sha256": "685c8b9d0a9f6464f3ce7fba850eb197ab3e323ce87665203c66b13daa2dcd66"
+    },
+    "protocol": {
+      "path": "/root/murac-reviewer-v6-run2-20260810/configs/experiment/reviewer_v6/oracle_damage_v6.yaml",
+      "sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360"
+    }
+  },
+  "model": "qwen3-8b",
+  "outputs": {
+    "checkpoint_scores.jsonl": "251356d8fa69483bfdec8abdd2d916a3439933f461911b2264186407b1b62899",
+    "operating_points.csv": "bf6a9c202defe8ac7fb7b96fc75bfc370a3370f646987031b8789d4e2732bbad"
+  },
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "status": "ok",
+  "training_seed": 20260901
+}

@@ -1,0 +1,14 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-margin-stability
+frozen_before_seed_outcomes: true
+source_seed_manifest: configs/experiment/reviewer_v5/seed_robustness_v5.yaml
+methods: [murac-full, murac-damage-disabled]
+stop_margins: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5]
+near_optimal_utility_tolerance: 0.01
+selection_rule:
+  primary: maximum_common_evaluation_utility
+  tie_breakers: [maximum_accuracy, minimum_total_tokens, minimum_negative_flip, minimum_margin]
+common_evaluation_utility: accuracy - 0.8*total_tokens/1024 - 0.5*negative_flip
+interpretation: >-
+  This is a post-training diagnostic sweep on frozen trajectories. It does not
+  recalibrate, replace, or tune the operating points used in the primary results.

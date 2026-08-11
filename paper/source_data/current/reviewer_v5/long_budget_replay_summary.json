@@ -1,0 +1,298 @@
+{
+  "code_commit": "2945b8acb130673781ef30ac66bb96a0eae06771",
+  "completed_at_utc": "2026-08-09T13:15:19.037081+00:00",
+  "executed_count": 40,
+  "failure_count": 0,
+  "failures": [],
+  "long_data_code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+  "long_manifest_sha256": "89b5f9da31ce6a1eadb9dae492a3362fa16b43bdd7d9f0186ebf643b6627c7e2",
+  "planned_count": 40,
+  "results": [
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260804.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260811.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260818.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260825.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260901.stdout.log",
+      "unit": "aime-2024-2025-deepseek-r1-distill-llama-8b__murac-full__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260804.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260811.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260818.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260825.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260901.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-damage-disabled__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260804.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-full__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260811.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-full__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260818.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-full__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260825.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-full__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/aime-2024-2025-qwen3-8b__murac-full__seed-20260901.stdout.log",
+      "unit": "aime-2024-2025-qwen3-8b__murac-full__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-damage-disabled__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260804.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260811.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260818.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260825.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260901.stdout.log",
+      "unit": "math500-deepseek-r1-distill-llama-8b__murac-full__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260804.stdout.log",
+      "unit": "math500-qwen3-8b__murac-damage-disabled__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260811.stdout.log",
+      "unit": "math500-qwen3-8b__murac-damage-disabled__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260818.stdout.log",
+      "unit": "math500-qwen3-8b__murac-damage-disabled__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260825.stdout.log",
+      "unit": "math500-qwen3-8b__murac-damage-disabled__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-damage-disabled__seed-20260901.stdout.log",
+      "unit": "math500-qwen3-8b__murac-damage-disabled__seed-20260901"
+    },
+    {
+      "device": "cuda:0",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260804.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260804.stdout.log",
+      "unit": "math500-qwen3-8b__murac-full__seed-20260804"
+    },
+    {
+      "device": "cuda:1",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260811.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260811.stdout.log",
+      "unit": "math500-qwen3-8b__murac-full__seed-20260811"
+    },
+    {
+      "device": "cuda:2",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260818.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260818.stdout.log",
+      "unit": "math500-qwen3-8b__murac-full__seed-20260818"
+    },
+    {
+      "device": "cuda:3",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260825.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260825.stdout.log",
+      "unit": "math500-qwen3-8b__murac-full__seed-20260825"
+    },
+    {
+      "device": "cuda:4",
+      "returncode": 0,
+      "stderr": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260901.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/long-budget-replays/orchestrator/logs/math500-qwen3-8b__murac-full__seed-20260901.stdout.log",
+      "unit": "math500-qwen3-8b__murac-full__seed-20260901"
+    }
+  ],
+  "seed_experiment_code_commit": "e8fa44d0a5850b535a16f82df3f96c4076d5716d",
+  "seed_manifest_sha256": "b4cd1e51fd8d2c69faf82997366a25d3461a0358b0f8e07c32a35c09d0c0c8fe",
+  "skipped_count": 0,
+  "skipped_units": [],
+  "started_at_utc": "2026-08-09T13:07:19.173016+00:00",
+  "status": "ok"
+}

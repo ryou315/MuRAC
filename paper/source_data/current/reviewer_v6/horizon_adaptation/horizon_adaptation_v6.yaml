@@ -1,0 +1,154 @@
+schema_version: 1
+experiment_id: murac-reviewer-v6-horizon-adaptation
+frozen_before_outcomes: true
+scientific_question: >-
+  Does horizon-specific training on one prospectively locked MATH-train
+  development cohort change harmful-continuation predictability or the
+  incremental policy value of the learned damage component at 1024, 2048, and
+  4096 reasoning tokens?
+
+development_cohort:
+  dataset_key: math
+  repository: EleutherAI/hendrycks_math
+  revision: 21a5633873b6a120296cce3e2df9d5550074f4a3
+  derived_split: train
+  limit: 500
+  source_row_count: 7500
+  expected_stable_train_count: 6015
+  nonextractable_gold_rows_excluded_before_stable_train_selection: 2
+  selected_item_id_sha256: df3eabbfbafc292fbc72c34b3316201a2e8a70b3238c3203238f88065f184cd7
+  selected_question_hash_aggregate: 7efc40530c9b48c74fdf6d9af44f21a14aaef34dd883ed740af8f55b0aac5a06
+  expected_role_counts:
+    probe_train: 281
+    probe_validation: 75
+    calibration: 62
+    evaluation: 82
+  exact_question_overlap_with_math500: 0
+  exact_question_overlap_with_locked_confirmation: 0
+
+frozen_final_test:
+  dataset: MATH-500
+  repository: HuggingFaceH4/MATH-500
+  revision: 6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be
+  expected_items: 500
+  expected_trajectories: 1000
+  v5_long_data_commit: 5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e
+  v5_long_manifest_sha256: 89b5f9da31ce6a1eadb9dae492a3362fa16b43bdd7d9f0186ebf643b6627c7e2
+  locked_confirmation_file: configs/experiment/reviewer_v5/confirmation_cohort_v5.lock.json
+  locked_confirmation_sha256: b72331430a815851ff2787bec5721b9fdf477b76b2e36aeec27a2dff48500503
+
+checkpoint_budgets: [128, 256, 512, 1024, 2048, 4096]
+horizons: [1024, 2048, 4096]
+trajectory_seeds: [0, 1]
+controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+reference_margin_seed: 20260804
+shard_count: 8
+
+generation:
+  max_reasoning_tokens: 4096
+  max_finalization_tokens: 32
+  finalization_seed: 314159
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+
+reliability:
+  prefix_limit: 10000
+  rollout_seeds: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007]
+  requirement: every_actionable_prefix_exactly_once
+
+models:
+  qwen3-8b:
+    id: Qwen/Qwen3-8B
+    revision: b968826d9c46dd6066d109eabc6255188de91218
+    dtype: bfloat16
+    local_files_only: true
+    final_trajectory_records: math500-qwen3-8b/trajectories/merged/m1_records.jsonl
+    final_trajectory_sha256: dd831fbece0634bebabb8be431ae2d9b0e4319da9dcfa99040479d73956b2435
+    final_feature_manifest: math500-qwen3-8b/features/causal-4096/feature_manifest.jsonl
+    final_feature_manifest_sha256: a31e8510c65fbc3ceca473b50242e71bbbe3aea972a51df798219471f0c27a57
+  deepseek-r1-distill-llama-8b:
+    id: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+    revision: 6a6f4aa4197940add57724a7707d069478df56b1
+    dtype: bfloat16
+    local_files_only: true
+    final_trajectory_records: math500-deepseek-r1-distill-llama-8b/trajectories/merged/m1_records.jsonl
+    final_trajectory_sha256: 88142d3afdc82f67a86d59b97d8a5622ad6a0e3c402e0ce79854deb8a6d46f70
+    final_feature_manifest: math500-deepseek-r1-distill-llama-8b/features/causal-4096/feature_manifest.jsonl
+    final_feature_manifest_sha256: e9749c580b3c669520bd24fad450301d778ccab9d3bb5be3aa88ace2e2b88a7f
+
+utility:
+  lambda_cost: 0.8
+  lambda_damage: 0.5
+  controller_overhead_tokens: 0.0
+  cost_mode: fixed_budget_normalized
+  fixed_budget_tokens: 1024.0
+
+controller:
+  controller_dim: 128
+  gru_hidden_size: 128
+  gru_layers: 2
+  dropout: 0.1
+  allow_long: false
+  use_gru: true
+
+loss_weights:
+  policy: 1.0
+  utility: 1.0
+  correctness: 1.0
+  damage: 1.0
+  ranking: 0.2
+  calibration: 0.1
+
+training:
+  validation_ratio: 0.2
+  epochs: 30
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  deterministic: true
+
+common_margin_selection:
+  split: development_calibration_only
+  reference_training_seed: 20260804
+  controllers: [murac-full, murac-damage-disabled]
+  candidates: exact_observed_stop_minus_continue_gaps_and_nextafter
+  objective: mean_utility_across_both_controllers
+  lambda_cost: 0.8
+  lambda_damage: 0.5
+  fixed_budget_tokens: 1024.0
+  tie_break:
+    - higher_mean_utility
+    - higher_accuracy
+    - lower_mean_total_tokens
+    - larger_stop_margin
+  reuse: same_margin_for_both_variants_and_all_five_training_seeds
+
+analysis:
+  primary_comparison: murac-full_minus_murac-damage-disabled
+  outcomes:
+    - accuracy
+    - mean_total_tokens
+    - negative_flip_incident_rate
+    - premature_stop_error_rate
+    - prevented_full_budget_damage_rate
+  prediction_head: damage_short
+  uncertainty: item_cluster_bootstrap_with_decoder_seeds_nested_within_item
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260804
+  training_seed_summary: [mean, sample_sd, min, max, positive_count, negative_count]
+  interpretation: >-
+    Horizon-specific results are reported separately from the historical V5
+    zero-shot long-budget stress test. DeepSeek sparse harmful events are
+    treated as an explicit limitation, not pooled away.
+
+fail_closed_checks:
+  - clean_committed_code_and_frozen_manifest_before_generation
+  - no_math500_or_confirmation_overlap_with_development
+  - one_4096_collection_with_causal_prefix_views
+  - no_post_horizon_tokens_features_or_reliability_labels_in_any_view
+  - separate_scalar_normalizer_fit_for_each_model_horizon
+  - development_only_common_margin_selection
+  - final_test_replay_forbids_margin_calibration
+  - no_outcome_guided_hyperparameter_or_protocol_change

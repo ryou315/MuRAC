@@ -1,0 +1,9 @@
+run_id: murac-m2-expected-oracle-minimal-qwen3-8b
+trajectory_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+reliability_records: artifacts/m1/expected-labels-minimal-qwen3-8b/merged/reliability_records.jsonl
+lambda_cost: [0.0, 0.1, 0.2, 0.4, 0.8, 1.6]
+lambda_damage: [0.0, 0.5, 1.0]
+controller_overhead_tokens: 0.0
+allow_long: false
+output_dir: artifacts/m2/expected-oracle-minimal-qwen3-8b
+

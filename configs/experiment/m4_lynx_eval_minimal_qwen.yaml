@@ -1,0 +1,10 @@
+run_id: murac-m4-lynx-eval-minimal-qwen3-8b
+trajectory_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/m3/features-minimal-qwen3-8b/merged/feature_manifest.jsonl
+training_report: artifacts/m4/lynx-train-minimal-qwen3-8b/training_report.json
+weights: artifacts/m4/lynx-train-minimal-qwen3-8b/lynx.safetensors
+validation_ratio: 0.2
+confidence: [0.80, 0.90, 0.95]
+device: cuda:0
+output_dir: artifacts/m4/lynx-eval-minimal-qwen3-8b
+

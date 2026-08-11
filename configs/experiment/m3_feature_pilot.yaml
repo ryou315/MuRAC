@@ -1,0 +1,9 @@
+run_id: murac-m3-feature-pilot-qwen3-8b
+input_records: artifacts/m1/label-pilot-qwen3-8b/merged/m1_records.jsonl
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+output_dir: artifacts/m3/features-qwen3-8b/default

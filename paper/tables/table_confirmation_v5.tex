@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Prospectively locked 200-item MATH confirmation cohort with a
+disclosed post-outcome gold-scoring correction. Event rates use 400 frozen
+trajectories per model and show item-clustered 95\% intervals. Controller
+columns summarize five frozen training seeds as mean (sample SD) for the
+damage-enabled-minus-disabled contrast. All reported totals follow the declared
+generated-output-token ledger.}
+\label{tab:confirmation-v5}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Model & Trajectory incidence & Trajectory repair incidence & $\Delta$ accuracy & $\Delta$ generated-output tokens \\
+\midrule
+Qwen3-8B & 0.0625 $[0.0400,0.0900]$ & 0.3475 $[0.2875,0.4125]$ & $-0.0115$ (0.0452) & $-13.8660$ (138.2166) \\
+DeepSeek-R1-Distill-Llama-8B & 0.1250 $[0.0900,0.1650]$ & 0.4500 $[0.3900,0.5125]$ & $-0.0125$ (0.0280) & $-47.9385$ (107.3441) \\
+\bottomrule
+\end{tabular}%
+}
+\begin{minipage}{0.98\textwidth}\small
+$\Delta$ is damage-enabled minus matched damage-disabled. Qwen accuracy signs
+were four negative and one positive; DeepSeek signs were one negative and four
+zero. The report uses a disclosed post-outcome correction of gold extraction;
+cohort membership and all generated payloads remain hash-verified unchanged.
+\end{minipage}
+\end{table}

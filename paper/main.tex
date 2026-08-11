@@ -1,0 +1,1249 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+% Numerical results are generated from frozen v4 and prospectively gated v5/v6
+% artifacts. Withdrawn v2/v3 results remain only in the supplementary audit.
+
+\usepackage{amsmath,amssymb,array,booktabs,multirow}
+\usepackage{algpseudocode}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\newfloat{algorithm}{tbp}{loa}
+\floatname{algorithm}{Algorithm}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{microtype}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{3em}
+\hfuzz=3pt
+
+\journal{Neurocomputing}
+
+% Numerical policy summaries are generated directly from frozen artifacts.
+\input{result_macros}
+\newcommand{\codeurl}{an anonymous archival repository; the release URL will be
+inserted in the submission metadata}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Does Modeling Harmful Continuation Improve Reasoning-Time Control?\\
+A Controlled Study in Mathematical Reasoning Models}
+
+\author[agnes]{Zhi Ling\fnref{equal}}
+\ead{zhi.ling@kiwiar.com}
+\ead[url]{https://orcid.org/0009-0003-2787-156X}
+
+\author[chalmers]{Zhuo Chen\corref{corresponding}\fnref{equal}}
+\ead{zhuoc@chalmers.se}
+\ead[url]{https://orcid.org/0009-0007-7510-8648}
+
+\author[hrbust]{Shuhao Liu}
+\ead{2420610137@stu.hrbust.edu.cn}
+\ead[url]{https://orcid.org/0009-0000-2996-9868}
+
+\author[agnes]{Yu Yan}
+\ead{yu.yan@kiwiar.com}
+\ead[url]{https://orcid.org/0009-0006-4410-4444}
+
+\author[agnes]{Ziyi Kuang}
+\ead{ziyi.kuang@kiwiar.com}
+\ead[url]{https://orcid.org/0009-0003-6335-6602}
+
+\cortext[corresponding]{Corresponding author.}
+\fntext[equal]{These authors contributed equally.}
+\address[agnes]{Agnes AI, Kiwiar Co., Ltd., Singapore}
+\address[chalmers]{Chalmers University of Technology, SE-412 96 Gothenburg, Sweden}
+\address[hrbust]{Harbin University of Science and Technology}
+
+\begin{abstract}
+Additional inference can improve reasoning models, but reasoning quality is not
+monotonic: a checkpoint that is currently correct can become incorrect after
+continuation. Whether this transition can be predicted prospectively and used
+to improve adaptive stopping remains unclear. MuRAC is a controlled framework
+that separates harmful-continuation existence, prospective predictability, and
+decision-level exploitability. We evaluate two open-weight 8B model lineages on
+mathematical reasoning benchmarks, multiple reasoning horizons, five frozen
+controller-training seeds, exact matched accuracy--generated-output-token
+comparisons, and a
+retrospective oracle diagnostic. A prospectively locked 200-item MATH
+confirmation cohort is reported with a disclosed post-outcome gold-scoring
+correction. In horizon-adapted MATH-500 evaluation, trajectory-level
+harmful-continuation incidence ranged from 7.3--16.1\% for Qwen and
+9.4--12.8\% for DeepSeek, whereas adjacent-transition harmful-event prevalence
+was 2.43--3.54\%. Damage-prediction AUPRC means were 0.059--0.150 in this
+rare-event regime. At rule-defined median targets within the observed common
+overlap, the
+retrospective oracle improved accuracy by 2.50--3.40 percentage points in every
+seed and model--cohort cell; at matched accuracy it reduced generated-output
+tokens in every seed. The learned mechanism did not reproduce this diagnostic
+separation:
+horizon-adapted matched-token contrasts ranged from $-1.46$ to $+0.50$
+percentage points, and matched-accuracy token contrasts changed direction
+across seeds. Harmful continuation can be observable and clairvoyantly
+action-relevant under the frozen replay without its signal being sufficiently
+recovered and exploited by the evaluated predictor and controller.
+\end{abstract}
+
+\begin{keyword}
+large language models \sep adaptive computation \sep early exit \sep
+test-time scaling \sep risk-aware inference \sep mathematical reasoning
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+\label{sec:introduction}
+
+Test-time computation is an important scaling axis for language models.
+Additional inference can improve difficult answers, but it also adds cost, and
+the useful amount depends on both the problem and the state of an individual
+reasoning trajectory \cite{snell2024scaling}. A controller must therefore
+decide at an intermediate prefix whether to stop and return an answer or spend
+more computation.
+
+More reasoning is not monotonically beneficial. A continuation may repair an
+incorrect answer, leave the answer unchanged while consuming tokens, or replace
+an already correct answer with an incorrect one. We call the third outcome
+\emph{transition damage}. It is asymmetric: incorrect-to-correct continuation
+is beneficial, while correct-to-incorrect continuation is harmful under the
+same forced-answer readout. Aggregate accuracy can rise with budget even when
+individual trajectories undergo such reversals.
+
+Existing stopping systems primarily model future reward, confidence, answer
+stability or arrival, and lost-correct or premature-stop risk
+\cite{liu2025answerconvergence,zabounidis2025reforc,akgul2025lynx,
+nagle2026terminator,wang2026conformal,dong2026learnstop}. These signals can make
+additional computation controllable, but the independent decision value of an
+explicit forward correct-to-incorrect term remains unclear. Transition damage
+may exist yet be too rare, poorly predicted, redundant with future-reward
+signals, or inactive at the selected operating point.
+
+We ask a deliberately falsifiable question: if harmful continuation can be
+estimated, does modeling it explicitly improve reasoning-time control after
+holding trajectories, checkpoint opportunities, information, accounting, and
+selection rules fixed? Evidence that transitions exist or are predictable is
+not evidence that the term changes deployed decisions. We therefore separate
+\emph{existence}, \emph{predictability}, and \emph{exploitability}; a null,
+heterogeneous, or adverse exploitability result answers the research question.
+
+MuRAC (Marginal-Utility and Risk-Aware Compute allocation) is the experimental
+framework for separating the existence, predictability, and exploitability of
+harmful continuation. It observes frozen model states at fixed checkpoints,
+combines multi-depth hidden summaries with online scalar signals and checkpoint
+history, and predicts current correctness, future correctness, transition
+damage, and action scores. Its deployed score head is supervised by a
+horizon-pooled open-loop Monte Carlo surrogate. The label selects one plan for
+pooled nominal horizons and cannot condition the later action on a sampled
+next state; it is not a Bellman-consistent feedback target.
+
+The controlled evaluations use two open-weight 8B model lineages, paired
+decoder seeds, public mathematics benchmarks, and declared generated
+probe-output-token accounting. They include five controller-training seeds,
+frozen operating-margin sweeps, retrospective oracle and exact matched-frontier
+diagnostics, a horizon-adapted 1024/2048/4096-token family, and a prospectively
+locked 200-item MATH confirmation cohort with a disclosed post-outcome
+gold-scoring correction. Published systems are discussed by name,
+whereas empirical displays
+label their matched signal-family adaptations functionally. This distinction
+prevents a shared replay framework from being mistaken for native reproduction.
+
+The paper makes four contributions. First, it formalizes checkpoint-level
+beneficial, neutral or wasteful, and harmful continuation within a framework
+that separates event existence, prospective predictability, and decision-level
+exploitability. Second, a multi-seed, multi-horizon evaluation shows that
+trajectory-level incidence remains observable beyond the original short-budget
+regime while adjacent-transition prevalence remains rare; it does not imply
+increasing per-step danger. Third, exact matched
+accuracy--generated-output-token analysis finds no stable independent frontier
+improvement from the learned damage mechanism, while a retrospective,
+clairvoyant positive control quantifies construct-validity separation under a
+frozen 0.5 perturbation and strict nondeployability boundary. Fourth, frozen
+artifacts and text-free
+row-level outcomes support reproducible analysis with explicit statistical and
+accounting boundaries. The contribution is this controlled decomposition and
+empirical diagnosis, not another claim of general early-exit superiority.
+
+\section{Related work}
+\label{sec:related}
+
+\subsection{Test-time allocation and stopping}
+
+Test-time scaling trades additional inference computation for answer quality,
+but problem difficulty is heterogeneous \cite{snell2024scaling}. The s1 system
+demonstrates direct budget forcing by truncating reasoning or appending a
+continuation cue \cite{muennighoff2025s1}, while a recent survey distinguishes
+fixed-budget controllability from input-adaptive allocation
+\cite{alomrani2025budget}. Verifier-based sampling instead spends compute across
+complete candidate solutions \cite{cobbe2021verifiers}; our concern is an
+online stop/continue decision within one trajectory.
+
+This decision has a classical finite-horizon stopping and metareasoning lineage:
+an agent compares acting now with the expected value and cost of further
+computation \cite{puterman1994mdp,peskir2006optimal,russell1991limited,
+hay2012selecting}. OS-Pruner applies that perspective directly to chain-of-
+thought pruning through an explicit accuracy--length utility
+\cite{ehab2026ospruner}. Re-FORC is the closest reward-forecasting system: it
+predicts future reward over additional-token horizons and applies a
+cost-sensitive allocation rule \cite{zabounidis2025reforc}. MuRAC does not claim
+the standard stop-versus-continue maximization as novel. Its narrower question
+is whether explicitly labeling correct-to-incorrect continuation events changes
+decisions beyond future-reward forecasting under matched information,
+selection, and accounting.
+
+\subsection{Signals for learned and training-free exits}
+
+Existing stoppers use several signals. Answer Convergence studies output
+consistency, an end-signal intervention, and a supervised internal-activation
+stopper \cite{liu2025answerconvergence}. Thought Calibration probes hidden
+representations for a plateau in novel reasoning \cite{wu2025thoughtcalibration},
+whereas Knowing Before Saying predicts eventual chain-of-thought success from
+representations available before completion \cite{afzal2025knowing}. LYNX uses
+hidden-state probes at natural reasoning cues with calibrated exit decisions
+\cite{akgul2025lynx}; TERMINATOR learns first-answer-arrival positions
+\cite{nagle2026terminator}; and LearnStop combines prefix-observable scalar
+features without requiring hidden states \cite{dong2026learnstop}. These works
+forecast sufficiency, convergence, success, or arrival. MuRAC additionally
+labels a paired transition conditional on the same forced-finalization protocol.
+
+Recent 2026 systems make this comparison sharper. DTSR asks a model to assess
+thought sufficiency, ESTAR combines a trajectory classifier with learned stop
+signals, and TRACE aggregates answer consistency and confidence trajectories
+\cite{xiang2026thinking,wang2026estar,li2026trace}. They target safe sufficiency
+or temporal convergence rather than an asymmetric correct-to-incorrect label.
+MuRAC does not reproduce their native training or serving stacks; instead it
+isolates whether damage-labeled supervision adds value inside one matched replay
+framework.
+
+Three especially close 2026 studies further delimit the contribution. HCC
+diagnoses post-conclusion continuation in answer-correct SFT traces and removes
+suffixes as a training-data intervention \cite{he2026harmful}; it does not test
+an inference-time forced-finalizer controller. PUMA combines semantic-redundancy
+detection with answer verification for inference-time exit \cite{min2026puma};
+it targets convergence rather than an explicit correct-to-incorrect transition
+label. Statistical Early Stopping monitors uncertainty and supplies sequential
+and finite-sample premature-stop guarantees \cite{xie2026statistical}; MuRAC
+instead asks whether paired damage supervision changes matched replay and makes
+no corresponding guarantee.
+
+Training-free methods provide a secondary axis. Dynamic Early Exit monitors
+trial-answer confidence at reasoning-transition cues \cite{yang2025dynamic};
+ASAG uses attention-state changes \cite{li2026asag}; and REFRAIN combines a
+redundancy discriminator with adaptive thresholding \cite{sun2026refrain}.
+They motivate semantic-checkpoint and scalar controls but are not primary paired
+comparisons: the frozen replay lacks their complete native attention,
+discriminator, or cue-point signals. Substituting weakened surrogates would
+misrepresent the published systems.
+
+\subsection{Harmful continuation, calibration, and risk}
+
+The closest phenomenon studies distinguish redundant from harmful overthinking
+and report cases in which longer budgets abandon previously correct answers
+\cite{caldarella2026thinking,zhou2026overthinking}. The latter study reports
+diminishing marginal returns and instances in which longer budgets abandon
+previously correct answers. Intrinsic
+self-correction without external feedback can likewise degrade reasoning
+accuracy \cite{huang2024selfcorrect}. These findings establish that longer or
+revised reasoning is not uniformly benign. MuRAC differs in estimand and scope.
+It measures a within-trajectory, forced-finalizer-mediated transition at fixed
+checkpoints and tests a deployed controller. It does not infer a change in the
+model's latent belief or claim that all longer reasoning is harmful.
+
+Selective prediction trades coverage against risk through abstention
+\cite{elyaniv2010selective,geifman2017selective}, and calibrated probabilities
+remain necessary for threshold decisions \cite{guo2017calibration}. Conformal
+Thinking controls premature-stop and unsolvability risks
+\cite{wang2026conformal}; LYNX also uses split conformal calibration
+\cite{akgul2025lynx}. MuRAC's $\lambda_d$ instead scalarizes a risk preference,
+as in risk-sensitive or constrained decision formulations
+\cite{howard1972risk,altman1999constrained}; it is not a distribution-free
+guarantee. We therefore report accuracy, cost, event rates, calibration, and
+complete operating curves separately rather than treating one utility weight as
+a universal deployment setting.
+
+\section{Problem formulation}
+\label{sec:problem}
+
+\subsection{Checkpoint process and interventions}
+
+Let a frozen reasoning model generate a token trajectory under a maximum
+reasoning budget $b_J$ and checkpoints $0<b_0<\cdots<b_J$. At checkpoint $j$,
+the observable state $s_j$ contains only the prompt, the generated prefix up to
+$b_j$, exposed hidden states, and features computable from these quantities.
+For each prefix, a deterministic operator $\operatorname{Finalize}(s_j)$ asks
+the same frozen model to return a short answer under a fixed decoding protocol.
+The resulting correctness label is $Y_j\in\{0,1\}$. Forced-finalization tokens
+are charged whenever an online method would require the probe; offline label
+construction is reported separately from serving cost.
+
+For a continuation from checkpoint $j$ to $k$, define asymmetric transition
+damage
+\begin{equation}
+  D_{j,k}=\mathbb{1}[Y_j=1\wedge Y_k=0].
+  \label{eq:damage}
+\end{equation}
+The reverse transition is not damage because it converts an incorrect prefix
+into a correct answer. We additionally report terminal damage and premature
+stop errors, but do not conflate them with Eq.~\eqref{eq:damage}. Importantly,
+$D_{j,k}$ is a change in correctness under the standardized forced-answer
+readout. It does not establish that the model's latent belief was correct and
+then became incorrect, nor that a user-visible natural answer would have
+changed. We use \emph{damage} only as shorthand for this operational event.
+
+\subsection{Finite-horizon decision objective}
+
+The controller chooses $\mathcal{A}_j=\{\textsc{Stop},\textsc{Continue}\}$ in a
+finite-horizon checkpoint process \cite{puterman1994mdp,peskir2006optimal}.
+An exploratory \textsc{Long} action skips the next controller invocation. It is
+omitted from the primary method because two short continuations retain an
+intermediate stopping option. With additive generation cost and zero invocation
+overhead, they therefore weakly dominate one long continuation. The action is
+retained only as a prespecified overhead sensitivity analysis.
+
+Let $B=1024$ be the configured maximum reasoning budget, known before an item
+is observed. All primary token costs use this fixed denominator; the realized
+last checkpoint is never a scale parameter. With cost weight
+$\lambda_c\geq0$ and damage weight $\lambda_d\geq0$, a stopped trajectory at
+checkpoint $j$ has utility
+\begin{equation}
+  U_j=Y_j-\lambda_c(b_j+f_j)/B-\lambda_d N_j,
+  \label{eq:utility}
+\end{equation}
+where $f_j$ is charged finalization cost and $N_j$ records the specified
+correct-to-incorrect continuation incidents encountered before stopping. This
+scalarization is a preference contract, not a safety guarantee
+\cite{howard1972risk,altman1999constrained}. We therefore
+also report accuracy, tokens, and event rates separately and provide the full
+evaluated margin grid.
+
+\subsection{Open-loop surrogate and information boundary}
+
+Each training prefix receives $K=8$ stochastic continuations with fixed,
+nested seeds. The records contain correctness, finalization cost, and nominal
+budget at each future horizon, but they do not contain the hidden and scalar
+features of each sampled future prefix. For the implemented binary controller,
+let $\bar p_t$, $\bar f_t$, and $\bar d_{t,t+1}$ denote the pooled empirical
+means at nominal horizon $t$. The training surrogate is
+\begin{align}
+\bar Q_t^{\textsc{Stop}}
+  &=\bar p_t-\lambda_c\bar f_t/B,\\
+\bar Q_t^{\textsc{Continue}}
+  &=\bar V_{t+1}-\lambda_c(b_{t+1}-b_t+o)/B
+    -\lambda_d\bar d_{t,t+1},\\
+\bar V_t&=\max\{\bar Q_t^{\textsc{Stop}},
+                       \bar Q_t^{\textsc{Continue}}\}.
+\label{eq:openloop}
+\end{align}
+The maximum in Eq.~\eqref{eq:openloop} selects one plan for the pooled nominal
+horizons. It does not select a different future action after observing each
+sampled next state. Consequently, these labels are an open-loop Monte Carlo
+surrogate, not Bellman-optimal feedback values. A state-conditional target
+would require sampled next-prefix features and a cross-fitted target model;
+those data were not archived and the manuscript makes no claim to have
+reconstructed them.
+
+The deployed decision does not directly threshold the predicted damage
+probability. Damage supervision enters in two places: it shapes the
+\textsc{Continue} target in Eq.~\eqref{eq:openloop}, and it trains the auxiliary
+damage head in Eq.~\eqref{eq:loss}. The enabled-versus-disabled intervention
+therefore tests this damage-labeled target shaping plus auxiliary multi-task
+supervision. It does not rule out every possible plug-in transition-risk
+controller or decision rule.
+
+For diagnosis only, the suffix oracle solves a separate dynamic program after
+seeing every outcome on each sampled path and then averages the pathwise
+values. It is optimistic because it uses future information unavailable to the
+deployed controller. We also report a single-realization suffix oracle. Neither
+oracle is used as deployable-policy evidence.
+
+\section{Damage-aware open-loop controller}
+\label{sec:method}
+
+\subsection{Checkpoint representation}
+
+At each checkpoint, MuRAC samples hidden states from relative depths
+$\{25\%,50\%,75\%,100\%\}$ of the base model. For each depth it concatenates
+the last-token state with the mean and standard deviation over the most recent
+up to 32 reasoning tokens. Independent learned projections map these summaries
+to a common space, and learned attention pools across depth.
+
+The scalar branch contains normalized reasoning length, remaining budget,
+checkpoint index, next-token entropy, mean and variance of recent token
+entropy, top-one/top-two probability margin, cosine and normalized $\ell_2$
+hidden-state drift, repeated 3- and 4-gram ratios, newline frequency, and
+discourse-transition-word frequency. Scalars are standardized using only the
+probe-training partition. A projection of the scalar vector is fused with the
+pooled hidden representation.
+
+For the reported v4 controllers, both budget-derived scalars use the configured
+1024-token maximum: at checkpoint length $\ell_j$, normalized length is
+$\ell_j/1024$ and remaining budget is $(1024-\ell_j)/1024$, clipped to $[0,1]$.
+For each V6 horizon-adapted view, the corresponding feature coordinates are
+$\ell_j/H$ and $(H-\ell_j)/H$ for
+$H\in\{1024,2048,4096\}$, with a separately fitted normalizer. This feature
+denominator changes with the adapted horizon; the preference utility in
+Eq.~\eqref{eq:utility} deliberately retains $B=1024$. No feature uses the last
+realized checkpoint or any other property of the future suffix.
+
+\subsection{History-aware controller and heads}
+
+A two-layer GRU encodes the sequence of checkpoint representations. From its
+state, MuRAC predicts logits for current correctness $p_j$, next-checkpoint
+correctness $p_{j+1}$, and transition damage $d_{j,j+1}$. Two further heads
+predict direct policy logits and surrogate action scores. The primary online
+policy uses the score head; the direct policy head is an ablation. The source
+code retains the historical key \texttt{action\_values} for compatibility, but
+the revised interpretation is explicitly non-Bellman.
+
+For feasible checkpoint-action pairs, training minimizes
+\begin{equation}
+\begin{split}
+\mathcal L={}&w_q\mathcal L_{\mathrm{MSE}}(\widehat Q,Q)
++w_\pi\mathcal L_{\mathrm{CE}}(\widehat\pi,\pi^*)
++w_c\mathcal L_{\mathrm{BCE}}(\widehat p,p)\\
+&+w_d\mathcal L_{\mathrm{BCE}}(\widehat d,d)
++w_r\mathcal L_{\mathrm{rank}}(\widehat Q,Q)
++w_b\mathcal L_{\mathrm{Brier}}(\widehat p,p).
+\end{split}
+\label{eq:loss}
+\end{equation}
+Damage BCE uses the training-partition negative-to-positive ratio as its
+positive weight. The ranking term enforces a margin between actions with
+different target utilities. We optimize with AdamW, gradient clipping, and
+validation-loss checkpoint selection. All controller choices, loss weights,
+and stop margins are selected on development data. The major-revision rerun
+retrained every affected controller with the fixed cost scale and selected its
+margin from the same prespecified development grid before any revised
+final-test replay.
+
+\subsection{Online decision rule}
+
+At checkpoint $j$, infeasible actions are masked. MuRAC stops when
+\begin{equation}
+  \widehat Q_j^{\textsc{Stop}}
+  \geq \widehat Q_j^{\textsc{Continue}}+m,
+\end{equation}
+where $m$ is a frozen, model-specific stop margin. Otherwise generation resumes
+to the next checkpoint. The final checkpoint always stops. Qwen3-8B uses
+$m=0.00$ and DeepSeek-R1-Distill-Llama-8B uses $m=0.50$, selected exclusively
+on development data.
+
+\begin{algorithm}[t]
+\caption{MuRAC online checkpoint control}
+\label{alg:murac}
+\begin{algorithmic}[1]
+\Require Prompt $x$, checkpoints $b_0{:}b_J$, frozen model $f$, controller $g$
+\State Initialize checkpoint history $h\gets\varnothing$
+\For{$j=0,\ldots,J$}
+  \State Generate or resume $f$ until $b_j$ or natural termination
+  \State Construct online hidden and scalar features $z_j$
+  \State $(\widehat Q_j,\widehat p_j,\widehat d_j),h\gets g(z_j,h)$
+  \If{$j=J$ or $\widehat Q_j^{\textsc{Stop}}
+      \geq\widehat Q_j^{\textsc{Continue}}+m$}
+    \State \Return $\operatorname{Finalize}(s_j)$
+  \EndIf
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/figure1_method.pdf}
+\caption{\textbf{MuRAC checkpoint control and supervision.}
+\textbf{a}, A frozen reasoning trajectory is observed at predeclared token
+checkpoints and either stopped or continued.
+\textbf{b}, Repeated continuations are pooled by nominal horizon before one
+open-loop continuation plan is optimized. Sampled next-prefix features are not
+stored, so this supervision is not a state-conditional Bellman backup.
+\textbf{c}, Multi-depth hidden summaries and online scalar features are fused
+and encoded across checkpoints by a GRU; auxiliary heads predict correctness
+and transition damage, while the deployed head predicts surrogate action
+scores.}
+\label{fig:method}
+\end{figure}
+
+\section{Experimental design}
+\label{sec:experiments}
+
+\subsection{Models, data, and frozen generation}
+
+We use Qwen3-8B \cite{yang2025qwen3} as the development and primary model and
+DeepSeek-R1-Distill-Llama-8B \cite{deepseek2025r1} as a cross-architecture
+replication. Exact repository revisions are recorded in every artifact. The
+original controller and its learned baselines use development items from GSM8K
+\cite{cobbe2021verifiers}. No final-evaluation outcome is used for fitting,
+calibration, threshold selection, or ablation choice. The major-revision
+controller and its stop margin are fitted and selected only on the same
+item-disjoint development roles.
+
+The original frozen evaluation uses all 500 MATH-500 items, derived from the
+MATH benchmark \cite{hendrycks2021math}, and all 60 public AIME questions from
+2024 and 2025. Each item has two generation seeds. Sampling uses temperature
+$0.6$, top-$p$ $0.95$, reasoning checkpoints $\{128,256,512,1024\}$, and a
+1024-token maximum reasoning budget. Deterministic forced finalization allows
+at most 32 tokens. We report the exact dataset and model revisions, tokenizer
+checks, prompts, and random seeds with the artifact bundle.
+
+The prospective budget-sensitivity study extends the same generation protocol
+to checkpoints $\{128,256,512,1024,2048,4096\}$ and maximum horizon 4096 on
+MATH-500 and AIME. It retains both decoder seeds and the fixed finalization
+seed. Before any new outcome was accepted, a start gate bound the code commit,
+manifest, and all four immutable v4 common-prefix inputs. The collector aborts
+unless prefix hashes, forced-finalization text, and correctness at every common
+checkpoint match v4 exactly. Existence, predictability, and exploitability are
+then analyzed separately at full horizons 1024, 2048, and 4096 without
+outcome-guided retuning. If a trajectory reaches a verified natural EOS before
+a nominal horizon, its terminal answer and correctness are carried forward:
+the model cannot consume additional reasoning tokens after termination. The
+report gives exact-checkpoint and carried-forward counts separately.
+
+For exploitability, the controller weights, training normalizer, and frozen
+margin remain those learned under the 1024-token contract. The replay
+recomputes normalized length and remaining-budget scalars using the 4096-token
+denominator and evaluates checkpoint indices beyond the training horizon.
+Consequently, this is a zero-shot horizon-transfer/extrapolation stress test of
+a 1024-trained controller, not an evaluation of a controller retrained or
+recalibrated for 4096 tokens. Common-prefix identity protects the base-model
+trajectory estimand, but it does not make the controller features identical
+across horizons.
+
+We therefore add a separately gated horizon-adapted family. The V6 controller
+protocol was frozen before its adapted-controller outputs were inspected. A set
+of 500 extractable items was selected deterministically from the public MATH
+training split, with zero exact-question overlap with MATH-500 or the locked
+confirmation cohort. The frozen roles are 281 probe-training, 75
+probe-validation, 62 calibration, and 82 development-evaluation items. For
+each model and decoder seed, one 4096-token collection supplies validated
+horizon-truncated prefix views at 1024, 2048, and 4096 tokens; every view removes later
+features and reliability labels. Eight repeated continuations label each
+actionable development prefix. A separate scalar normalizer and full or
+damage-disabled controller are fitted for each model--horizon combination
+under the same five training seeds. One common margin is selected on the 62
+calibration items with reference seed 20260804 and then reused for both
+controller variants and all five seeds. Final MATH-500 replay contains exactly
+500 items and 1,000 trajectories per model and horizon and forbids margin
+calibration or other final-test retuning.
+
+The underlying MATH-500 trajectories and base outcomes had been inspected in
+earlier revision rounds. This is therefore a preregistered corrective robustness
+study on known-results trajectories, not an outcome-independent confirmation.
+Protocol freezing protects the V6 controller comparison from output-guided
+selection; it does not make the historical base trajectories newly unseen.
+
+The corresponding controller-only frontier replay enumerates every exact
+stop-minus-continue action-value gap and collapses duplicate trajectory stop
+signatures. Within each model and horizon, matched-token targets are restricted
+to the overlap across both controllers and all five seeds, and matched-accuracy
+comparisons use only exact observed points. Interpolation and extrapolation are
+forbidden; a point outside the frozen token caliper is undefined rather than
+imputed. This family removes the historical zero-shot feature-coordinate and
+training-domain confounds, but it remains an in-domain two-model experiment and
+does not select a deployment policy.
+
+The prospectively locked confirmation cohort contains 200 official public MATH
+test items
+selected without gold-answer or model-outcome inspection after exact exclusion
+of every MATH-500 overlap. Its item list, code revision, two decoder seeds,
+checkpoints, controller weights from all five training seeds, stop margins, and
+analysis were locked before evaluation. Each model therefore contributes 400
+new trajectories. The cohort is an independent item confirmation within
+mathematics, not evidence of cross-domain generalization.
+The first scoring pass produced an implausible all-zero report because the
+dataset adapter had stored each complete worked solution rather than its final
+boxed answer as the gold field. That report is invalid. A post-outcome,
+hash-gated correction extracted the final balanced boxed gold answer and
+recomputed only scoring and derived transition annotations; cohort membership,
+all generated tokens/text, features, controllers, margins, and analysis rules
+were unchanged. Cohort membership and every generated payload remain
+hash-verified unchanged; the post-outcome correction altered only gold
+extraction, scoring, and derived transition annotations. We therefore describe
+the result as a prospectively locked cohort with a disclosed post-outcome
+gold-scoring correction.
+
+Implementation corrections and withdrawn-result chronology are documented in
+the Supplement rather than used as scientific narrative. In brief, v2/v3
+learned-policy results are withdrawn; v4 fixes every primary cost denominator
+at $B=1024$, identifies Eq.~\eqref{eq:openloop} as open-loop, retrains affected
+controllers, and reruns their evaluations. Because those corrections occurred
+after earlier outcomes were known, the v5 cohort above supplies a distinct
+prospectively locked confirmation, subject to the disclosed scoring correction.
+
+\subsection{Adapted baselines and fairness}
+
+The primary empirical family comprises a reward-forecasting controller,
+hidden-state confidence controller, first-arrival controller, conformal-risk
+controller, and lost-correct-risk controller, plus a fixed 512-token policy
+and the strongest development-selected scalar policy.
+Additional fixed budgets are 128, 256, and 1024 tokens. All methods replay the
+same model trajectories and receive no information from later checkpoints.
+Learned probes use item-disjoint development roles; conformal thresholds use a
+separate calibration role. Final-test loaders reject outcome-based
+recalibration. The comparison reports both the named frozen operating point and
+the full prespecified operating curve to prevent post-hoc point selection.
+
+These functional labels denote the Re-FORC-style forecaster,
+LYNX-style fixed-checkpoint probe, TERMINATOR-style checkpoint predictor,
+Conformal Thinking-style fixed-checkpoint probe, and LearnStop-style scalar
+policy shared-framework adaptations, respectively.
+They are not native or bit-identical reproductions. They implement each paper's
+central signal family and an analogous stopping rule while
+using common fixed checkpoints, stored prefixes, finalization, splits, and
+accounting. The Supplement gives a method-by-method deviation table and marks
+which guarantees do and do not survive the adaptation. No native-system
+superiority claim is made.
+
+We additionally evaluate a rule-faithful Answer Consistency controller inspired
+by Answer Convergence \cite{liu2025answerconvergence}. It queries greedy answers
+at visible sentence-like boundaries and stops after three identical consecutive
+answers. Every probe output through the stopping decision is charged. The
+protocol uses deterministic visible punctuation rather than NLTK Punkt, frozen
+Qwen3-8B trajectories and prompts rather than the paper's model versions, and
+offline replay rather than native serving latency; it is therefore labeled an
+adaptation and not an equivalence reproduction.
+
+\subsection{Metrics and statistical analysis}
+
+Policy metrics are answer accuracy, reasoning tokens, reported generated-output
+tokens including forced finalization, correct-to-incorrect incidents, beneficial
+flips captured, premature-stop errors, and full-budget damage prevented.
+Controller heads are
+assessed with area under the precision--recall curve, Brier score, expected
+calibration error, and prevalence.
+
+The item is the independent sampling unit. Because two trajectory seeds share a
+question, paired primary table analyses and checkpoint-dynamics intervals use
+item-clustered bootstrap resampling with 10,000 replicates. The descriptive v5
+operating-curve intervals instead follow their frozen curve protocol: 2,000
+item-clustered replicates with both seeds retained within each sampled item.
+Both analyses use seed 20260804. Paired item-level Wilcoxon tests compare
+continuous metrics. Exact McNemar tests on matched trajectories are reported
+only as sensitivity analyses. Holm correction is applied within each frozen
+metric family. AIME is treated as a small-sample analysis; effect sizes and
+intervals take precedence over dichotomous significance declarations.
+
+The two decoder seeds characterize generation variability within an item and
+are nested within item-clustered resampling. Controller-training uncertainty is
+estimated separately by five deterministic optimizer seeds for the full and
+damage-disabled controllers and matched comparators. We report the mean,
+sample standard deviation, minimum, maximum, sign, rank, and selected-margin
+stability across training seeds. Within-seed item/decoder intervals and
+between-training-seed summaries answer different questions and are never pooled
+as interchangeable replicates. Bootstrap seeds control Monte Carlo resampling
+only.
+
+Throughout, ``no stable advantage'' is descriptive shorthand: across exactly
+five frozen training seeds, the observed seed range crosses zero and/or signs
+differ. It is not a preregistered hypothesis test, an equivalence test, or a
+claim about a population of optimizer seeds.
+
+For sparse binary events, the item-clustered bootstrap remains primary. Because
+an all-zero percentile bootstrap is degenerate, we additionally report a
+two-sided Clopper--Pearson interval for the sensitivity estimand \emph{any
+event in either nested seed of an item}. A zero observed count is therefore
+never presented as a zero population upper bound.
+
+\subsection{Attribution and robustness}
+
+The central attribution is a $2\times2$ intervention crossing the presence of
+the damage-prediction head with $\lambda_d\in\{0,0.5\}$. All four cells are
+evaluated at one model-specific margin selected by the full cell on development
+data, and at every common margin in the prespecified grid; cell-specific final
+margins are not used for attribution. Further development
+diagnostics remove hidden states, scalars, checkpoint history, ranking or
+calibration losses, restrict pooling to the final layer, or use the direct
+policy head. We compare fixed-token with semantic checkpoints and report
+trajectory regimes (early-correct, beneficial, harmful, oscillating, and
+unsolved). An exploratory \textsc{Long} action is retained only if measured
+controller overhead gives it nonzero net value and its frozen selection rate
+and confidence interval pass the preregistered gate.
+
+For reviewer-driven robustness, the full and damage-disabled controllers are
+also retrained under five frozen seeds. A separate margin sweep evaluates every
+predeclared common margin for every training seed while preserving the original
+primary operating point. The sweep is a stability diagnostic: ex-post best
+margins are reported but never substituted into primary or confirmation
+results. A feedback-conditional target experiment was not imputed because the
+immutable rollouts do not archive hidden/scalar features for every sampled next
+prefix; identifying that target requires new prospective data and cross-fitting.
+
+\subsection{Retrospective oracle and matched-frontier diagnostics}
+
+To separate whether the harmful-continuation event contains usable stopping
+information from whether the learned controller recovers that information, we
+freeze a retrospective positive control. For each controller-training seed, it
+starts from the matched damage-disabled action values $Q_0$ and sets
+\begin{equation}
+\begin{aligned}
+Q_{\mathrm{orc}}(\textsc{Stop})
+  &=Q_0(\textsc{Stop}),\\
+Q_{\mathrm{orc}}(\textsc{Continue})
+  &=Q_0(\textsc{Continue})
+    -0.5\,\mathbb{1}(y_j=1,y_{j+1}=0),
+\end{aligned}
+\label{eq:oracle-damage}
+\end{equation}
+only when the adjacent continuation exists. Terminal checkpoints force
+\textsc{Stop}. The oracle sees the realized next transition and is therefore
+clairvoyant, retrospective, and nondeployable; unlike the separate suffix
+upper bound, it never uses the rest of the future path. A supplemental plug-in
+replaces the binary indicator in Eq.~\ref{eq:oracle-damage} with the sigmoid of
+the same-seed full controller's short-damage logit. This narrower diagnostic
+tests whether inserting the learned score into the disabled controller is
+sufficient, but it is not a newly selected deployment policy.
+The measured headroom is specific to this frozen 0.5 perturbation and is not a
+coefficient-invariant oracle bound.
+
+We enumerate every exact deterministic action-gap threshold and collapse
+identical trajectory-level stop signatures. Within each model and cohort, the
+common observed overlap across full, damage-disabled, and oracle curves and all
+five training seeds defines three token targets (25\%, 50\%, and 75\% of the
+overlap) and a 0.05-spaced accuracy grid including its endpoints. Matched-token
+comparisons select the nearest observed point within the frozen caliper;
+matched-accuracy comparisons select the least-token observed point meeting the
+target. Interpolation and extrapolation are forbidden. Paired inference keeps
+decoder seeds nested within item and summarizes controller-training seeds
+separately. A further frozen-margin sensitivity recomputes
+$\lambda_c\in\{0.2,0.4,0.6,0.8\}$ without changing any deployed decision;
+post-hoc frozen-grid preferences are labeled exploratory and never replace a
+reported policy.
+
+\subsection{Systems accounting}
+
+Token count is hardware-independent but does not alone establish latency or
+cost savings. The ledger separates reasoning generation, forced finalization,
+hidden-state forward passes, feature construction, host transfer, controller
+inference, synchronization, and cache operations. After the v4 scientific
+results were known, we separately froze an outcome-blind 24-item MATH-500
+systems subset and measured five policies under batch-size-one and four-replica
+load. Generation is token-by-token with retained key--value caches and live
+checkpoint features; finalization is charged. Each replica receives one
+excluded warmup per policy. CUDA synchronization brackets measurements, peak
+allocated memory includes resident weights, and 20-ms NVML board-power samples
+are integrated without idle subtraction. The four-replica regime uses one
+persistent model per RTX~5090 and static round-robin assignment; it is not
+same-GPU dynamic batching. Item-bootstrap intervals use 10,000 resamples. This
+additional study does not re-estimate accuracy and supports only
+hardware-specific latency, throughput, memory, and raw-board-energy statements.
+
+The accepted v4 replays were not regenerated during v5; prospectively gated
+v5 collections and replays are reported separately.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Does harmful continuation exist?}
+
+MATH-500 accuracy increased with the checkpoint budget at the aggregate level
+(Fig.~\ref{fig:dynamics}). For Qwen, accuracy was 23.4\%, 24.2\%, 39.3\%, and
+53.6\% at the 128-, 256-, 512-, and 1024-token checkpoints, respectively. For
+DeepSeek, the corresponding estimates were 10.6\%, 10.8\%, 28.4\%, and 42.2\%.
+The latter two estimates are conditional on trajectories that reached the
+checkpoint: 990 trajectories from 498 items were available at the nominal
+512-token slot and 809 trajectories from 428 items at the final slot. Thus the
+curves do not support a claim that aggregate accuracy decreases with more
+reasoning. They do, however, hide instance-level reversals. Across adjacent
+available checkpoints, the Qwen trajectories contained 73
+correct-to-incorrect and 375 incorrect-to-correct transitions; DeepSeek
+contained 95 and 462, respectively.
+
+Two denominators are kept distinct throughout. \emph{Trajectory-level
+harmful-continuation incidence} is the fraction of trajectories containing at
+least one correct-to-incorrect continuation event. \emph{Adjacent-transition
+harmful-event prevalence} is the fraction of eligible adjacent checkpoint
+transitions that are correct-to-incorrect. The first accumulates opportunities
+over a trajectory; the second is a per-transition quantity.
+
+\begin{figure}[!tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figure2_checkpoint_dynamics.pdf}
+\caption{\textbf{Checkpoint accuracy on the frozen external trajectories.}
+Each panel contains all available trajectories for 500 MATH-500 items or 60
+AIME 2024--2025 items, with two generation seeds per item. Points are means
+and bars are item-clustered 95\% bootstrap intervals. DeepSeek trajectories
+that terminated naturally are absent from later slots; the nominal 512- and
+1024-token MATH estimates therefore use 990 and 809 trajectories,
+respectively. Horizontal positions are predeclared checkpoint slots; the
+source-data file additionally reports mean realized token counts and
+availability.}
+\label{fig:dynamics}
+\end{figure}
+
+Repeated-continuation reliability was assessed only on the disjoint development
+partition. With Qwen, 1,197 prefixes and eight continuations per prefix gave
+90.7\% agreement between one realized short continuation and the
+continuation-majority label (item-clustered 95\% interval
+$[88.9,92.4]$). With DeepSeek, 849 prefixes gave 92.8\% agreement
+($[91.0,94.6]$). The nonzero disagreement motivates the use of empirical
+expected targets rather than a single sampled future, but these development
+diagnostics are not external policy-performance evidence.
+
+\subsection{Is harmful continuation predictable?}
+
+Current-correctness prediction transferred only moderately. On Qwen MATH-500,
+$p_{\mathrm{now}}$ had area under the precision--recall curve (AUPRC) 0.567
+at prevalence 0.351, AUROC 0.687, Brier score 0.301, and 10-bin expected
+calibration error (ECE) 0.304. The DeepSeek estimates were AUPRC 0.490 at
+prevalence 0.217, AUROC 0.698, Brier score 0.143, and ECE 0.056.
+
+Damage prediction was more model dependent. On Qwen, the next-checkpoint
+damage head had AUPRC 0.053 at adjacent-transition harmful-event prevalence
+0.024 and AUROC 0.540, with Brier score 0.196 and ECE 0.404. On DeepSeek it
+reached AUPRC 0.164 at adjacent-transition prevalence 0.034 and AUROC 0.682
+(Brier 0.128, ECE 0.273). On AIME, damage labels were
+single-class, so discrimination metrics were undefined. Predictive performance
+therefore does not establish that the damage term improves a policy.
+
+\subsection{Does learned damage modeling yield stable independent gains?}
+
+\input{tables/table_training_seed_v5}
+
+On the original frozen trajectories, full-minus-damage-disabled accuracy also
+varied materially across controller-training seeds: Qwen had three negative and
+two positive contrasts (mean $-0.0038$, sample SD 0.0747), while DeepSeek had
+one negative, one positive, and three exact zeros (mean $-0.0168$, sample SD
+0.0387). A separate prespecified margin sweep found the frozen primary margin
+near-optimal for 0/5 seeds in all four model-by-controller cells under the
+declared common utility. Mean regret ranged from 0.1480 to 0.2105. We retain
+the original margins; the ex-post optima diagnose fragility and do not replace
+any primary or confirmation result.
+
+The final $2\times2$ intervention evaluated all four damage-head and
+damage-penalty cells at one common, development-selected margin per model
+(reported in the supplementary material).
+For Qwen, full minus penalty-off was $-4.2$ accuracy points
+($[-5.6,-2.9]$), $-69.3$ tokens ($[-78.0,-61.1]$), and $+3.8$ premature-stop
+points ($[2.6,5.1]$), all Holm-adjusted $p<10^{-8}$. Full minus head-off was
+$-2.7$ points ($[-4.5,-0.9]$), $-54.0$ tokens
+($[-70.4,-38.0]$), and $+2.7$ premature-stop points ($[1.0,4.4]$). Full minus
+both-off accuracy was unresolved at $-1.4$ points ($[-3.3,0.5]$), although
+full used 42.6 fewer tokens. Thus the full Qwen mechanism traded accuracy and
+premature-stop risk for compute.
+
+For DeepSeek, every trajectory-level outcome was exactly identical across the
+four cells at the common margin 0.50. This invariance is not evidence of
+equivalence outside the evaluated grid; it shows that neither damage component
+changed any deployed decision at the frozen operating point. The external
+intervention therefore did not identify independent damage-modeling value.
+
+\subsection{Does damage modeling improve the matched
+accuracy--generated-output-token frontier?}
+
+\input{tables/table_oracle_matched_v6}
+
+The learned full controller did not show a stable matched-point advantage. At
+matched tokens,
+its mean accuracy contrast against damage-disabled ranged from $-2.82$ to
+$+0.28$ points across the four cells, with only Qwen MATH positive on average
+and that seed range crossing zero. At matched accuracy, the learned controller
+used 36.1--75.1 more tokens in three cells; Qwen MATH averaged 1.1 more with a
+range spanning both signs. The supplemental learned-damage plug-in likewise
+failed to close the gap: its matched-token accuracy contrast ranged from
+$-1.25$ to $+0.26$ points across cells, and its matched-accuracy token contrast
+did not reproduce the oracle's uniformly negative direction.
+
+All four evaluated controllers contributed at least one nondominated point in
+every model--cohort--training-seed panel. The curves therefore cross over the
+full observed operating range; neither learned controller is globally
+dominated. Raw contribution counts depend on exact-threshold representation
+density and are reported only as a descriptive diagnostic in the supplement.
+The matched targets provide the interpretable comparison: they do not support
+a stable learned-damage advantage at comparable tokens or accuracy. The
+prespecified fixed-512 comparator fell outside the strict token caliper at all
+60 model--cohort--seed--target rows and is reported as unmatched rather than
+forced into a comparison or extrapolated.
+
+\subsection{Does retrospective oracle information expose construct-validity
+headroom?}
+
+At the rule-defined median token target within the observed common overlap, the
+oracle exceeded its same-seed
+damage-disabled base in every one of the five training seeds and all four
+model--cohort cells (Table~\ref{tab:oracle-matched-v6}). Mean gains were 2.50
+and 2.55 accuracy points for Qwen on MATH-500 and the locked confirmation
+cohort, and 3.08 and 3.40 points for DeepSeek. At the corresponding
+rule-defined common-overlap accuracy target (0.35 for Qwen; 0.30 for
+DeepSeek), it used 67.1, 41.4, 37.5,
+and 36.3 fewer generated-output tokens, respectively; every seed-level token
+contrast favored the oracle.
+The supplement reports the corresponding matched-token raw premature-stop,
+correct-to-incorrect, beneficial incorrect-to-correct capture, prevented-damage,
+and frozen-utility values for Disabled, Learned, and Oracle sources.
+
+These diagnostics establish construct-validity headroom under the frozen 0.5
+perturbation only. The oracle is clairvoyant, privileged, diagnostic, and
+nondeployable because it observes the next realized gold-defined label. The
+experiment therefore does not establish
+that damage-specific information is prospectively accessible or separable from
+generic privileged outcome knowledge or added state-dependent ranking
+capacity. The tested predictor and action-value integration do not recover the
+oracle direction consistently.
+
+\subsection{Horizon-adapted controllers test longer reasoning regimes}
+
+\input{tables/table_horizon_adapted_v6}
+
+Unlike the historical V5 zero-shot transfer reported in the Supplement, the V6
+family fits separate horizon-truncated views, normalizers, and controllers for
+the 1024-, 2048-, and 4096-token reasoning horizons on the same prospectively
+locked MATH-train development cohort.
+From 1024 to 4096 tokens, carry-forward full-horizon MATH-500 accuracy increased
+from 53.6\% to 67.2\% for Qwen and from 47.3\% to 61.2\% for DeepSeek. The fraction of trajectories
+with at least one harmful adjacent continuation nevertheless increased from
+7.3\% to 16.1\% for Qwen and from 9.4\% to 12.8\% for DeepSeek. This is
+trajectory-level harmful-continuation incidence. Adjacent-transition
+harmful-event prevalence remained 2.43--3.54\%. Longer horizons expose more
+opportunities for at least one event; these data do not show that each eligible
+continuation step becomes more dangerous. Mean damage AUPRC was 0.059, 0.063, and
+0.059 for Qwen and 0.150, 0.117, and 0.094 for DeepSeek at 1024, 2048, and
+4096, respectively. These values are above rare-event prevalence but remain
+too small and seed-variable to establish a calibrated risk guarantee.
+
+At each development-selected common margin, the learned full-minus-disabled
+accuracy mean was $-2.86$, $-0.34$, and $+1.36$ points for Qwen and $+3.62$,
+$+6.62$, and $-3.26$ points for DeepSeek. Every model--horizon range included
+zero or crossed it, and the sign changed across seeds or horizons. Token and
+frozen-utility effects were likewise heterogeneous: mean utility ranged from
+$-0.0084$ to $+0.0160$ across the six cells rather than favoring one controller
+uniformly. Raw operating points and the paired contrasts are shown separately
+in the Supplement; a positive common-margin mean is not treated as a
+matched-frontier result.
+
+Exact matched-token comparisons reached the same boundary
+(Table~\ref{tab:horizon-adapted-v6-matched}). The mean accuracy
+contrast was $-1.46$, $+0.04$, and $+0.20$ points for Qwen and $+0.50$,
+$+0.28$, and $-0.40$ for DeepSeek. Only Qwen at 1024 had a seed range wholly
+below zero; all other ranges crossed zero. At the median matched-accuracy
+targets, Qwen full-minus-disabled token means were $+56.8$, $+7.2$, and
+$-22.2$, while DeepSeek means were $-3.7$, $-3.2$, and $+35.9$; every seed
+range contained both signs. Both learned and disabled controllers contributed
+at least one exact nondominated point in all five seeds in every panel, so
+neither was globally dominated. Horizon-specific training therefore resolves
+the historical coordinate/OOD confound without producing a stable learned
+damage advantage.
+
+\subsection{Does the boundary recur in a prospectively locked MATH cohort?}
+
+\input{tables/table_confirmation_v5}
+
+The prospectively locked 200-item MATH confirmation cohort reproduced both
+types of transition (Table~\ref{tab:confirmation-v5}). Harmful continuation
+occurred in 6.25\% of Qwen trajectories and 12.50\% of DeepSeek trajectories;
+these values are trajectory-level incidence, not adjacent-transition
+prevalence.
+Repair was more frequent, at 34.75\% and 45.00\%, respectively. Event existence
+therefore transfers to these locked public mathematics items.
+
+Exploitability did not. Across five frozen controller-training seeds,
+damage-enabled-minus-disabled accuracy averaged $-0.0115$ (sample SD 0.0452;
+four negative and one positive seed) for Qwen and $-0.0125$ (sample SD 0.0280;
+one negative and four exact-zero seeds) for DeepSeek. Mean token differences
+were negative but highly variable. Within these frozen items and five
+controller-training seeds, observing transition damage did not imply a
+directionally stable accuracy gain from the explicit damage-labeled
+intervention.
+
+These values use the corrected gold-label analysis described in Methods; model
+generations and policy decisions were not regenerated.
+
+\subsection{Secondary baseline and systems diagnostics}
+
+The Supplement reports the rule-faithful Answer Consistency adaptation, the
+complete functional-baseline operating curves and selected-point tables, the
+historical V5 zero-shot horizon transfer, and the separately frozen 24-item
+laboratory systems microbenchmark. These analyses bound interface, baseline,
+preference, and hardware behavior but do not replace the headline V6
+matched-token, matched-accuracy, Pareto, and retrospective-oracle comparisons.
+
+\clearpage
+\section{Discussion}
+\label{sec:discussion}
+
+The central result is a three-part separation among existence, prospective
+predictability, and decision-level exploitability.
+
+\subsection{Existence does not imply predictability}
+
+Harmful continuation occurs in both model lineages and across the evaluated
+horizons. In the V6 horizon-adapted family, trajectory-level incidence rises
+from 7.3\% to 16.1\% for Qwen and from 9.4\% to 12.8\% for DeepSeek as the
+budget increases from 1024 to 4096 tokens, while adjacent-transition
+harmful-event prevalence remains between 2.43\% and 3.54\%. Longer trajectories
+therefore expose more opportunities for at least one reversal; the result does
+not imply that each continuation step becomes more dangerous. The
+prospectively locked confirmation cohort, with its disclosed scoring
+correction, independently gives trajectory-level incidence of 6.25\% and
+12.50\% for Qwen and DeepSeek.
+
+Event existence does not make the event easy to predict prospectively. In the
+adapted family, damage AUPRC means span 0.059--0.063 for Qwen and 0.094--0.150
+for DeepSeek at adjacent-transition prevalences of 0.024--0.035. Calibration
+errors and single-class AIME cells further limit interpretation. Rare-event
+AUPRC, prevalence, Brier score, and ECE are therefore more informative here
+than AUROC alone; none supports a calibrated risk guarantee. ECE is descriptive
+at these prevalences and is not used to rank controllers.
+
+\subsection{Limited prospective prediction did not yield stable exploitability}
+
+The learned mechanism does not show a directionally consistent matched-frontier
+gain. Horizon-adapted matched-token accuracy means range from $-1.46$ to
+$+0.50$ percentage points, every matched-accuracy token range spans both signs,
+and both learned and damage-disabled controllers contribute nondominated points
+in every seed and panel. Controller-training seeds quantify optimizer
+variability and are not interchangeable with item-clustered decoder-seed
+uncertainty. The common-margin intervention remains a useful mechanism check,
+but it is secondary because a shared numerical margin need not imply matched
+stopping aggressiveness.
+
+Utility does not change this conclusion. The scalar combines accuracy,
+generated-output tokens, and harmful transitions under explicit coefficients;
+its ordering changes with the token-cost weight. A selected policy is therefore
+utility-optimal only under the specified preference weights, not
+preference-invariant or generally better.
+
+\subsection{The retrospective oracle is a construct-validity control}
+
+At rule-defined median matched-token targets within the observed common
+overlap, the oracle improves accuracy by 2.50--3.40
+percentage points in every seed and model--cohort cell; at matched accuracy it
+uses fewer generated-output tokens in every seed. This shows that privileged
+knowledge of the realized transition changes decisions under the evaluated
+frozen 0.5 replay. The oracle is a construct-validity and sanity control: it is
+clairvoyant, diagnostic, and nondeployable. It does not establish that
+damage-specific information is prospectively accessible or distinguish it from
+generic privileged outcome knowledge and additional state-dependent ranking
+capacity. The gap between this control and the heterogeneous learned results
+is consistent with a bottleneck in prospective signal recovery and/or
+controller integration, but it does not prove that such a signal is learnable.
+
+\subsection{Why explicit damage modeling may fail}
+
+Several explanations remain plausible but are not separately identified by the
+present interventions. Damage events may be too rare for stable estimation; the
+checkpoint state may expose insufficient information; confidence and
+future-reward features may already encode the useful signal; calibration error
+may move scores without improving decisions; the frozen checkpoint horizons may
+provide insufficient diversity; or the damage term may be redundant near the
+selected decision boundary. Objective mismatch is another possibility: a
+horizon-pooled open-loop surrogate cannot represent feedback-conditional action
+values. Finally, token reductions can arise from premature stopping rather than
+better identification of harmful continuation, as the Qwen intervention shows.
+These are hypotheses for prospective factorial studies, not causal explanations
+established here.
+
+\subsection{Horizon and domain implications}
+
+The V6 controllers were trained separately for the 1024-, 2048-, and
+4096-token horizons using horizon-compatible features and normalization on the
+same prospectively locked MATH-train development cohort. This resolves the
+historical V5 zero-shot feature-coordinate confound; the historical transfer is
+kept in the Supplement and is not pooled with the adapted estimand. The adapted
+result still covers only two 8B lineages and mathematical reasoning. AIME is
+too sparse for several damage-prediction comparisons, and the confirmation set
+adds new mathematics items rather than a new domain. The evidence does not
+establish transfer to coding, scientific question answering, planning,
+interactive agents, or larger model scales.
+
+\subsection{Deployment and utility contract}
+
+MuRAC exposes a preference-weighted score, not a universal deployment
+objective. Table~\ref{tab:deployment-contract} gives the minimum evidence and
+fallback for each deployment gate; the full six-field contract is in the
+Supplement. Selection must be repeated on data representative of the intended
+service. None of the reported margins, $\lambda_c$, or $\lambda_d$ is a default
+for a new task.
+
+\begin{table}[H]
+\centering
+\caption{Minimum deployment gates and validated operational fallbacks. These
+requirements were not validated as production guarantees in this study.}
+\label{tab:deployment-contract}
+\small
+\begin{tabular}{@{}p{0.20\textwidth}p{0.44\textwidth}p{0.27\textwidth}@{}}
+\toprule
+Gate & Required evidence & Validated operational fallback \\
+\midrule
+Quality & Paired accuracy interval passes a prespecified minimum or
+non-inferiority bound & Validated fixed budget \\
+Compute & Token cap is met without exceeding the permitted quality loss &
+Cheapest fixed budget passing the same rule \\
+Reliability & Calibrated event-risk bound and confidence gate both pass &
+Disable adaptive stopping \\
+Platform & Target-engine latency, throughput, memory, and energy limits pass &
+Fixed policy benchmarked on the same stack \\
+Interface & Exact model, tokenizer, hidden-state, cache, and finalizer revisions
+match & Output-only policy or fixed budget \\
+Domain/safety & In-domain request with no unsupported high-consequence use &
+Fixed or full-budget policy independently validated for the task and horizon,
+plus external verification or human review \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Adaptive stopping is disabled whenever the input is outside the validated
+domain, controller confidence is below its prespecified calibration gate, an
+event-risk upper bound exceeds its stakeholder limit, a model/tokenizer/engine
+or finalizer revision changes, or a request belongs to a high-risk class. The
+fallback is fixed 1024/full-budget generation or another fixed policy already
+validated under the same quality contract. Hidden-state access, the declared
+checkpoint probes, prefix-cache-preserving continuation, and the exact
+forced-finalization interface are mandatory; a black-box API cannot satisfy
+the MuRAC interface. The present experiments do not validate medical, legal,
+or safety-critical deployment.
+None of the evaluated learned controllers establishes the calibrated
+event-risk bound required by the reliability gate; adaptive stopping should
+therefore remain disabled under this contract. A fixed or full-budget policy is
+an operational fallback only after independent task- and horizon-specific
+quality validation; longer generation is not intrinsically safer against
+harmful continuation.
+
+\subsection{Limitations}
+
+The evidence is limited to two open 8B model lineages and two benchmark
+families; it cannot establish generalization to larger models, broader
+natural-language tasks, or interactive agents. Checkpoint decisions are
+discretized, and even the prospective 4096-token stress-test horizon is finite.
+Repeated continuations use one frozen decoder distribution. Forced finalization
+is an intervention and may change the answer relative to natural termination;
+the rule-faithful Answer Consistency adaptation reduces but does not remove this
+interface dependence.
+
+The fitted score is a horizon-pooled open-loop Monte Carlo surrogate, not a
+Bellman-consistent feedback target. Common-framework baseline adaptations
+equalize information and accounting but are not native reproductions of the
+published systems. Five controller-training seeds reveal substantial
+instability but cannot characterize every optimizer or data-split source of
+variation. Hidden-state access excludes black-box APIs, and risk preferences
+expressed by $\lambda_d$ are not formal safety guarantees.
+
+The oracle-damage control observes the realized next transition and therefore
+cannot be deployed or interpreted as attainable foresight. Its same-margin
+nondegradation is partly imposed by construction, and the matched frontiers are
+post-hoc descriptive inversions over exact observed curves. They establish
+construct-validity separation for the event definition under the frozen 0.5
+perturbation, not that the present architecture can learn or realize the oracle
+policy.
+
+The historical V5 4096-token exploitability replay transfers 1024-trained
+weights, normalizers, and margins while changing budget-derived features; it
+remains an extrapolation stress test and is never pooled with the adapted
+estimand. The V6 horizon family removes that specific confound through one
+prospectively locked MATH-train cohort and separately horizon-truncated
+1024/2048/4096 views, but it is still an in-domain study of two model lineages,
+one controller architecture, one checkpoint schedule, and one training corpus.
+Its common margins optimize a declared development utility, while the exact
+matched frontiers are descriptive inversions rather than deployment selection.
+Between-seed summaries describe exactly five frozen seeds and are not
+population-level equivalence tests.
+
+Correctness and transition labels depend on answer extraction and benchmark
+gold labels. Rare damage events make discrimination and calibration difficult,
+and single-class cells make some metrics undefined. The v4 results are a
+corrective rerun after earlier outcomes were known; affected v2/v3 results are
+withdrawn. The prospectively locked confirmation supplies new generated
+trajectories, but
+its final label analysis required a disclosed post-outcome correction after the
+adapter stored complete worked solutions instead of final boxed gold answers.
+All generated payloads are hash-verified unchanged, yet this correction remains
+a limit on confirmatory purity.
+
+The token ledger counts generated reasoning and finalizer/probe output, but not
+prompt or probe input/prefill tokens, KV-copy/rebuild bytes, caching effects, or
+online probe latency. It therefore does not cover full service cost.
+We cannot audit whether undisclosed pretraining corpora overlap the public
+benchmarks. The systems subset contains only 24 items per policy and does not
+include the core full-versus-damage-disabled intervention. It uses
+RTX~5090 replicas, static assignment, no production queue, and raw board energy
+without idle-power subtraction. These measurements cannot establish cloud cost,
+scheduler behavior, same-GPU batching, or cross-platform speedups. Independent
+replication on new domains, models, engines, and feedback-consistent targets is
+needed before deployment claims.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Under the evaluated retrospective replay, harmful continuation can exist while
+its signal remains insufficiently recovered and exploited by the evaluated
+predictor and damage-aware controller to reliably improve the
+accuracy--generated-output-token frontier. Across two 8B model lineages,
+multiple mathematical reasoning horizons, and five frozen controller-training
+seeds, the learned mechanism shows no directionally consistent matched-token,
+matched-accuracy, or Pareto-frontier advantage. In contrast, a retrospective,
+clairvoyant, and nondeployable oracle changes the same-budget accuracy and
+same-accuracy token tradeoff in every seed and cohort under the frozen 0.5
+perturbation. This construct-validity control does not make the realized
+transition prospectively observable to a service controller or prove that a
+recoverable damage-specific signal exists. The practical challenge is
+therefore not merely to detect that correct-to-incorrect transitions occur, but
+to demonstrate prospective signals that are sufficiently discriminative,
+calibrated, and decision-relevant beyond this oracle sanity check.
+
+\section*{Data and code availability}
+
+The accompanying reproducibility bundle includes code, immutable configurations,
+checksums, accepted text-free row-level checkpoint and policy outcomes,
+operating-curve data, and comparison reports. These derived rows permit policy
+comparisons to be recomputed but do not contain benchmark text, answers,
+prompts, or generations. Horizon-prediction AUPRC, Brier, ECE, and clustered
+intervals are traceable to sealed aggregate reports; independent statistical
+recomputation additionally requires per-prefix prediction rows retained in the
+external formal artifact roots and excluded from the compact archive. An
+author-approved archival release is intended to add
+redistributable trained MuRAC controller weights at \codeurl; no public
+deposition is claimed until the repository record, version, DOI, and license are
+supplied. Public benchmark and model licenses govern redistribution of inputs.
+The compact submission bundle excludes raw question text, reasoning
+generations, hidden-state arrays, and base-language-model weights, and therefore
+supports audit of the reported analyses rather than regenerating the upstream
+model trajectories from scratch.
+
+\section*{Ethics statement}
+
+This study evaluates language models on public mathematical benchmarks. It does not involve human
+participants, identifiable personal data, clinical data, or animal experiments.
+Accordingly, institutional ethics review was not required.
+The work does not redistribute benchmark prompts, generations, or model weights.
+Dataset and model use is subject to the licenses and access conditions of the
+cited upstream repositories.
+
+\section*{Acknowledgements}
+
+The authors have no acknowledgements to declare.
+
+\section*{CRediT authorship contribution statement}
+
+\textbf{Zhi Ling:} Conceptualization, Methodology, Software, Formal analysis,
+Investigation, Data curation, Visualization, Validation, Writing -- original
+draft. \textbf{Zhuo Chen:} Conceptualization, Methodology, Software, Formal
+analysis, Supervision, Project administration, Validation, Writing -- original
+draft, Writing -- review and editing. \textbf{Shuhao Liu:} Software,
+Investigation, Data curation, Validation, Writing -- review and editing.
+\textbf{Yu Yan:} Methodology, Formal analysis, Validation, Visualization,
+Writing -- review and editing. \textbf{Ziyi Kuang:} Resources, Data curation,
+Investigation, Validation, Writing -- review and editing.
+
+\section*{Funding}
+
+This research did not receive any specific grant from funding agencies in the
+public, commercial, or not-for-profit sectors.
+
+\section*{Declaration of competing interest}
+
+The authors declare that they have no known competing financial interests or
+personal relationships that could have appeared to influence the work reported
+in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the
+manuscript preparation process}
+
+During the preparation of this work, the authors used AI-assisted tools for
+code review and language review, including checks of sentence clarity,
+grammar, and wording. The authors reviewed and edited all affected content and
+take full responsibility for the content of the publication.
+
+\setlength{\bibsep}{2pt}
+\footnotesize
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+
+\end{document}

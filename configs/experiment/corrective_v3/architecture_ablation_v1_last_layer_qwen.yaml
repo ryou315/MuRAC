@@ -1,0 +1,10 @@
+run_id: murac-architecture-ablation-v1-last-layer-qwen3-8b
+base_training_config: configs/experiment/corrective_v3/m3_controller_minimal_qwen_causal_v3.yaml
+base_evaluation_config: configs/experiment/corrective_v3/m4_replay_minimal_qwen_causal_v3.yaml
+variants:
+- name: last-layer-only
+  purpose: Test whether learned multi-depth pooling adds development-set value beyond the final layer.
+  training_overrides:
+    controller:
+      layer_pooling: last
+output_dir: artifacts/architecture-ablation-v1

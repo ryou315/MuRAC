@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "bytes": 5466,
+      "path": "horizon_adaptation_v6.yaml",
+      "sha256": "18df7a2455453cb3d9c631177d6848462795975107601c43c7159c3f487ca559"
+    },
+    {
+      "bytes": 2134,
+      "path": "START_GATE.json",
+      "sha256": "eb95053eafb5545dfdbfd8ff9443c5fdbde7539dda2316b5252e92439fc41542"
+    },
+    {
+      "bytes": 237496,
+      "path": "orchestration_summary.json",
+      "sha256": "7037b8c01f133249c83b26382550380b8463dfeae3cf3a707b45aeffd64bfd6a"
+    },
+    {
+      "bytes": 85991,
+      "path": "horizon_adaptation_report.json",
+      "sha256": "f3d9e384a58bf45c7423ec5551f9797038b71f642e3778d7a54ab129cf4fd4ee"
+    },
+    {
+      "bytes": 6248,
+      "path": "horizon_primary_operating_points.csv",
+      "sha256": "589a85621ef277ca817e79b6b1642d9edf99cc4a17190489078b1d6ebf18a78d"
+    },
+    {
+      "bytes": 14633,
+      "path": "horizon_full_minus_disabled.csv",
+      "sha256": "3fd1984058609ce69915f0f9736e33c2bf6ce2bc594051ce382e0a83612bfcc7"
+    },
+    {
+      "bytes": 16130,
+      "path": "horizon_damage_predictability.csv",
+      "sha256": "e53cd5aa9317c084be37f2208dc7dba467f64cfbe17445c253f09d32ba8b5d30"
+    },
+    {
+      "bytes": 144,
+      "path": "horizon_adaptation_summary.txt",
+      "sha256": "b31de2ed68a5db80e7c982ab6c46377f8564412409d07f99ed0bbae78eac8542"
+    },
+    {
+      "bytes": 241891,
+      "path": "margins/qwen3-8b/horizon-1024/common_margin_report.json",
+      "sha256": "7ec91c1404d6047f16bd395527b6013d737debd03c4cf2d3ecb7048d3ee1a336"
+    },
+    {
+      "bytes": 306482,
+      "path": "margins/qwen3-8b/horizon-2048/common_margin_report.json",
+      "sha256": "576da5591ba506b466b0f2e07953f44f5ce687dccc6c893e4b5870ba35840f58"
+    },
+    {
+      "bytes": 391162,
+      "path": "margins/qwen3-8b/horizon-4096/common_margin_report.json",
+      "sha256": "7c80896d2396a9aab34ee4ffdf22c7af0ea56f2fa880b3df5bcd155dbcb2bedd"
+    },
+    {
+      "bytes": 194411,
+      "path": "margins/deepseek-r1-distill-llama-8b/horizon-1024/common_margin_report.json",
+      "sha256": "8d4884254389d9153efea4becea18588099d92c94e67880edd237da36261ab57"
+    },
+    {
+      "bytes": 251676,
+      "path": "margins/deepseek-r1-distill-llama-8b/horizon-2048/common_margin_report.json",
+      "sha256": "3803dea5fe54fbb52756e5ba75a3fd2b433d6ab9a2dfe6fb22f822b9fdc04f16"
+    },
+    {
+      "bytes": 285665,
+      "path": "margins/deepseek-r1-distill-llama-8b/horizon-4096/common_margin_report.json",
+      "sha256": "09b89c423a9b3b8d27e5f3a71ca0a17c180a1a514525b67758e1cc5c34ea5d2a"
+    }
+  ],
+  "horizon_code_commit": "54b62083d82754bec2eadf5da38f5ee09000a994",
+  "horizon_protocol_sha256": "18df7a2455453cb3d9c631177d6848462795975107601c43c7159c3f487ca559",
+  "imported_file_count": 14,
+  "restricted_content_exported": false,
+  "status": "ok"
+}

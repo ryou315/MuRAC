@@ -1,0 +1,7 @@
+{
+  "code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+  "created_at_utc": "2026-08-09T05:00:48.978164+00:00",
+  "input_records_sha256": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada",
+  "manifest_sha256": "358fbdf135cb5392f0b5374c2d822e059e99182357340842fc2586c92b5c5233",
+  "status": "locked_before_near_native_outcomes"
+}

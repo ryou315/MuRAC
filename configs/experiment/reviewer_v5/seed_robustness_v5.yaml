@@ -1,0 +1,46 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-training-seed-robustness
+scientific_question: >-
+  Does explicit harmful-continuation modeling have independent decision value,
+  and are its sign, rank, and margin stable to controller training seed?
+frozen_before_outcomes: true
+seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+training_overrides:
+  deterministic: true
+evaluation:
+  dataset: MATH-500
+  expected_item_count: 500
+  expected_trajectory_count: 1000
+  uncertainty_unit: item_cluster_with_decoder_seeds_nested_within_item
+  fixed_simple_baseline: fixed-512
+  stochastic_simple_baseline: current-correctness-probe
+methods:
+  - murac-full
+  - murac-damage-disabled
+  - reforc-common-framework-adaptation
+  - simple-probe
+models:
+  qwen3-8b:
+    controller_training_config: configs/experiment/major_revision_v4/m3_controller_qwen_v4.yaml
+    controller_evaluation_config: configs/experiment/corrective_v3/m4_replay_final_math500_qwen_causal_v3.yaml
+    simple_baseline_config: configs/experiment/corrective_v3/m4_baselines_final_math500_qwen_causal_v3.yaml
+    adapted_training_config: configs/experiment/corrective_v3/m4_reforc_train_minimal_qwen_causal_v3.yaml
+    adapted_evaluation_config: configs/experiment/corrective_v3/m4_reforc_final_math500_qwen_causal_v3.yaml
+    selected_stop_margin: 0.0
+    selected_adapted_cost: 0.8
+  deepseek-r1-distill-llama-8b:
+    controller_training_config: configs/experiment/major_revision_v4/m3_controller_deepseek_v4.yaml
+    controller_evaluation_config: configs/experiment/corrective_v3/m4_replay_final_math500_deepseek_llama_causal_v3.yaml
+    simple_baseline_config: configs/experiment/corrective_v3/m4_baselines_final_math500_deepseek_llama_causal_v3.yaml
+    adapted_training_config: configs/experiment/corrective_v3/m4_reforc_train_minimal_deepseek_llama_causal_v3.yaml
+    adapted_evaluation_config: configs/experiment/corrective_v3/m4_reforc_final_math500_deepseek_llama_causal_v3.yaml
+    selected_stop_margin: 0.5
+    selected_adapted_cost: 0.8
+report_metrics:
+  - accuracy
+  - total_tokens
+  - negative_flip_incident_rate
+  - premature_stop_error_rate
+  - prevented_full_budget_damage_rate
+training_uncertainty_summary: [mean, sample_sd, min, max]
+stability_checks: [sign, rank, margin]

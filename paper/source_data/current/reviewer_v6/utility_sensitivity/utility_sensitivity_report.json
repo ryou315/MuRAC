@@ -1,0 +1,3056 @@
+{
+  "analysis_role": "preference_sensitivity_not_final_test_retuning",
+  "code_commit": "d452d750196a4a1c4d6ffeaa96106e21c7f13d5d",
+  "controller_orderings": {
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.4/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.6/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.6/preferred": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.8/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.4/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.6/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.6/preferred": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.8/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.6/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.6/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.2/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.2/frozen": [
+      "fixed-512",
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ]
+  },
+  "full_minus_damage_disabled_seed_summaries": {
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/frozen_primary_margin": {
+      "max": 8.593750000002176e-05,
+      "mean": -0.0011370117187499917,
+      "min": -0.005632812499999973,
+      "negative_seed_count": 2,
+      "positive_seed_count": 1,
+      "sample_sd": 0.0025145118003685038,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/post_hoc_frozen_grid_preference": {
+      "max": 8.593750000002176e-05,
+      "mean": -0.0007434570312500055,
+      "min": -0.0036650390625000417,
+      "negative_seed_count": 2,
+      "positive_seed_count": 1,
+      "sample_sd": 0.0016351872601145525,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/frozen_primary_margin": {
+      "max": 0.04123437499999999,
+      "mean": 0.008225976562499992,
+      "min": -0.0002763671875000151,
+      "negative_seed_count": 1,
+      "positive_seed_count": 2,
+      "sample_sd": 0.018452954705443378,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/post_hoc_frozen_grid_preference": {
+      "max": 0.04579003906250001,
+      "mean": 0.010166601562500011,
+      "min": -0.035791015625000006,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.03613097770098688,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/frozen_primary_margin": {
+      "max": 0.08810156250000006,
+      "mean": 0.01758896484375001,
+      "min": -0.00041455078125007816,
+      "negative_seed_count": 1,
+      "positive_seed_count": 2,
+      "sample_sd": 0.039418476674027626,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/post_hoc_frozen_grid_preference": {
+      "max": 0.020877441406250002,
+      "mean": -0.01626992187499999,
+      "min": -0.03978466796874998,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.02470060551225502,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/frozen_primary_margin": {
+      "max": 0.13496875000000003,
+      "mean": 0.026951953124999994,
+      "min": -0.0005527343750000302,
+      "negative_seed_count": 1,
+      "positive_seed_count": 2,
+      "sample_sd": 0.06038407958570978,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": -0.0061093749999999915,
+      "min": -0.017435546874999992,
+      "negative_seed_count": 2,
+      "positive_seed_count": 0,
+      "sample_sd": 0.008504159358493534,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/frozen_primary_margin": {
+      "max": 0.0014597656250000535,
+      "mean": -0.00621191406249999,
+      "min": -0.032519335937500005,
+      "negative_seed_count": 1,
+      "positive_seed_count": 1,
+      "sample_sd": 0.014719873843689061,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 5
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/frozen_primary_margin": {
+      "max": 0.01596132812500002,
+      "mean": 0.003376171875000014,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 2,
+      "sample_sd": 0.007046574532812695,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/post_hoc_frozen_grid_preference": {
+      "max": 0.015446093750000014,
+      "mean": 0.004824921874999996,
+      "min": -0.011173437500000008,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.011437460518523903,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/frozen_primary_margin": {
+      "max": 0.06444199218749996,
+      "mean": 0.012964257812500001,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 2,
+      "sample_sd": 0.02877739703338522,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/post_hoc_frozen_grid_preference": {
+      "max": 0.011095507812499992,
+      "mean": -0.02296285156249999,
+      "min": -0.04749414062499997,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.02438837408786024,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/frozen_primary_margin": {
+      "max": 0.11292265625000002,
+      "mean": 0.022552343750000023,
+      "min": -0.00016093749999990248,
+      "negative_seed_count": 1,
+      "positive_seed_count": 1,
+      "sample_sd": 0.05051858854011993,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": -0.011542656249999993,
+      "min": -0.02779218749999997,
+      "negative_seed_count": 3,
+      "positive_seed_count": 0,
+      "sample_sd": 0.014224808028657119,
+      "seed_count": 5,
+      "zero_seed_count": 2
+    },
+    "qwen3-8b/confirmation_corrected/0.2/frozen_primary_margin": {
+      "max": 0.02109667968750001,
+      "mean": -0.00879179687499998,
+      "min": -0.025576171874999942,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.017975140334551096,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/post_hoc_frozen_grid_preference": {
+      "max": 0.004913574218749994,
+      "mean": -0.01146015625000001,
+      "min": -0.020588378906249982,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.00970585446875182,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/frozen_primary_margin": {
+      "max": 0.01957421875000001,
+      "mean": -0.006083593749999988,
+      "min": -0.02997949218749993,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.01840005332638434,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": -0.002443749999999989,
+      "min": -0.006615234374999945,
+      "negative_seed_count": 2,
+      "positive_seed_count": 0,
+      "sample_sd": 0.003365306185300987,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "qwen3-8b/confirmation_corrected/0.6/frozen_primary_margin": {
+      "max": 0.048111328125000005,
+      "mean": -0.003375390624999988,
+      "min": -0.05170996093750001,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.04256201507331323,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": -0.0008932617187500047,
+      "min": -0.0023110351562500298,
+      "negative_seed_count": 2,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0012243880709251842,
+      "seed_count": 5,
+      "zero_seed_count": 3
+    },
+    "qwen3-8b/confirmation_corrected/0.8/frozen_primary_margin": {
+      "max": 0.0766484375,
+      "mean": -0.0006671874999999855,
+      "min": -0.08811328125000005,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.06886214608991123,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": -0.0004496093750000041,
+      "min": -0.0022480468750000204,
+      "negative_seed_count": 1,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0010053571258212036,
+      "seed_count": 5,
+      "zero_seed_count": 4
+    },
+    "qwen3-8b/math500/0.2/frozen_primary_margin": {
+      "max": 0.07107558593749999,
+      "mean": 3.43749999999754e-06,
+      "min": -0.04687871093750001,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.04559503558214691,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/post_hoc_frozen_grid_preference": {
+      "max": 0.008834765625000018,
+      "mean": -0.006685429687499999,
+      "min": -0.016766406250000032,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.00970810569184137,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/frozen_primary_margin": {
+      "max": 0.03165117187499997,
+      "mean": 0.003606874999999998,
+      "min": -0.021257421874999988,
+      "negative_seed_count": 1,
+      "positive_seed_count": 4,
+      "sample_sd": 0.018772416725883322,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 5
+    },
+    "qwen3-8b/math500/0.6/frozen_primary_margin": {
+      "max": 0.03331855468750006,
+      "mean": 0.007210312499999999,
+      "min": -0.007773242187500029,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.016508757675214206,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 5
+    },
+    "qwen3-8b/math500/0.8/frozen_primary_margin": {
+      "max": 0.06509140625000004,
+      "mean": 0.01081375,
+      "min": -0.04719765625000005,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.042887219780295874,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/post_hoc_frozen_grid_preference": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "negative_seed_count": 0,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 5
+    }
+  },
+  "oracle_protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "primary_margins_unchanged": true,
+  "protocol_sha256": "476b431a102927255723089329b31ef9e5e7b266060ce78b860bce9ed8b90dd8",
+  "status": "ok",
+  "test_selected_margin_deployed": false,
+  "utility_seed_summaries": {
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/fixed-512/frozen_primary_margin": {
+      "max": 0.18088134765625,
+      "mean": 0.18088134765625,
+      "min": 0.18088134765625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.18088134765625,
+      "mean": 0.18088134765625,
+      "min": 0.18088134765625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.30295410156249997,
+      "mean": 0.30284355468749996,
+      "min": 0.30281591796874996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 6.179758180004639e-05,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.30648095703125,
+      "mean": 0.3035765625,
+      "min": 0.30281591796874996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0016247080907527754,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-full/frozen_primary_margin": {
+      "max": 0.30290185546875,
+      "mean": 0.30170654296874994,
+      "min": 0.29718310546875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.002528952226759993,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.30290185546875,
+      "mean": 0.30283310546875,
+      "min": 0.30281591796874996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 3.8432418363287367e-05,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.30945947265624996,
+      "mean": 0.30413808593749997,
+      "min": 0.30224951171875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.002994179292293533,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.30945947265624996,
+      "mean": 0.30425136718749995,
+      "min": 0.30281591796874996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0029145192951604898,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.36386523437499996,
+      "mean": 0.3406076171875,
+      "min": 0.306939453125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.021587569180539518,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.2/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.36386523437499996,
+      "mean": 0.35040097656249997,
+      "min": 0.3375258789062499,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011011880264640382,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/fixed-512/frozen_primary_margin": {
+      "max": 0.07926269531249999,
+      "mean": 0.07926269531249999,
+      "min": 0.07926269531249999,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.07926269531249999,
+      "mean": 0.07926269531249999,
+      "min": 0.07926269531249999,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.140908203125,
+      "mean": 0.14068710937499998,
+      "min": 0.14063183593749998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.00012359516360009278,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.17642285156249998,
+      "mean": 0.15735566406249996,
+      "min": 0.14063183593749998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.017458257132692424,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-full/frozen_primary_margin": {
+      "max": 0.18186621093749997,
+      "mean": 0.14891308593749997,
+      "min": 0.14063183593749998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.018421507232334097,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.186421875,
+      "mean": 0.167522265625,
+      "min": 0.14063183593749998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.019138809733357073,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.15391894531249997,
+      "mean": 0.144276171875,
+      "min": 0.14063183593749998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.005506263218494695,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.1642314453125,
+      "mean": 0.14899609374999997,
+      "min": 0.1412109375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.00993502868056897,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.21023046874999995,
+      "mean": 0.18321523437499992,
+      "min": 0.14512890624999997,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.024551296431811826,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.4/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.21023046874999995,
+      "mean": 0.206083203125,
+      "min": 0.19805761718749992,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.00501827806317975,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/fixed-512/frozen_primary_margin": {
+      "max": -0.022355957031250016,
+      "mean": -0.022355957031250016,
+      "min": -0.022355957031250016,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.022355957031250016,
+      "mean": -0.022355957031250016,
+      "min": -0.022355957031250016,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-damage-disabled/frozen_primary_margin": {
+      "max": -0.02113769531249996,
+      "mean": -0.02146933593750002,
+      "min": -0.02155224609375004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.000185392745400164,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.08968603515625001,
+      "mean": 0.07500332031250001,
+      "min": 0.045671875000000015,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.01747581159865391,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-full/frozen_primary_margin": {
+      "max": 0.06654931640625002,
+      "mean": -0.003880371093750015,
+      "min": -0.02155224609375004,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.03937155049064122,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.07713281250000005,
+      "mean": 0.058733398437500015,
+      "min": 0.045671875000000015,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.013609209355288985,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": -0.00162158203124994,
+      "mean": -0.015585742187499987,
+      "min": -0.02155224609375004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.008120127769367007,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.07369970703125,
+      "mean": 0.059879296875,
+      "min": 0.045671875000000015,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.010114357944547923,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.05659570312499996,
+      "mean": 0.02582285156249998,
+      "min": -0.016681640625000004,
+      "negative_seed_count": 1,
+      "positive_seed_count": 4,
+      "sample_sd": 0.027524040220766065,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.6/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.12317333984375001,
+      "mean": 0.10192675781250002,
+      "min": 0.05271875000000004,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.028495338508371097,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/fixed-512/frozen_primary_margin": {
+      "max": -0.12397460937500002,
+      "mean": -0.12397460937500002,
+      "min": -0.12397460937500002,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.12397460937500002,
+      "mean": -0.12397460937500002,
+      "min": -0.12397460937500002,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-damage-disabled/frozen_primary_margin": {
+      "max": -0.18318359375,
+      "mean": -0.18362578125000004,
+      "min": -0.18373632812500004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.00024719032720018556,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.032498046875,
+      "mean": 0.021171875,
+      "min": 0.015062500000000006,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.008504159358493534,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-full/frozen_primary_margin": {
+      "max": -0.04876757812500003,
+      "mean": -0.15667382812500003,
+      "min": -0.18373632812500004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.06032161119651688,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.015062500000000006,
+      "mean": 0.015062500000000006,
+      "min": 0.015062500000000006,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": -0.15716210937500005,
+      "mean": -0.17544765625000003,
+      "min": -0.18373632812500004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.010761864648511907,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.027548828125000008,
+      "mean": 0.02258906249999999,
+      "min": 0.015062500000000006,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0048844096216108385,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-oracle-damage/frozen_primary_margin": {
+      "max": -0.09703906250000005,
+      "mean": -0.1315695312500001,
+      "min": -0.17849218750000007,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.03050316448992688,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/0.8/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.06521289062500002,
+      "mean": 0.037089062500000006,
+      "min": 0.015062500000000006,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.022362568245661546,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/fixed-512/frozen_primary_margin": {
+      "max": 0.16749082031249998,
+      "mean": 0.16749082031249998,
+      "min": 0.16749082031249998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.16749082031249998,
+      "mean": 0.16749082031249998,
+      "min": 0.16749082031249998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.28707734375,
+      "mean": 0.28678539062499997,
+      "min": 0.28561757812499994,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0006528270337435172,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.28707734375,
+      "mean": 0.28707734375,
+      "min": 0.28707734375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-full/frozen_primary_margin": {
+      "max": 0.28707734375,
+      "mean": 0.2805734765625,
+      "min": 0.2545580078125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.014543089147880373,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.28707734375,
+      "mean": 0.28707734375,
+      "min": 0.28707734375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.29245917968749996,
+      "mean": 0.28853792968749997,
+      "min": 0.2852841796874999,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0027980677933731866,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.29245917968749996,
+      "mean": 0.2888965625,
+      "min": 0.28707734375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.002356908369695521,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.3411244140625,
+      "mean": 0.3195758203125,
+      "min": 0.28862128906249995,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.02040277247167142,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.2/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.3411244140625,
+      "mean": 0.32914984374999995,
+      "min": 0.316351953125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011562189638168614,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/fixed-512/frozen_primary_margin": {
+      "max": 0.06598164062499996,
+      "mean": 0.06598164062499996,
+      "min": 0.06598164062499996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.06598164062499996,
+      "mean": 0.06598164062499996,
+      "min": 0.06598164062499996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.11965468749999998,
+      "mean": 0.11947078124999996,
+      "min": 0.11873515624999993,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0004112268764870929,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.130828125,
+      "mean": 0.12343320312499999,
+      "min": 0.11965468749999998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.004480369440922082,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-full/frozen_primary_margin": {
+      "max": 0.135616015625,
+      "mean": 0.12284695312499998,
+      "min": 0.11965468749999998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.007138122939735861,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.13681796874999996,
+      "mean": 0.12825812499999997,
+      "min": 0.11965468749999998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.008323305182704088,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.12941835937499996,
+      "mean": 0.12247585937499997,
+      "min": 0.11906835937499995,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.004287752259954978,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.12941835937499996,
+      "mean": 0.12259312499999997,
+      "min": 0.11965468749999998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.004177872548775683,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.17974882812499998,
+      "mean": 0.15595164062499997,
+      "min": 0.12124257812499996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.02275002056313729,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.4/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.17974882812499998,
+      "mean": 0.1703915625,
+      "min": 0.15791289062500002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.009794725390601547,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/fixed-512/frozen_primary_margin": {
+      "max": -0.03552753906249999,
+      "mean": -0.03552753906249999,
+      "min": -0.03552753906249999,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.03552753906249999,
+      "mean": -0.03552753906249999,
+      "min": -0.03552753906249999,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-damage-disabled/frozen_primary_margin": {
+      "max": -0.04776796874999993,
+      "mean": -0.047843828124999946,
+      "min": -0.04814726562499998,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0001696267192306686,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.06772109374999999,
+      "mean": 0.0420163671875,
+      "min": 0.018620312500000014,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.021719063795015602,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-full/frozen_primary_margin": {
+      "max": 0.016674023437500032,
+      "mean": -0.03487957031249994,
+      "min": -0.04776796874999993,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.02881933502735206,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.029715820312500005,
+      "mean": 0.01905351562500001,
+      "min": 0.014376953124999994,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.006421945938498192,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": -0.03362246093750003,
+      "mean": -0.043586210937499995,
+      "min": -0.04776796874999993,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.005934383556807726,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.040881445312500014,
+      "mean": 0.0300565234375,
+      "min": 0.014376953124999994,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.010673703314221971,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.018373242187499975,
+      "mean": -0.0076725390625000086,
+      "min": -0.04613613281250005,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.025106193125942672,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.6/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.084072265625,
+      "mean": 0.06398781250000002,
+      "min": 0.021474218750000055,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.024818810735593118,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/fixed-512/frozen_primary_margin": {
+      "max": -0.13703671875000004,
+      "mean": -0.13703671875000004,
+      "min": -0.13703671875000004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.13703671875000004,
+      "mean": -0.13703671875000004,
+      "min": -0.13703671875000004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-damage-disabled/frozen_primary_margin": {
+      "max": -0.2150296875000001,
+      "mean": -0.21515843750000002,
+      "min": -0.215190625,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 7.197343802573086e-05,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.011628124999999965,
+      "mean": -0.0046214062500000135,
+      "min": -0.016164062500000007,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.014224808028657119,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-full/frozen_primary_margin": {
+      "max": -0.10226796874999998,
+      "mean": -0.19260609374999998,
+      "min": -0.215190625,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.050500547114968306,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-full/post_hoc_frozen_grid_preference": {
+      "max": -0.016164062500000007,
+      "mean": -0.016164062500000007,
+      "min": -0.016164062500000007,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": -0.19666328125000004,
+      "mean": -0.20964828125000007,
+      "min": -0.215190625,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.007637110032335272,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.0022242187500000074,
+      "mean": -0.007757968750000002,
+      "min": -0.016164062500000007,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.006780331550526028,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-oracle-damage/frozen_primary_margin": {
+      "max": -0.14300234375000004,
+      "mean": -0.17129671875000005,
+      "min": -0.21351484375000004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.027468993747363158,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "deepseek-r1-distill-llama-8b/math500/0.8/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.030429687499999997,
+      "mean": 0.0027276562500000018,
+      "min": -0.016164062500000007,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.02403801351251657,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/fixed-512/frozen_primary_margin": {
+      "max": 0.27508886718750003,
+      "mean": 0.27508886718750003,
+      "min": 0.27508886718750003,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.27508886718750003,
+      "mean": 0.27508886718750003,
+      "min": 0.27508886718750003,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.29909716796874997,
+      "mean": 0.28251875000000004,
+      "min": 0.25662060546875004,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.016308119480203873,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.335900390625,
+      "mean": 0.32191044921875,
+      "min": 0.30560839843750004,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011525208012488956,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-full/frozen_primary_margin": {
+      "max": 0.28433837890624997,
+      "mean": 0.273726953125,
+      "min": 0.25689257812500005,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.010749666881944593,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.31531201171875,
+      "mean": 0.31045029296875,
+      "min": 0.30560839843750004,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.00403435954438904,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.26704736328125006,
+      "mean": 0.2565607421875,
+      "min": 0.22765869140625003,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.016556719723551102,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.31736376953125,
+      "mean": 0.30917216796875,
+      "min": 0.30560839843750004,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0048091861239123145,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.3354111328125,
+      "mean": 0.31398242187500003,
+      "min": 0.27662109375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.023898823388617145,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.2/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.35977587890625,
+      "mean": 0.35392333984375,
+      "min": 0.35096044921874997,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.003484969477554049,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/fixed-512/frozen_primary_margin": {
+      "max": 0.17392773437499998,
+      "mean": 0.17392773437499998,
+      "min": 0.17392773437499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.17392773437499998,
+      "mean": 0.17392773437499998,
+      "min": 0.17392773437499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.20194433593749994,
+      "mean": 0.18678749999999997,
+      "min": 0.17160253906249998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011258279330907393,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.20194433593749994,
+      "mean": 0.1977728515625,
+      "min": 0.1953291015625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.003365306185300987,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-full/frozen_primary_margin": {
+      "max": 0.1911767578125,
+      "mean": 0.18070390625,
+      "min": 0.17196484375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.007172286190969348,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.1953291015625,
+      "mean": 0.1953291015625,
+      "min": 0.1953291015625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.20284472656250002,
+      "mean": 0.18887148437499998,
+      "min": 0.18229003906249996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.008247062032818542,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.20284472656250002,
+      "mean": 0.1968322265625,
+      "min": 0.1953291015625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.003361089678679383,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.24082226562499998,
+      "mean": 0.22046484375,
+      "min": 0.2132421875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011455301137901322,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.4/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.24082226562499998,
+      "mean": 0.22046484375,
+      "min": 0.2132421875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011455301137901322,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/fixed-512/frozen_primary_margin": {
+      "max": 0.07276660156250002,
+      "mean": 0.07276660156250002,
+      "min": 0.07276660156250002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.07276660156250002,
+      "mean": 0.07276660156250002,
+      "min": 0.07276660156250002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.12736181640625002,
+      "mean": 0.09105625,
+      "min": 0.04990380859375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.028614481081025954,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.17155468750000002,
+      "mean": 0.1701369140625,
+      "min": 0.16924365234375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0012243880709251842,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-full/frozen_primary_margin": {
+      "max": 0.10817773437500003,
+      "mean": 0.08768085937500002,
+      "min": 0.06419726562500007,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.017642358215306082,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.16924365234375,
+      "mean": 0.16924365234375,
+      "min": 0.16924365234375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.14547607421875003,
+      "mean": 0.12118222656250002,
+      "min": 0.09968505859375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.020862908294549707,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.16924365234375,
+      "mean": 0.16924365234375,
+      "min": 0.16924365234375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.14986328125000004,
+      "mean": 0.126947265625,
+      "min": 0.09734570312500002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.021554245391548058,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.6/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.17196142578125,
+      "mean": 0.1702494140625,
+      "min": 0.16924365234375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0013846834274022157,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/fixed-512/frozen_primary_margin": {
+      "max": -0.02839453125000004,
+      "mean": -0.02839453125000004,
+      "min": -0.02839453125000004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.02839453125000004,
+      "mean": -0.02839453125000004,
+      "min": -0.02839453125000004,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.06273242187500003,
+      "mean": -0.004675000000000016,
+      "min": -0.07179492187500001,
+      "negative_seed_count": 3,
+      "positive_seed_count": 2,
+      "sample_sd": 0.04839497683759724,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.14540625000000001,
+      "mean": 0.1436078125,
+      "min": 0.143158203125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0010053571258212036,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-full/frozen_primary_margin": {
+      "max": 0.03382031250000004,
+      "mean": -0.005342187500000003,
+      "min": -0.04357031249999997,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.02991636142061404,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.143158203125,
+      "mean": 0.143158203125,
+      "min": 0.143158203125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.10438476562500001,
+      "mean": 0.053492968749999995,
+      "min": 0.01708007812499996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.03709266368171918,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.143158203125,
+      "mean": 0.143158203125,
+      "min": 0.143158203125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.086484375,
+      "mean": 0.03342968749999999,
+      "min": -0.021039062499999983,
+      "negative_seed_count": 1,
+      "positive_seed_count": 4,
+      "sample_sd": 0.039638850514079164,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/confirmation_corrected/0.8/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.14540625000000001,
+      "mean": 0.1436078125,
+      "min": 0.143158203125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0010053571258212036,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/fixed-512/frozen_primary_margin": {
+      "max": 0.2778744140625,
+      "mean": 0.2778744140625,
+      "min": 0.2778744140625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.2778744140625,
+      "mean": 0.2778744140625,
+      "min": 0.2778744140625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.28555097656249995,
+      "mean": 0.25632687499999995,
+      "min": 0.2052013671875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.030723473371007434,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.3460091796875,
+      "mean": 0.3320851171875,
+      "min": 0.3150099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.013687379223295047,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-full/frozen_primary_margin": {
+      "max": 0.2820330078125,
+      "mean": 0.2563303125,
+      "min": 0.21909179687499997,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.025005205787875233,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.3338984375,
+      "mean": 0.3253996875,
+      "min": 0.3167712890625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.006490844422526521,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.24935292968749995,
+      "mean": 0.22637292968749997,
+      "min": 0.1926853515625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.02101610919090005,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.3349857421875,
+      "mean": 0.3212978125,
+      "min": 0.3150099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.007907776582399268,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.33137480468749997,
+      "mean": 0.29893105468750003,
+      "min": 0.248527734375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.03143008750970098,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.2/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.363983203125,
+      "mean": 0.36079605468750003,
+      "min": 0.3550162109375001,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0036301562144817313,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/fixed-512/frozen_primary_margin": {
+      "max": 0.17674882812499998,
+      "mean": 0.17674882812499998,
+      "min": 0.17674882812499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.17674882812499998,
+      "mean": 0.17674882812499998,
+      "min": 0.17674882812499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.17212890625,
+      "mean": 0.16115374999999998,
+      "min": 0.144402734375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.010668464327330126,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.18180664062500002,
+      "mean": 0.18180664062500002,
+      "min": 0.18180664062500002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-full/frozen_primary_margin": {
+      "max": 0.17605390624999998,
+      "mean": 0.16476062499999997,
+      "min": 0.14668359374999998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.011930574576521963,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.18180664062500002,
+      "mean": 0.18180664062500002,
+      "min": 0.18180664062500002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.16570585937499993,
+      "mean": 0.15994585937499997,
+      "min": 0.15337070312499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.006065920367746078,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.18184296874999994,
+      "mean": 0.18181390625,
+      "min": 0.18180664062500002,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 1.624643139899025e-05,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.21894023437499996,
+      "mean": 0.206462109375,
+      "min": 0.18905546875,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.012077538470280206,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.4/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.21894023437499996,
+      "mean": 0.20843812499999997,
+      "min": 0.19893554687499998,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.008910703654477567,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/fixed-512/frozen_primary_margin": {
+      "max": 0.07562324218750001,
+      "mean": 0.07562324218750001,
+      "min": 0.07562324218750001,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": 0.07562324218750001,
+      "mean": 0.07562324218750001,
+      "min": 0.07562324218750001,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.08360410156250005,
+      "mean": 0.065980625,
+      "min": 0.03965292968749996,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.016447733745824568,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.1557099609375,
+      "mean": 0.1557099609375,
+      "min": 0.1557099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-full/frozen_primary_margin": {
+      "max": 0.07583085937500002,
+      "mean": 0.07319093750000001,
+      "min": 0.06809902343750003,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0030265293152210255,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.1557099609375,
+      "mean": 0.1557099609375,
+      "min": 0.1557099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.1140560546875,
+      "mean": 0.0935187890625,
+      "min": 0.073669140625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.016001738441557157,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.1557099609375,
+      "mean": 0.1557099609375,
+      "min": 0.1557099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.12958320312500002,
+      "mean": 0.1139931640625,
+      "min": 0.0931244140625,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.014559347646818162,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.6/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.15725625,
+      "mean": 0.15601921875,
+      "min": 0.1557099609375,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0006915214913228769,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/fixed-512/frozen_primary_margin": {
+      "max": -0.02550234375000003,
+      "mean": -0.025502343750000035,
+      "min": -0.02550234375000003,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/fixed-512/post_hoc_frozen_grid_preference": {
+      "max": -0.02550234375000003,
+      "mean": -0.025502343750000035,
+      "min": -0.02550234375000003,
+      "negative_seed_count": 5,
+      "positive_seed_count": 0,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-damage-disabled/frozen_primary_margin": {
+      "max": 0.022805468750000016,
+      "mean": -0.02919250000000003,
+      "min": -0.08329609375000006,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.037604085666175485,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-damage-disabled/post_hoc_frozen_grid_preference": {
+      "max": 0.12961328125,
+      "mean": 0.12961328125,
+      "min": 0.12961328125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-full/frozen_primary_margin": {
+      "max": 0.0018671874999999904,
+      "mean": -0.01837875000000003,
+      "min": -0.03886796875000002,
+      "negative_seed_count": 4,
+      "positive_seed_count": 1,
+      "sample_sd": 0.015024118157276608,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-full/post_hoc_frozen_grid_preference": {
+      "max": 0.12961328125,
+      "mean": 0.12961328125,
+      "min": 0.12961328125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-learned-damage-plugin/frozen_primary_margin": {
+      "max": 0.07474140624999999,
+      "mean": 0.02709171874999996,
+      "min": -0.0061078125000000195,
+      "negative_seed_count": 2,
+      "positive_seed_count": 3,
+      "sample_sd": 0.033158069534524305,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-learned-damage-plugin/post_hoc_frozen_grid_preference": {
+      "max": 0.12961328125,
+      "mean": 0.12961328125,
+      "min": 0.12961328125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-oracle-damage/frozen_primary_margin": {
+      "max": 0.0701109375,
+      "mean": 0.021524218749999983,
+      "min": -0.02600078125000005,
+      "negative_seed_count": 1,
+      "positive_seed_count": 4,
+      "sample_sd": 0.034440868253673505,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    },
+    "qwen3-8b/math500/0.8/murac-oracle-damage/post_hoc_frozen_grid_preference": {
+      "max": 0.12961328125,
+      "mean": 0.12961328125,
+      "min": 0.12961328125,
+      "negative_seed_count": 0,
+      "positive_seed_count": 5,
+      "sample_sd": 0.0,
+      "seed_count": 5,
+      "zero_seed_count": 0
+    }
+  },
+  "v5_lambda_0.8_reproduction_check_count": 120
+}

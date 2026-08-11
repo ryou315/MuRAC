@@ -1,0 +1,59 @@
+\begin{table}[H]
+\centering
+\caption{Frozen Qwen3-8B MATH-500 policy comparison. Values are means with
+item-clustered 95\% confidence intervals. Reported generated-output tokens include reasoning and
+forced finalization.}
+\label{tab:main-results}
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}cccc@{}}
+\toprule
+Method & \shortstack{Accuracy\\(\%)} & \shortstack{Generated-output\\tokens} &
+\shortstack{Negative\\flip (\%)} & \shortstack{Premature\\stop (\%)} \\
+\midrule
+\textbf{Damage-aware open-loop controller} & \shortstack{35.0\\$[31.2,38.9]$} & \shortstack{445.8\\$[437.0,454.7]$} & \shortstack{2.8\\$[1.6,4.1]$} & \shortstack{21.0\\$[18.1,24.1]$} \\
+Reward-forecasting controller & \shortstack{39.7\\$[35.8,43.7]$} & \shortstack{525.0\\$[519.1,531.2]$} & \shortstack{2.8\\$[1.6,4.1]$} & \shortstack{16.7\\$[14.0,19.5]$} \\
+Hidden-state confidence controller & \shortstack{39.2\\$[35.4,43.1]$} & \shortstack{574.0\\$[549.7,598.8]$} & \shortstack{2.6\\$[1.5,3.9]$} & \shortstack{15.8\\$[13.2,18.5]$} \\
+First-arrival controller & \shortstack{27.1\\$[23.6,30.8]$} & \shortstack{243.5\\$[232.5,254.8]$} & \shortstack{1.6\\$[0.8,2.5]$} & \shortstack{28.7\\$[25.3,32.3]$} \\
+Conformal-risk controller & \shortstack{50.6\\$[46.6,54.7]$} & \shortstack{896.5\\$[878.0,914.2]$} & \shortstack{3.3\\$[2.2,4.5]$} & \shortstack{3.6\\$[2.5,4.8]$} \\
+Lost-correct-risk controller & \shortstack{53.6\\$[49.5,57.8]$} & \shortstack{1151.5\\$[1150.9,1151.9]$} & \shortstack{4.0\\$[2.7,5.5]$} & \shortstack{0.0\\$[0.0,0.0]$} \\
+Fixed 512 & \shortstack{39.3\\$[35.3,43.3]$} & \shortstack{517.8\\$[517.4,518.2]$} & \shortstack{2.8\\$[1.6,4.1]$} & \shortstack{17.1\\$[14.4,19.9]$} \\
+Lexical repetition & \shortstack{28.9\\$[25.3,32.5]$} & \shortstack{333.1\\$[320.7,345.6]$} & \shortstack{2.7\\$[1.5,4.0]$} & \shortstack{26.5\\$[23.1,29.9]$} \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Frozen DeepSeek-R1-Distill-Llama-8B MATH-500 policy comparison under
+the same estimands and accounting as Table~\ref{tab:main-results}.}
+\label{tab:main-results-deepseek}
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}cccc@{}}
+\toprule
+Method & \shortstack{Accuracy\\(\%)} & \shortstack{Generated-output\\tokens} &
+\shortstack{Negative\\flip (\%)} & \shortstack{Premature\\stop (\%)} \\
+\midrule
+\textbf{Damage-aware open-loop controller} & \shortstack{47.3\\$[43.4,51.4]$} & \shortstack{857.2\\$[834.9,878.6]$} & \shortstack{3.7\\$[2.5,5.1]$} & \shortstack{0.0\\$[0.0,0.0]$} \\
+Reward-forecasting controller & \shortstack{36.0\\$[32.2,39.9]$} & \shortstack{551.4\\$[543.3,559.5]$} & \shortstack{2.6\\$[1.5,3.8]$} & \shortstack{13.0\\$[10.6,15.4]$} \\
+Hidden-state confidence controller & \shortstack{47.3\\$[43.4,51.4]$} & \shortstack{856.9\\$[834.6,878.4]$} & \shortstack{3.7\\$[2.5,5.1]$} & \shortstack{0.0\\$[0.0,0.0]$} \\
+First-arrival controller & \shortstack{47.3\\$[43.4,51.4]$} & \shortstack{857.2\\$[834.9,878.6]$} & \shortstack{3.7\\$[2.5,5.1]$} & \shortstack{0.0\\$[0.0,0.0]$} \\
+Conformal-risk controller & \shortstack{39.1\\$[35.4,42.8]$} & \shortstack{749.1\\$[728.1,769.4]$} & \shortstack{4.0\\$[2.7,5.4]$} & \shortstack{8.6\\$[6.8,10.5]$} \\
+Lost-correct-risk controller & \shortstack{47.3\\$[43.4,51.4]$} & \shortstack{948.9\\$[925.6,971.3]$} & \shortstack{3.7\\$[2.5,5.1]$} & \shortstack{0.0\\$[0.0,0.0]$} \\
+Fixed 512 & \shortstack{28.7\\$[25.1,32.3]$} & \shortstack{519.7\\$[514.9,524.3]$} & \shortstack{3.6\\$[2.3,5.0]$} & \shortstack{20.4\\$[17.4,23.4]$} \\
+Lexical repetition & \shortstack{46.4\\$[42.4,50.5]$} & \shortstack{848.2\\$[825.5,870.2]$} & \shortstack{3.8\\$[2.5,5.2]$} & \shortstack{0.9\\$[0.3,1.7]$} \\
+\bottomrule
+\end{tabular}
+\endgroup
+\begin{minipage}{0.98\textwidth}\small
+Functional labels denote controlled signal-family adaptations, not native
+reproductions of the published systems. The functional-to-literature mapping
+and exact deviations are given in the Supplementary closest-work matrices.
+\end{minipage}
+\end{table}

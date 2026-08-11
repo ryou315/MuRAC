@@ -1,0 +1,58 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-long-budget-stress-test
+frozen_before_outcomes: true
+purpose: >-
+  Test whether harmful continuation, repair, policy behavior, and the incremental
+  value of the explicit damage component change when the maximum reasoning
+  horizon is extended without outcome-guided retuning.
+checkpoint_budgets: [128, 256, 512, 1024, 2048, 4096]
+reported_full_budgets: [1024, 2048, 4096]
+maximum_reasoning_tokens: 4096
+trajectory_seeds: [0, 1]
+finalization_seed: 314159
+shard_count: 5
+jobs:
+  math500-qwen3-8b:
+    dataset: MATH-500
+    model: Qwen3-8B
+    seed_model_key: qwen3-8b
+    base_collection_config: configs/experiment/m1_final_math500_qwen.yaml
+    base_feature_config: configs/experiment/m3_features_final_math500_qwen.yaml
+    frozen_trajectory_records: artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl
+    expected_items: 500
+    expected_trajectories: 1000
+  aime-2024-2025-qwen3-8b:
+    dataset: AIME 2024--2025
+    model: Qwen3-8B
+    seed_model_key: qwen3-8b
+    base_collection_config: configs/experiment/m1_final_aime_2024_2025_qwen.yaml
+    base_feature_config: configs/experiment/m3_features_final_aime_qwen.yaml
+    frozen_trajectory_records: artifacts/final/aime-2024-2025-qwen3-8b/merged/m1_records.jsonl
+    expected_items: 60
+    expected_trajectories: 120
+  math500-deepseek-r1-distill-llama-8b:
+    dataset: MATH-500
+    model: DeepSeek-R1-Distill-Llama-8B
+    seed_model_key: deepseek-r1-distill-llama-8b
+    base_collection_config: configs/experiment/m1_final_math500_deepseek_llama.yaml
+    base_feature_config: configs/experiment/m3_features_final_math500_deepseek_llama.yaml
+    frozen_trajectory_records: artifacts/final/math500-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+    expected_items: 500
+    expected_trajectories: 1000
+  aime-2024-2025-deepseek-r1-distill-llama-8b:
+    dataset: AIME 2024--2025
+    model: DeepSeek-R1-Distill-Llama-8B
+    seed_model_key: deepseek-r1-distill-llama-8b
+    base_collection_config: configs/experiment/m1_final_aime_2024_2025_deepseek_llama.yaml
+    base_feature_config: configs/experiment/m3_features_final_aime_deepseek_llama.yaml
+    frozen_trajectory_records: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+    expected_items: 60
+    expected_trajectories: 120
+analysis_requirements:
+  - accuracy_at_each_reported_full_budget
+  - correct_to_incorrect_transitions
+  - incorrect_to_correct_transitions
+  - harmful_transition_prevalence
+  - damage_enabled_minus_disabled_policy_deltas
+  - item_clustered_confidence_intervals
+  - common_prefix_compatibility_with_v4

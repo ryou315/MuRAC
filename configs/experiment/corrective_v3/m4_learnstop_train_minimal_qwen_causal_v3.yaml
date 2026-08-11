@@ -1,0 +1,14 @@
+run_id: murac-m4-learnstop-train-minimal-qwen3-8b-causal-v3
+trajectory_records: artifacts/m1/refinalized-fixed-minimal-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/development-qwen3-8b/feature_manifest.jsonl
+training:
+  seed: 20260804
+  validation_ratio: 0.2
+  regularization_c:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  - 100.0
+  max_iter: 2000
+output_dir: artifacts/corrective-v3/training/learnstop-train-minimal-qwen3-8b

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Incremental long-horizon control value across five frozen controller-training seeds. Full-minus-damage-disabled accuracy is mean $\pm$ sample SD in percentage points, and the token contrast is the corresponding mean $\pm$ sample SD in generated-output tokens. $\Delta U$ is mean $\pm$ sample SD under the frozen common utility $U=\mathrm{correct}-0.8\,\mathrm{tokens}/1024-0.5\,\mathrm{negative\ flip}$; its fixed 1024 denominator preserves the original preference scale and is not a quality or service-cost guarantee. Qwen and DeepSeek denote Qwen3-8B and DeepSeek-R1-Distill-Llama-8B. Sign columns give positive/negative/zero counts across exactly five frozen seeds.}
+\label{tab:long-budget-control-v5}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Model & Dataset & $\Delta$ acc. (pp) & $\Delta$ tokens & Acc. $+/-/0$ & $\Delta U$ & $U$ range & $U$ $+/-/0$ \\
+\midrule
+Qwen & MATH-500 & -2.46 $\pm$ 8.75 & -77.7 $\pm$ 198.2 & 2/3/0 & 0.036 $\pm$ 0.071 & [-0.049, 0.133] & 3/2/0 \\
+DeepSeek & MATH-500 & -4.44 $\pm$ 7.72 & -348.3 $\pm$ 527.0 & 0/3/2 & 0.229 $\pm$ 0.339 & [0.001, 0.781] & 5/0/0 \\
+Qwen & AIME 2024--2025 & -0.67 $\pm$ 1.09 & -179.5 $\pm$ 332.5 & 0/2/3 & 0.134 $\pm$ 0.253 & [-0.148, 0.468] & 3/2/0 \\
+DeepSeek & AIME 2024--2025 & -2.67 $\pm$ 4.35 & -985.2 $\pm$ 1412.6 & 0/2/3 & 0.743 $\pm$ 1.061 & [0.000, 2.348] & 3/0/2 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

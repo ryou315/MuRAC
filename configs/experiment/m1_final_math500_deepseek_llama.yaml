@@ -1,0 +1,21 @@
+run_id: murac-m1-final-math500-deepseek-r1-distill-llama-8b
+dataset:
+  key: math500
+  selection: final_test
+  limit: 500
+model:
+  id: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+  revision: 6a6f4aa4197940add57724a7707d069478df56b1
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+generation:
+  checkpoints: [128, 256, 512, 1024]
+  max_reasoning_tokens: 1024
+  max_finalization_tokens: 32
+  trajectory_seeds: [0, 1]
+  finalization_seed: 314159
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+output_dir: artifacts/final/math500-deepseek-r1-distill-llama-8b/default

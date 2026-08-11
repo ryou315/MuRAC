@@ -1,0 +1,43 @@
+{
+  "title": "MuRAC: Reasoning-Time Checkpoint Control",
+  "description": "Code, frozen configurations, text-free derived results, and reproducibility materials for a controlled study of harmful-continuation modeling in mathematical reasoning-time control.",
+  "upload_type": "software",
+  "version": "6.0.0",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ling, Zhi",
+      "affiliation": "Agnes AI, Kiwiar Co., Ltd., Singapore",
+      "orcid": "0009-0003-2787-156X"
+    },
+    {
+      "name": "Chen, Zhuo",
+      "affiliation": "Chalmers University of Technology",
+      "orcid": "0009-0007-7510-8648"
+    },
+    {
+      "name": "Liu, Shuhao",
+      "affiliation": "Harbin University of Science and Technology",
+      "orcid": "0009-0000-2996-9868"
+    },
+    {
+      "name": "Yan, Yu",
+      "affiliation": "Agnes AI, Kiwiar Co., Ltd., Singapore",
+      "orcid": "0009-0006-4410-4444"
+    },
+    {
+      "name": "Kuang, Ziyi",
+      "affiliation": "Agnes AI, Kiwiar Co., Ltd., Singapore",
+      "orcid": "0009-0003-6335-6602"
+    }
+  ],
+  "keywords": [
+    "reasoning-time control",
+    "adaptive inference",
+    "harmful continuation",
+    "large language models",
+    "mathematical reasoning",
+    "reproducibility"
+  ]
+}

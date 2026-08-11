@@ -1,0 +1,38 @@
+{
+  "code_commit": "54b62083d82754bec2eadf5da38f5ee09000a994",
+  "cohort_audit": {
+    "confirmation_question_overlap_count": 0,
+    "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+    "math500_question_overlap_count": 0,
+    "question_text_exported": false,
+    "role_counts": {
+      "calibration": 62,
+      "evaluation": 82,
+      "probe_train": 281,
+      "probe_validation": 75
+    },
+    "selected_item_count": 500,
+    "selected_item_id_sha256": "df3eabbfbafc292fbc72c34b3316201a2e8a70b3238c3203238f88065f184cd7",
+    "selected_question_hash_aggregate": "7efc40530c9b48c74fdf6d9af44f21a14aaef34dd883ed740af8f55b0aac5a06",
+    "stable_train_count": 6015,
+    "status": "ok"
+  },
+  "created_at_utc": "2026-08-10T04:44:51.382720+00:00",
+  "frozen_final_inputs": {
+    "deepseek-r1-distill-llama-8b": {
+      "feature_manifest": "/root/murac-reviewer-v5-results-20260809/long-budget-data/math500-deepseek-r1-distill-llama-8b/features/causal-4096/feature_manifest.jsonl",
+      "feature_manifest_sha256": "e9749c580b3c669520bd24fad450301d778ccab9d3bb5be3aa88ace2e2b88a7f",
+      "trajectory_records": "/root/murac-reviewer-v5-results-20260809/long-budget-data/math500-deepseek-r1-distill-llama-8b/trajectories/merged/m1_records.jsonl",
+      "trajectory_sha256": "88142d3afdc82f67a86d59b97d8a5622ad6a0e3c402e0ce79854deb8a6d46f70"
+    },
+    "qwen3-8b": {
+      "feature_manifest": "/root/murac-reviewer-v5-results-20260809/long-budget-data/math500-qwen3-8b/features/causal-4096/feature_manifest.jsonl",
+      "feature_manifest_sha256": "a31e8510c65fbc3ceca473b50242e71bbbe3aea972a51df798219471f0c27a57",
+      "trajectory_records": "/root/murac-reviewer-v5-results-20260809/long-budget-data/math500-qwen3-8b/trajectories/merged/m1_records.jsonl",
+      "trajectory_sha256": "dd831fbece0634bebabb8be431ae2d9b0e4319da9dcfa99040479d73956b2435"
+    }
+  },
+  "manifest": "/root/murac-reviewer-v6-horizon-20260810/configs/experiment/reviewer_v6/horizon_adaptation_v6.yaml",
+  "manifest_sha256": "18df7a2455453cb3d9c631177d6848462795975107601c43c7159c3f487ca559",
+  "status": "locked_before_horizon_adaptation_outcomes"
+}

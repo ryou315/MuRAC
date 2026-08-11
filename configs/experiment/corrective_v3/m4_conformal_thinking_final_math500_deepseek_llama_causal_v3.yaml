@@ -1,0 +1,42 @@
+run_id: murac-m4-conformal-thinking-final-math500-deepseek-r1-distill-llama-8b-causal-v3
+trajectory_records: artifacts/final/math500-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/math500-deepseek-r1-distill-llama-8b/feature_manifest.jsonl
+calibration_trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+calibration_feature_manifest: artifacts/corrective-v3/features/development-deepseek-r1-distill-llama-8b/feature_manifest.jsonl
+training_report: artifacts/corrective-v3/training/lynx-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+weights: artifacts/corrective-v3/training/lynx-train-minimal-deepseek-r1-distill-llama-8b/lynx.safetensors
+validation_ratio: 0.2
+evaluation_split: final_test
+device: cuda:0
+calibration:
+  delta: 0.05
+  upper_thresholds:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.85
+  - 0.9
+  - 0.925
+  - 0.95
+  - 0.975
+  - 0.99
+  - 1.01
+  lower_slopes:
+  - 0.0
+  - 0.001
+  - 0.002
+  - 0.005
+  - 0.01
+  - 0.02
+  lower_shift: 0.5
+  lower_bound: 0.02
+  upper_bound: 0.45
+  risk_levels:
+  - name: balanced
+    epsilon_upper: 0.15
+    epsilon_lower: 0.3
+  - name: conservative
+    epsilon_upper: 0.1
+    epsilon_lower: 0.25
+output_dir: artifacts/corrective-v3/evaluation/math500-deepseek-r1-distill-llama-8b/conformal-thinking

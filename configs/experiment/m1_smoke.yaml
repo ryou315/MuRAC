@@ -1,0 +1,21 @@
+run_id: murac-m1-smoke-qwen3-8b
+dataset:
+  key: gsm8k
+  derived_split: train
+  limit: 2
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+generation:
+  checkpoints: [64, 128, 256]
+  max_reasoning_tokens: 256
+  max_finalization_tokens: 32
+  trajectory_seeds: [0]
+  finalization_seed: 314159
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+output_dir: artifacts/m1/smoke-qwen3-8b-boxed-v2

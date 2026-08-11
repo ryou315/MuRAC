@@ -1,0 +1,48 @@
+\begin{sidewaystable}[p]
+\centering
+\caption{Full six-field deployment contract and validated operational
+fallbacks. No row is a
+claim that the corresponding production requirement was validated.}
+\label{tab:s-deployment-contract}
+\resizebox{\textheight}{!}{%
+\begin{tabular}{p{0.15\textheight}p{0.18\textheight}p{0.20\textheight}p{0.18\textheight}p{0.20\textheight}p{0.18\textheight}}
+\toprule
+Stakeholder & Action & Observable outcome & Consequence & Loss or constraint & Validated operational fallback \\
+\midrule
+Quality owner & Select a development point or disable adaptation & Paired
+accuracy and interval versus the accepted reference & Earlier stopping can
+change the final answer & Prespecified minimum accuracy or non-inferiority
+lower bound; nonsignificance is insufficient & Fixed 1024 or another fixed
+policy already satisfying the quality rule \\
+Compute owner & Choose the least-cost point that passes the quality gate & Mean
+reasoning/generated-output tokens and their intervals under fixed $B=1024$ accounting &
+Lower cost can exchange resolved answer quality & Mean-token cap plus explicit
+permitted quality loss & Cheapest validated fixed budget satisfying the same
+quality rule \\
+Reliability/risk owner & Enable only after event-specific calibration &
+Negative-flip and premature-stop rates, exact sparse-event bounds, calibration
+drift & A correct forced answer can be lost or an incorrect one emitted early &
+Maximum event-risk bound and minimum confidence; $\lambda_d$ is not the bound &
+Disable adaptive stopping when either gate fails \\
+Platform owner & Approve an engine- and hardware-specific policy & Median/tail
+latency, throughput, memory, energy, and queue behavior & Cache probes or
+synchronization can erase token savings or violate service levels &
+Prespecified service-level and resource limits on the target stack & Fixed
+policy benchmarked on the identical engine, scheduler, and hardware \\
+Interface/model owner & Verify compatibility and revalidate every version
+change & Hidden-state layer mapping, checkpoint probes, preserved prefix cache,
+and finalizer behavior & State or finalizer drift invalidates scores and labels &
+Exact model, tokenizer, inference-engine, layer, cache, and finalizer revisions &
+Output-only validated policy or fixed budget; the MuRAC open-loop surrogate is incompatible with a
+black-box API \\
+Safety/domain owner & Gate request classes and distribution shift & OOD flag,
+low-confidence rate, risk-bound failures, and high-risk request flag &
+Unsupported use can create unacceptable downstream harm & No evidence here for
+medical, legal, safety-critical, or other high-consequence decisions & Reject
+adaptive stopping; use a fixed or full-budget policy independently validated
+for the task and horizon, plus the domain's external verification or
+human-review process \\
+\bottomrule
+\end{tabular}%
+}
+\end{sidewaystable}

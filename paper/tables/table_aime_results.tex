@@ -1,0 +1,35 @@
+\begin{table}[H]
+\centering
+\caption{Frozen AIME 2024--2025 policy comparison. Trajectory-rate columns show descriptive means and item-clustered 95\% percentile-bootstrap intervals. Exact columns report the two-sided 95\% Clopper--Pearson upper bound $U$ for the item-level estimand any event in either nested decoder seed ($n=60$). Thus an all-zero bootstrap interval is degenerate, whereas $0/60$ has $U=5.96\%$; it is not a zero population upper bound. Holm adjustment applies to prespecified paired-difference families, not these pointwise intervals.}
+\label{tab:aime-results}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrlrrlrl}
+\toprule
+Model & Method & Accuracy (traj. \%) & Accuracy item exact & Generated-output tokens & Negative flip (traj. \%) & Negative item exact & Premature stop (traj. \%) & Premature item exact \\
+\midrule
+Qwen3-8B & \textbf{Damage-aware open-loop controller} & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 459.1 [435.6, 482.5] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ \\
+Qwen3-8B & Reward-forecasting controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 510.2 [480.3, 542.1] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ \\
+Qwen3-8B & Hidden-state confidence controller & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ & 622.6 [552.8, 690.9] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+Qwen3-8B & First-arrival controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 180.8 [163.7, 201.0] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ \\
+Qwen3-8B & Conformal-risk controller & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ & 847.4 [790.9, 901.9] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+Qwen3-8B & Lost-correct-risk controller & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ & 1152.0 [1152.0, 1152.0] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+Qwen3-8B & Fixed 512 & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 516.7 [516.5, 516.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ \\
+Qwen3-8B & Lexical repetition & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 372.7 [335.3, 412.2] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.8 [0.0, 2.5] & 1/60; $U=8.9\%$ \\
+\addlinespace
+DeepSeek-R1-Distill-Llama-8B & \textbf{Damage-aware open-loop controller} & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 1055.1 [1054.3, 1055.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Reward-forecasting controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 546.7 [541.6, 555.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Hidden-state confidence controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 1055.1 [1054.3, 1055.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & First-arrival controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 1055.1 [1054.3, 1055.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Conformal-risk controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 922.9 [884.5, 961.2] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Lost-correct-risk controller & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 1152.0 [1152.0, 1152.0] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Fixed 512 & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 542.4 [541.4, 543.2] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+DeepSeek-R1-Distill-Llama-8B & Lexical repetition & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 1055.1 [1054.3, 1055.8] & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ & 0.0 [0.0, 0.0] & 0/60; $U=6.0\%$ \\
+\bottomrule
+\end{tabular}%
+}
+\begin{minipage}{\textwidth}
+\footnotesize Functional labels denote controlled signal-family adaptations,
+not native reproductions; the mapping to published inspirations is given in
+Methods and the main-text MATH-500 comparison table.
+\end{minipage}
+\end{table}

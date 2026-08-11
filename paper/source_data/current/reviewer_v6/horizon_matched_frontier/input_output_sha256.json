@@ -1,0 +1,502 @@
+{
+  "code_commit": "61c90d13b646cb6174bdb07f07413fd589d04c89",
+  "inputs": {
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "b4f81dd1c27f1decc697b34086564cff2406a2a30afc34d07bb949ae8dd26365"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "e7eae5560919ee657bb0a0b0d6d14c42084df4acc499fd5ee95165c9c524c373"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/input_output_sha256.json",
+      "sha256": "e0e50d6b7d467d7bfbf1cd6bb14c7dc752a694fe1b96be326b1528befc09dc5b"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260804/operating_points.csv",
+      "sha256": "65de41008b767c5ec7cb7b65b2fccd2bb6c0f3c03e7c66b10fded6324ae6b429"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "134ea2df6a6375b8525d7d37e29e3a4ccec0149fafa0020e892a7780a4e8cfc7"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "a76a38c14b5d4d45ab913a974abb0c1ca9bb2214ad226d4de8f10f3441c3d35a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/input_output_sha256.json",
+      "sha256": "7374907e29a51b2721b39e2d184f26a08590c05d4c56b3b9d2674ae19d4fdc02"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260811/operating_points.csv",
+      "sha256": "af4c50464b5802d998d56dea7690679044ceda6ed2610eccf2fe95690b14a254"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "aa74755daf542e1cfa16b0c77e81da4f61b08d27aa9ab1ff65f66a411c120b85"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "57dea04b9f2337b721b5068ec10a472851d88a98f1b2ec52f33e419da4710239"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/input_output_sha256.json",
+      "sha256": "2cb736a18113d6b74781185f8ceb23b3b1780dcc2fa72d9c3e5b0e249c090896"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260818/operating_points.csv",
+      "sha256": "8907dab604f4a2cbbc53c6fc2cf6b532946df9793b24a783d6f40a8d38424ed1"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "0cd5e1c5b283fc1c0eb6692d53e4389fdd2844e144e91c24cf695a9b30d5984b"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "a3d504483800f13cbf2bc6809b2beaa5c98441bbe33b0b2b8bceb1e0b478b020"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/input_output_sha256.json",
+      "sha256": "feb51a164dcb29645288d37c8fc5ae28e2b6abba5ded1e5f6f01a1474223704c"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260825/operating_points.csv",
+      "sha256": "ee248ffbb468f0a56ab47ce1d96469dc83a6d467ffb8f2f1c696820d928fc00d"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "94abf76ea44a02c416ac6f4e9916f8d76ea2484478c4b7d0db2e4affbdde2042"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "0b84dda7e6a0f2330b7fe5e868567012666ed09666b66325361ac319904f3abd"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/input_output_sha256.json",
+      "sha256": "cbef4346524410931b3cfc334e8954dbbc002cc81807246b60692c7e86f2c57f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-1024/seed-20260901/operating_points.csv",
+      "sha256": "ba3e3d4f7a98052da070ea3c877b714aedc2a0377d8000912abd4af7056daa78"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "e9d44424c61b9a3d1613ebc7b10f9699ff23a6e8dbe00f963a52ecce5e48de8b"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "e3f51384a04f31e968eadcf0217367a37d96d29ee5c0b9fc912d245c52c4f4e4"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/input_output_sha256.json",
+      "sha256": "8de50a889106e8a6d6ee9d47f0bfd5e623d0ad0077339bf4eaaddb092739290a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260804/operating_points.csv",
+      "sha256": "3675a593b3a5412c74cdc89758bf8415563f8cf3adec5e21df64cbb98743cfec"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "df806ec283fcfd713cbba2fa155c01baa82e930ac4b16e19e7c1db9840569f34"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "e288f75e6abf8684001dd28dd4079f90dbc3220685562578af904b586621e780"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/input_output_sha256.json",
+      "sha256": "520ae5ef00027b0eca7ae3743e775da0ef1af66ab0fe8b933c9ec3ce1f97220f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260811/operating_points.csv",
+      "sha256": "af751b239aea9fce63acfe646a8c721d759acf8ac0186cf79e01092e2dc9fc79"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "5163b2e4f8dd4e3cb1c73cfe2aef5285f69762a635d3e15d6bf139572865621e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "d98c6b355522e2466ec3ea8029ddbec84b646530558b6b573666781f6e08f2ad"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/input_output_sha256.json",
+      "sha256": "53f7c7aa855247c73212e25fb462c7742b81a47e2f9f26e08573074491b6c8a2"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260818/operating_points.csv",
+      "sha256": "0638f7c6ec086fa148038b2e93f0c260a374aaaebc6d420e10728b81b30141ab"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "09d71690d48506ce9880eaa2860d9e3d14c7998c3e9cb241b38837edd870af6e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "9c918b9c6dda7e0c4b93c4b667724a96a3dea794a3851256a4846db04475aabe"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/input_output_sha256.json",
+      "sha256": "076f778971cfffec28c61f4b2b2fa26f6db98b97808def740597485650468b55"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260825/operating_points.csv",
+      "sha256": "9fa0763a9bd3cbc7a74cf825efa1281c2101cc8f7d7f1045ad27f00eb132c109"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "9f8d6bd3cee71956476b6fb14172aacbc17691f4dfa058053c70c9a1592a397d"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "a03278c52799c391c0353553f451868616915b0257198ddcb14aa346b7e73b40"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/input_output_sha256.json",
+      "sha256": "d0ccc979e42d8abbe053e3a08e807c8111a3a92be3aa15494d3223d3d1195bc6"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-2048/seed-20260901/operating_points.csv",
+      "sha256": "329b8d67fb184fcdd4bc5a49654a8e9339ae5ef7b022221607cac36dcfbcc0ef"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "f8633ae82508a9fd941d812155eb737c8659e90136249d4e95e605c619d72036"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "5c94c77ba9a5ba73db6781010ab2d1cd125ab14fedc0799a01c6b478b76743b3"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/input_output_sha256.json",
+      "sha256": "fb3dff623855936b09713e52d729ce5ed6e47c5af3b19c26b68796137a67ba09"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260804/operating_points.csv",
+      "sha256": "312c7ac2798bc95e2a7e559c38248b89569e5c154242257af66fab9b694cdcdc"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "3cc76dda3e8330b7a3d656cbf1014ba66078db8cece777f4e555cfd23f253e8c"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "4fb81d509f14f7c93efe3101bb4a973fdddb6fc2854dbd5cd9fab23010690404"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/input_output_sha256.json",
+      "sha256": "3bca2876d8698a14f478258a0bcb787d4b64e76a5101bc357f08f467d99ec82a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260811/operating_points.csv",
+      "sha256": "f32b86a129ee2a88f7c892e68d23363e4847718640c5303313e7fcc36914535a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "cb2b9b59cce40c316a5be32e604de57f6fbf290374e4139f8be8361a7cb6e52a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "387d02df87dd1a0733b3d4ed2d49ab759facfed2406517775709cc0cd33d3b13"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/input_output_sha256.json",
+      "sha256": "61951861cbad23563261d47a9296542a80af9b742ac24dd5cd268ef7524899fa"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260818/operating_points.csv",
+      "sha256": "5e19e97f618ebf3fbd437a94739c221a6a284b7ed36c2ffb81948a9458c03902"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "4fb4cc5cc2240714843955381bc5891f4d8060342fe7a5b81c9d50b4f6e28054"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "d74bdc22ef3ea9710669d32014b6940c2042fd75b31aa81906c462bfa0c7049c"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/input_output_sha256.json",
+      "sha256": "5a450944257feecb6416d32302640f940f893a7a67c462f89b32f628f73135e3"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260825/operating_points.csv",
+      "sha256": "365a90f0fcf16af86d0bcd366e7656299967289f9f9bc94d2abfbc9e6895cd3f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "b624201b1196a2079b35ea53826f4fdc1474321a0ca466e0990da665b891ac65"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "093d06bfe31b8f0ec7efab4d331ae61d517df8ad25d41bcd70634112dc46f0bd"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/input_output_sha256.json",
+      "sha256": "8f9f71457fd79b7cff51be571f175d8be517abd77a2f200e501bc7ae809be2c7"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/deepseek-r1-distill-llama-8b/horizon-4096/seed-20260901/operating_points.csv",
+      "sha256": "8d1fdaf202fa130a62724718af742fef03d314573fd0a109f4d66b6c856ec633"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "83a91c89ba1b36f38547eaa692439accef773a6fb6d569d62dfd6f6a45890b54"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "31410c1c0b14ea1f48183906342544d3c384fb16b259f99dca8c8dd6759cdeaa"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/input_output_sha256.json",
+      "sha256": "3bd989924ac8409fae9163ecf1ae458ded049748172b2e40a077daa72bc75f18"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260804/operating_points.csv",
+      "sha256": "98c37cc418b15a87166d8a8902f17d8777fa6999d293076b45dae999b90ed041"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "39808ef06b0593c6be03e034804acc3ec52283e1349234b22c70d24a3ec8c28f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "e510381b6da16b74c5ee938ddba1690a81b1e71298e3a7741bfd7964aa591191"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/input_output_sha256.json",
+      "sha256": "6175537426ff362e5a9963756cb6f43172b841df64e6b0b9e9d62e1cafa2e7a9"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260811/operating_points.csv",
+      "sha256": "93998b55d9b3db97e8f4aa1bbf37bbf5b266d9f2fc76b8805965c671fd84de3b"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "d024a342c71c955f25c9a47c346ae3f02168961001f99d5e2d8d7c81834df4dc"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "9b4a453db68332116c3e3cad6468eb357c829ba2693035335b56fac530ae7fa1"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/input_output_sha256.json",
+      "sha256": "9b008b335c088f63b303c833a09f6e1ce05f318852937fba06ab759a568d7b26"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260818/operating_points.csv",
+      "sha256": "4d4f4d9f7b10e705538eb2fd2e095e9533c5e69d1f94a136999159a4a89f2b7f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "3dd491f2e0c1b37ed170449bfaaac9c056eef8110f626b72cb1075622a4c3e2e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "df785a31d5d1a3096b4f7d6121472b80c277abba6088bc94edbea9bf3cad97c8"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/input_output_sha256.json",
+      "sha256": "130cfa8f7240ceb04a5d1911a51e022277070a4ed655c71b9d19c1e29a21396d"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260825/operating_points.csv",
+      "sha256": "64a035cd5032003820d48c6d8d245e7c051155a0481f81ed0186356cc43ed115"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "49ef75ef5c1508c6b3f8fafcf7eced3db322ffd64d344cc6a71d870229a5704d"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "18fd29fdec28ada5e174e98d33298572d185ad97365e86e2dbf8f6f111152fd3"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/input_output_sha256.json",
+      "sha256": "93775e44d0627e2be65fbd510e6b2029e2a7ea4d3f8550d0f47b4140fa508317"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-1024/seed-20260901/operating_points.csv",
+      "sha256": "74a72fc34914626f939287a6e45a555f3c325d8405a24ac291458c8ec4ef7e03"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "222d3f9bcbe733d89f64c1ba29cabcca552bc99935d512ddb6b42ef65d5461da"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "f701b4eff566117e6c9cf47a4a12f8b82e58bd11bd0e4009dcfb2365a96c7074"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/input_output_sha256.json",
+      "sha256": "7b4b2910d66ddefda48c5509f0d41cf954ea7ee0c524e8fbaca2bb8cc8fb7f4a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260804/operating_points.csv",
+      "sha256": "325fb2350e7213ea139453abc0ef33a03cfd821897dbd21b8c182a25dddcef4a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "5b21d8b12d093ff307192241b52b7e7c7860cd036d80f291f0df31e43abaf8a2"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "f237df7537f9abbbae11b978d69e55152f35ec2f0389d7309ff2d9461c94f70c"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/input_output_sha256.json",
+      "sha256": "b731071ab98349fb02f8272e143ca72213575cd2a164e79a4b8f549a575efb2e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260811/operating_points.csv",
+      "sha256": "93089bd00f23ecd17ef149c9081a841bfaade253a0de31bcf93274c74153f68a"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "1920fd5c6483d50f9ac1ee8dc16ae2de02cad3876b185adb169595905ef4155e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "8ca35fc198efe89697bb98343c74e10a58428d8dcb3f5db0a43acb5dd7304adc"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/input_output_sha256.json",
+      "sha256": "7fad1539cb90e10fba2dc00133946db5978fa16e874c7fecacb6f4b8036a56d7"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260818/operating_points.csv",
+      "sha256": "8395cde859be99d83bc201430d993f57057e2e14fbfb13aac86c0689a6110313"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "18c4874cabc648f1a0013eacda301bc8eee318501be7fc8bac9b770afdb35809"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "991f97053e27539b0f40d2da811e69a30703ad1487d3adf1e3e5f562eba73562"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/input_output_sha256.json",
+      "sha256": "d7dcb55e341369bd9c1e8cad67ac1f3bfdaeb377f4bbe07dfa643731d413b8b1"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260825/operating_points.csv",
+      "sha256": "4b3d6928541a2e938ccfcd2cb344012af00c4745a4e98d6b37119c78cc33c086"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "142e205ea22b141c6502c4555470d791110f3370a9ba0386eb2a575e05608995"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "a1d4cd80bbabe8d8203050e472343ba688bc26e65f816efd05c81928bb4128be"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/input_output_sha256.json",
+      "sha256": "9c441ebfcb2eff45c853db6d1a66c8b3654211e26defecc457213002447fc23e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-2048/seed-20260901/operating_points.csv",
+      "sha256": "56f165040e6c4d46fe0714d64dc772ceceec4478482e2ff4caf0eb9a1ff8be58"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/checkpoint_scores.jsonl",
+      "sha256": "3b0d8c04482a84d0057546cdd4e5c3810ea12f7249acb8dd65e8204bc4e09ade"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/horizon_frontier_unit_report.json",
+      "sha256": "7ede9a670ff59f5d2d74146d02944029d528e2f61415c158753bc58dd5952a4e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/input_output_sha256.json",
+      "sha256": "a2f14506b5175c39ed3de7ba0b28979a2dd192fbd04d792ee9f045dc12060784"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260804/operating_points.csv",
+      "sha256": "3e9a68b923cb00e63ea1213aeef975e5350ebee831a4f13637f9dfc5168390dc"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/checkpoint_scores.jsonl",
+      "sha256": "0e5a6bf60b7ac3e9cdfe85d6d4d7c7c84572de2b29271f493095ed6226c13709"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/horizon_frontier_unit_report.json",
+      "sha256": "d7454e1ebc7411bad872cf024ff1f9d498173dea351edd01ae8c00407e6dc159"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/input_output_sha256.json",
+      "sha256": "5873944fac39368898c7d640f5777ce4d963f0551512533e58f84234128acf3f"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260811/operating_points.csv",
+      "sha256": "39f7aa7b9e00f48001c0ab4b71c4d2fcda8479f6800da2b2209ebc9bc433989d"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/checkpoint_scores.jsonl",
+      "sha256": "92dcd6db5e0db1f99ca1a89a2c684e3acd6c1ebc00b42b385578cfe755b1eac5"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/horizon_frontier_unit_report.json",
+      "sha256": "bdf1a587dd27814279fb2f7a33ed0442cf98a7f6b83d6985ec2f4ededb729087"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/input_output_sha256.json",
+      "sha256": "cee06bc69cc079e3fbac9457f2b797104a263b2627b21abd259e06df6743fb0e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260818/operating_points.csv",
+      "sha256": "6cb15f8da535fa87dc5f888007a6b7300f48dfb1aad859e67f0bcae17075ad99"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/checkpoint_scores.jsonl",
+      "sha256": "7da51c6eae579ab900e68acd474315cec7d7eb2aec07e224cc7727a048ed0954"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/horizon_frontier_unit_report.json",
+      "sha256": "5f704b2a20b4a2ab1cf0d09e18012d214f00b16a0aefd596a5b38735adc2bd20"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/input_output_sha256.json",
+      "sha256": "49dc4064546d8e19bed78acd6d0a8e2cabeaa136b6d109ce380ed599f8b46b32"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260825/operating_points.csv",
+      "sha256": "df46058a916667b9a39995409c6c8fe9f03672bba044d95377ef1182d8418b1e"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/checkpoint_scores.jsonl": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/checkpoint_scores.jsonl",
+      "sha256": "a234667455ca77810a7d12432f8d25a025f8e9b3cec686a19e51f1fcd954be20"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/horizon_frontier_unit_report.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/horizon_frontier_unit_report.json",
+      "sha256": "d2e6cf9c4c10eae0444c1e2a53ce3bca506266b2cbe0740fe0fd3a93bf42ff50"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/input_output_sha256.json": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/input_output_sha256.json",
+      "sha256": "cfd62563fe0d2d2631880a6065397813db0f69f0ec34aa1738d0865442a18767"
+    },
+    "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/operating_points.csv": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/qwen3-8b/horizon-4096/seed-20260901/operating_points.csv",
+      "sha256": "9fa349e86cede018f383cb89faa25c1baeb28fe67b5dc676076093cc128ea632"
+    },
+    "frontier_protocol": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-v2-20260811/configs/experiment/reviewer_v6/horizon_matched_frontier_v6.yaml",
+      "sha256": "9201a1ee33450ca77b01233fc312cbc6f297e16454f07da2b2cd5c04d7ee8a34"
+    },
+    "score_orchestration": {
+      "path": "/root/murac-reviewer-v6-horizon-frontier-results-v2-20260811/score-replays/orchestration_summary.json",
+      "sha256": "aa352ddc05b7232bce24dd88aca94d9efa55c5cc954697616c2edb040c1d9315"
+    }
+  },
+  "outputs": {
+    "horizon_matched_accuracy_summary.csv": "d1c88a15b905a0a49f7ed4202c073a8d605e028dfe4a610ee26c1ea5a4595b29",
+    "horizon_matched_frontier_report.json": "cc786e8835fc06574ba643aa41c58a395f400002bb3ac5e468a2fcaf151f8434",
+    "horizon_matched_policy_rows.jsonl.gz": "998d5810f192c38d21b2e54106ef3cb66739b1687c522327de7d3f0e43c42252",
+    "horizon_matched_token_summary.csv": "7246926ba074880c315b8a0db5a5775e9a31d6a959a17550e6dedb6f01fd09b3",
+    "horizon_pareto_summary.json": "df15c23ca32265f25ba13b615f9ccef665ed20b154fb75a1426874e4c96773d8"
+  },
+  "protocol_sha256": "9201a1ee33450ca77b01233fc312cbc6f297e16454f07da2b2cd5c04d7ee8a34",
+  "status": "ok"
+}

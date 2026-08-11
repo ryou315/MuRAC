@@ -1,0 +1,7 @@
+seed: 0
+checkpoints: [128, 256, 512, 1024]
+smoke_correctness: [false, true, true, false]
+lambda_cost: 0.05
+lambda_damage: 1.0
+controller_overhead: 0.001
+

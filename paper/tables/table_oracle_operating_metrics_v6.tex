@@ -1,0 +1,52 @@
+\begin{table}[p]
+\centering
+\caption{Retrospective damage-source diagnostics at the median common matched-token target. Every entry is the mean [minimum, maximum] across five frozen controller-training seeds. Panel a reports raw accuracy, declared generated-output tokens, and the frozen preference utility $U=\mathrm{correct}-0.8\,\mathrm{tokens}/1024-0.5\,\mathrm{negative\ flip}$. Panel b reports correct-to-incorrect incidents, beneficial incorrect-to-correct captures, premature-stop errors, and prevented full-budget damage. The oracle sees the realized next transition and is therefore clairvoyant, retrospective, and nondeployable; these are diagnostic operating points, not a service claim.}
+\label{tab:oracle-operating-metrics-v6}
+\begingroup
+\setlength{\tabcolsep}{2.0pt}
+\scriptsize
+\textbf{a. Accuracy, generated output, and frozen utility}\par\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Model & Cohort & Source & Accuracy (\%) & Tokens & Utility \\
+\midrule
+Qwen & MATH-500 & Disabled & $41.08$ [$40.10$, $41.60$] & $581.4$ [$581.2$, $581.5$] & $-0.0570$ [$-0.0676$, $-0.0507$] \\
+Qwen & MATH-500 & Learned & $41.36$ [$40.70$, $41.80$] & $581.3$ [$581.1$, $581.5$] & $-0.0539$ [$-0.0603$, $-0.0493$] \\
+Qwen & MATH-500 & Oracle & $43.58$ [$43.10$, $44.20$] & $581.5$ [$581.3$, $581.7$] & $-0.0222$ [$-0.0297$, $-0.0123$] \\
+Qwen & Locked confirm. & Disabled & $41.95$ [$41.00$, $43.00$] & $580.3$ [$579.9$, $580.9$] & $-0.0463$ [$-0.0556$, $-0.0363$] \\
+Qwen & Locked confirm. & Learned & $41.05$ [$39.75$, $42.00$] & $580.6$ [$580.6$, $580.7$] & $-0.0551$ [$-0.0686$, $-0.0436$] \\
+Qwen & Locked confirm. & Oracle & $44.50$ [$43.75$, $45.00$] & $580.2$ [$580.0$, $580.4$] & $-0.0093$ [$-0.0158$, $-0.0044$] \\
+DeepSeek & MATH-500 & Disabled & $34.44$ [$33.40$, $35.50$] & $506.8$ [$506.5$, $507.2$] & $-0.0613$ [$-0.0724$, $-0.0507$] \\
+DeepSeek & MATH-500 & Learned & $31.62$ [$29.40$, $33.70$] & $506.8$ [$506.6$, $507.0$] & $-0.0911$ [$-0.1156$, $-0.0720$] \\
+DeepSeek & MATH-500 & Oracle & $37.52$ [$36.00$, $39.00$] & $506.6$ [$506.4$, $506.8$] & $-0.0209$ [$-0.0361$, $-0.0060$] \\
+DeepSeek & Locked confirm. & Disabled & $37.35$ [$36.50$, $38.25$] & $493.7$ [$493.0$, $494.3$] & $-0.0200$ [$-0.0277$, $-0.0110$] \\
+DeepSeek & Locked confirm. & Learned & $36.20$ [$32.75$, $38.25$] & $493.5$ [$492.8$, $494.4$] & $-0.0346$ [$-0.0756$, $-0.0125$] \\
+DeepSeek & Locked confirm. & Oracle & $40.75$ [$40.00$, $41.75$] & $494.0$ [$493.3$, $494.4$] & $0.0210$ [$0.0138$, $0.0309$] \\
+\bottomrule
+\end{tabular}
+}
+\par\medskip
+\textbf{b. Transition and stopping diagnostics}\par\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lllrrrr@{}}
+\toprule
+Model & Cohort & Source & $C{\to}I$ (\%) & $I{\to}C$ (\%) & Premature (\%) & Prevented (\%) \\
+\midrule
+Qwen & MATH-500 & Disabled & $2.72$ [$2.30$, $2.90$] & $21.60$ [$20.60$, $22.10$] & $15.08$ [$14.50$, $15.70$] & $2.56$ [$2.20$, $2.80$] \\
+Qwen & MATH-500 & Learned & $2.66$ [$2.60$, $2.70$] & $21.94$ [$21.30$, $22.40$] & $14.96$ [$14.60$, $15.70$] & $2.72$ [$2.50$, $2.80$] \\
+Qwen & MATH-500 & Oracle & $0.74$ [$0.00$, $1.50$] & $21.46$ [$20.80$, $22.20$] & $13.52$ [$13.00$, $14.10$] & $3.50$ [$3.00$, $4.00$] \\
+Qwen & Locked confirm. & Disabled & $2.50$ [$2.25$, $2.75$] & $20.65$ [$19.75$, $21.75$] & $13.50$ [$12.50$, $14.50$] & $2.45$ [$2.00$, $2.75$] \\
+Qwen & Locked confirm. & Learned & $2.40$ [$2.00$, $3.00$] & $19.65$ [$18.50$, $20.50$] & $14.55$ [$13.75$, $15.75$] & $2.60$ [$2.25$, $2.75$] \\
+Qwen & Locked confirm. & Oracle & $0.20$ [$0.00$, $0.50$] & $20.55$ [$19.00$, $21.75$] & $13.00$ [$12.25$, $14.00$] & $4.50$ [$4.25$, $4.75$] \\
+DeepSeek & MATH-500 & Disabled & $1.94$ [$1.70$, $2.10$] & $28.78$ [$27.60$, $30.30$] & $13.98$ [$12.90$, $15.00$] & $1.12$ [$1.00$, $1.20$] \\
+DeepSeek & MATH-500 & Learned & $2.28$ [$1.80$, $2.70$] & $25.62$ [$23.60$, $29.20$] & $17.22$ [$14.90$, $20.00$] & $1.54$ [$1.30$, $2.10$] \\
+DeepSeek & MATH-500 & Oracle & $0.06$ [$0.00$, $0.20$] & $26.98$ [$25.50$, $28.40$] & $12.70$ [$11.40$, $13.90$] & $2.92$ [$2.60$, $3.10$] \\
+DeepSeek & Locked confirm. & Disabled & $1.55$ [$1.25$, $2.00$] & $28.50$ [$26.50$, $30.00$] & $13.00$ [$12.25$, $13.50$] & $1.60$ [$1.25$, $2.25$] \\
+DeepSeek & Locked confirm. & Learned & $2.20$ [$1.50$, $3.50$] & $26.35$ [$22.50$, $31.00$] & $14.65$ [$12.25$, $19.00$] & $2.10$ [$1.50$, $3.00$] \\
+DeepSeek & Locked confirm. & Oracle & $0.10$ [$0.00$, $0.25$] & $27.30$ [$26.25$, $28.50$] & $11.40$ [$10.25$, $12.00$] & $3.40$ [$3.25$, $3.75$] \\
+\bottomrule
+\end{tabular}
+}
+\endgroup
+\end{table}

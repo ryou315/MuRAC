@@ -1,0 +1,16 @@
+run_id: murac-m1-semantic-minimal-qwen3-8b
+input_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+checkpoint_schedule:
+  mode: semantic-boundary
+  minimum_budgets: [128, 256, 512]
+  maximum_delay: 64
+generation:
+  max_finalization_tokens: 32
+  finalization_seed: 314159
+output_dir: artifacts/m1/semantic-minimal-qwen3-8b/default

@@ -1,0 +1,62 @@
+run_id: murac-m4-ablation-matrix-minimal-qwen3-8b-causal-v3
+base_training_config: configs/experiment/corrective_v3/m3_controller_minimal_qwen_causal_v3.yaml
+base_evaluation_config: configs/experiment/corrective_v3/m4_replay_minimal_qwen_causal_v3.yaml
+variants:
+  # LEGACY CONFIGURATION ONLY: nested `bellman` overrides reproduce withdrawn
+  # historical runs; the primary v4 matrix uses `utility`.
+- name: full
+  purpose: Full MuRAC reference.
+- name: damage-head-off
+  purpose: Isolate the auxiliary damage-supervision contribution while retaining the
+    decision penalty.
+  training_overrides:
+    loss_weights:
+      damage: 0.0
+- name: damage-penalty-off
+  purpose: Isolate the decision-penalty contribution while retaining damage supervision.
+  training_overrides:
+    bellman:
+      lambda_damage: 0.0
+- name: damage-both-off
+  purpose: Remove both damage supervision and the decision penalty.
+  training_overrides:
+    bellman:
+      lambda_damage: 0.0
+    loss_weights:
+      damage: 0.0
+- name: no-history
+  purpose: Remove checkpoint-history recurrence.
+  training_overrides:
+    controller:
+      use_gru: false
+- name: scalars-only
+  purpose: Remove hidden-state features.
+  training_overrides:
+    controller:
+      use_hidden: false
+      use_scalars: true
+- name: hidden-only
+  purpose: Remove scalar uncertainty and structure features.
+  training_overrides:
+    controller:
+      use_hidden: true
+      use_scalars: false
+- name: no-ranking
+  purpose: Remove pairwise action-value ranking supervision.
+  training_overrides:
+    loss_weights:
+      ranking: 0.0
+- name: no-calibration
+  purpose: Remove the Brier calibration auxiliary loss.
+  training_overrides:
+    loss_weights:
+      calibration: 0.0
+- name: direct-policy
+  purpose: Replace action-value deployment with direct action classification.
+  training_overrides:
+    loss_weights:
+      utility: 0.0
+      ranking: 0.0
+  evaluation_overrides:
+    policy_source: direct_policy
+output_dir: artifacts/corrective-v3/ablation-matrix-qwen3-8b

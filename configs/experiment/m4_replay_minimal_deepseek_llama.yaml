@@ -1,0 +1,16 @@
+run_id: murac-m4-replay-minimal-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/m3/features-minimal-deepseek-r1-distill-llama-8b/merged/feature_manifest.jsonl
+training_report: artifacts/m3/controller-minimal-deepseek-r1-distill-llama-8b/training_report.json
+controller_weights: artifacts/m3/controller-minimal-deepseek-r1-distill-llama-8b/controller.safetensors
+evaluation_split: validation
+validation_ratio: 0.2
+calibration:
+  enabled: true
+  stop_margins: [0.0, 0.02, 0.05, 0.10, 0.20, 0.30, 0.50]
+  lambda_cost: 0.8
+  lambda_damage: 0.5
+  utility_tolerance: 0.01
+fixed_budgets: [128, 256, 512, 1024]
+device: cuda:0
+output_dir: artifacts/m4/replay-minimal-deepseek-r1-distill-llama-8b

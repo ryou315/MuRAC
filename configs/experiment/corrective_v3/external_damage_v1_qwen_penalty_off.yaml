@@ -1,0 +1,13 @@
+run_id: murac-external-damage-v1-qwen-penalty-off
+trajectory_records: artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/math500-qwen3-8b/feature_manifest.jsonl
+training_report: artifacts/corrective-v3/ablation-matrix-qwen3-8b/damage-penalty-off/training/training_report.json
+controller_weights: artifacts/corrective-v3/ablation-matrix-qwen3-8b/damage-penalty-off/training/controller.safetensors
+evaluation_split: final_test
+validation_ratio: 0.2
+stop_margin: 0.00
+method_name: damage-penalty-off
+calibration: {enabled: false}
+fixed_budgets: []
+device: cuda:0
+output_dir: artifacts/external-damage-v1/qwen3-8b/damage-penalty-off

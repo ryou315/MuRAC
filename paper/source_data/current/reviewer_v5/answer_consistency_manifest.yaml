@@ -1,0 +1,45 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-answer-consistency-near-native
+frozen_before_outcomes: true
+published_method:
+  name: Early Stopping via Answer Consistency
+  paper: Answer Convergence as a Signal for Early Stopping in Reasoning
+  venue: EMNLP 2025
+  doi: 10.18653/v1/2025.emnlp-main.904
+  official_repository: https://github.com/launchnlp/reasoning_earlystop
+  official_repository_commit: 0ff83811e409bc28cf2e06b5cd51ac4eac553f80
+evaluation:
+  dataset: MATH-500
+  model: Qwen3-8B
+  input_records: artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl
+  expected_trajectories: 1000
+  shard_count: 5
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  dtype: bfloat16
+  local_files_only: true
+checkpoint_schedule:
+  mode: sentence-boundary
+  minimum_tokens_between_boundaries: 1
+generation:
+  finalization_mode: same-assistant-inline
+  max_finalization_tokens: 32
+  finalization_seed: 314159
+policy:
+  method_name: answer-consistency-near-native
+  consecutive_answer_threshold: 3
+implementation_fidelity:
+  matched:
+    - cumulative sentence-like reasoning prefixes
+    - greedy answer readout after closing the reasoning turn
+    - three identical consecutive predicted answers as the stop signal
+    - no ground-truth label used by the stopping decision
+    - fallback to the last partial chain when convergence is not reached
+    - all greedy answer-readout output tokens through the stopping decision are charged
+  deviations:
+    - deterministic visible-punctuation boundaries replace NLTK Punkt sentence segmentation
+    - replay uses already-sampled Qwen3-8B trajectories rather than the paper's model versions
+    - the frozen matched prompt and 1024-token horizon replace the paper's prompt and longer horizon
+    - offline prefix replay measures token outcomes but not native online serving latency
+  equivalence_claim: false

@@ -1,0 +1,21 @@
+run_id: murac-m1-smoke-deepseek-r1-distill-llama-8b
+dataset:
+  key: gsm8k
+  derived_split: train
+  limit: 2
+model:
+  id: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+  revision: 6a6f4aa4197940add57724a7707d069478df56b1
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+generation:
+  checkpoints: [64, 128, 256]
+  max_reasoning_tokens: 256
+  max_finalization_tokens: 32
+  trajectory_seeds: [0]
+  finalization_seed: 314159
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+output_dir: artifacts/m1/smoke-deepseek-r1-distill-llama-8b-tokenizer-v2

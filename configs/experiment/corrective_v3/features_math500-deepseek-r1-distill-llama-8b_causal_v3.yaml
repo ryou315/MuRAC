@@ -1,0 +1,4 @@
+run_id: murac-corrective-v3-features-math500-deepseek-r1-distill-llama-8b
+input_manifest: artifacts/final/math500-deepseek-r1-distill-llama-8b/features/merged/feature_manifest.jsonl
+maximum_reasoning_tokens: 1024
+output_dir: artifacts/corrective-v3/features/math500-deepseek-r1-distill-llama-8b

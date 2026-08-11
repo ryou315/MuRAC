@@ -1,0 +1,21 @@
+{
+  "type": "schematic",
+  "checkpoint_budgets": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "continuations_per_prefix": 8,
+  "hidden_relative_depths": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "primary_actions": [
+    "STOP",
+    "CONTINUE"
+  ],
+  "note": "Diagram values are frozen method configuration, not observations."
+}

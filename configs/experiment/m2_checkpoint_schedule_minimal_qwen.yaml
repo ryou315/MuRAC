@@ -1,0 +1,4 @@
+run_id: murac-m2-checkpoint-schedule-minimal-qwen3-8b
+fixed_trajectory_records: artifacts/m1/refinalized-fixed-minimal-qwen3-8b/merged/m1_records.jsonl
+semantic_trajectory_records: artifacts/m1/semantic-minimal-qwen3-8b/merged/m1_records.jsonl
+output_file: artifacts/m2/checkpoint-schedule-minimal-qwen3-8b/schedule_report.json

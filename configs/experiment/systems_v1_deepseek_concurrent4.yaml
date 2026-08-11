@@ -1,0 +1,36 @@
+run_id: murac-systems-v1-deepseek-r1-distill-llama-8b-concurrent4
+trajectory_records: artifacts/final/math500-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+model:
+  id: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+  revision: 6a6f4aa4197940add57724a7707d069478df56b1
+  dtype: bfloat16
+  local_files_only: true
+checkpoints: [128, 256, 512, 1024]
+maximum_reasoning_tokens: 1024
+maximum_finalization_tokens: 32
+finalization_seed: 314159
+sampling: {seed: 0, do_sample: true, temperature: 0.6, top_p: 0.95}
+item_count: 24
+warmup_item_count: 1
+energy_sample_interval_seconds: 0.02
+replicas: 4
+devices: [cuda:4, cuda:5, cuda:6, cuda:7]
+policies:
+  - {name: fixed-512, kind: fixed, budget: 512}
+  - name: murac
+    kind: murac
+    training_report: artifacts/corrective-v3/training/controller-minimal-deepseek-r1-distill-llama-8b/training_report.json
+    weights: artifacts/corrective-v3/training/controller-minimal-deepseek-r1-distill-llama-8b/controller.safetensors
+    stop_margin: 0.3
+  - name: reforc-c0.8
+    kind: reforc
+    training_report: artifacts/corrective-v3/training/reforc-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+    weights: artifacts/corrective-v3/training/reforc-train-minimal-deepseek-r1-distill-llama-8b/reforc.safetensors
+    lambda_cost: 0.8
+  - name: lynx-c0.8
+    kind: lynx
+    training_report: artifacts/corrective-v3/training/lynx-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+    weights: artifacts/corrective-v3/training/lynx-train-minimal-deepseek-r1-distill-llama-8b/lynx.safetensors
+    threshold: 0.8963820934295654
+  - {name: fixed-1024, kind: fixed, budget: 1024}
+output_dir: artifacts/system-v1/deepseek-r1-distill-llama-8b/concurrent4

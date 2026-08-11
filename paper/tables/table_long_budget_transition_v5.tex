@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Long-horizon transition existence. Values are percentages with item-clustered 95\% bootstrap intervals across the prespecified 1024/2048/4096-token horizons. Qwen and DeepSeek denote Qwen3-8B and DeepSeek-R1-Distill-Llama-8B.}
+\label{tab:long-budget-transition-v5}
+\begin{tabular}{llcc}
+\toprule
+Model & Dataset & Any harmful & Any repair \\
+\midrule
+Qwen & MATH-500 & 9.5 [7.5, 11.5]\% & 23.1 [19.9, 26.3]\% \\
+DeepSeek & MATH-500 & 3.5 [2.3, 4.9]\% & 17.4 [14.7, 20.3]\% \\
+Qwen & AIME 2024--2025 & 1.7 [0.0, 4.2]\% & 17.5 [9.2, 26.7]\% \\
+DeepSeek & AIME 2024--2025 & 0.0 [0.0, 0.0]\% & 10.0 [4.2, 17.5]\% \\
+\bottomrule
+\end{tabular}
+\end{table}

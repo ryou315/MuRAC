@@ -1,0 +1,66 @@
+{
+  "code_commit": "d452d750196a4a1c4d6ffeaa96106e21c7f13d5d",
+  "cohort": "confirmation_corrected",
+  "inputs": {
+    "murac-damage-disabled_completed": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T060736Z-2953636/COMPLETED.json",
+      "sha256": "4aae466ed93eed1b6ec45135ae3a09e92d8b983e2a9ef0d28d60a8acbd44839b"
+    },
+    "murac-damage-disabled_evaluation_config": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T060736Z-2953636/resolved_evaluation_config.json",
+      "sha256": "8d3ce60935660a3fbaa6e2643f97663d2a6b786cfd7afc019837b60bb289c5c6"
+    },
+    "murac-damage-disabled_feature_manifest": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-data/deepseek-r1-distill-llama-8b/features/causal-1024/feature_manifest.jsonl",
+      "sha256": "8b5abc13212d367bc63898b4d2a13476664e096a0e9667ca5e89eb268e775f6a"
+    },
+    "murac-damage-disabled_training_report": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T034439Z-1192248/training/training_report.json",
+      "sha256": "ce478910f30b85b2a736aa5bbf04eea2b3844da46dc96a88d5e14e1399255478"
+    },
+    "murac-damage-disabled_trajectory_records": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-data-gold-corrected/deepseek-r1-distill-llama-8b/trajectories/merged/m1_records.jsonl",
+      "sha256": "13f75b3f16b969d87c34dcc5c787a0b11182d3c4fb32867afba32fec7aee8594"
+    },
+    "murac-damage-disabled_weights": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T034439Z-1192248/training/controller.safetensors",
+      "sha256": "0eaccb6414d604f2fa15b8c0e71d92c4f302df7e23513a8f9b200016eadd6237"
+    },
+    "murac-full_completed": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T060352Z-2855822/COMPLETED.json",
+      "sha256": "007afa44167d80505ecf7f42fca1f865f3113bfa00ab718ef17c8109038af009"
+    },
+    "murac-full_evaluation_config": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-replays-gold-corrected/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T060352Z-2855822/resolved_evaluation_config.json",
+      "sha256": "df92903b4500ca1599e0512fd5f2eed6f3d37f23f3348f08ce238d5ad44195e4"
+    },
+    "murac-full_feature_manifest": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-data/deepseek-r1-distill-llama-8b/features/causal-1024/feature_manifest.jsonl",
+      "sha256": "8b5abc13212d367bc63898b4d2a13476664e096a0e9667ca5e89eb268e775f6a"
+    },
+    "murac-full_training_report": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T033916Z-1189783/training/training_report.json",
+      "sha256": "5c1fa183d5ab7e92fe18725762166cf50fddde17fd9d304b98147fa28f1c560a"
+    },
+    "murac-full_trajectory_records": {
+      "path": "/root/murac-reviewer-v5-results-20260809/confirmation-data-gold-corrected/deepseek-r1-distill-llama-8b/trajectories/merged/m1_records.jsonl",
+      "sha256": "13f75b3f16b969d87c34dcc5c787a0b11182d3c4fb32867afba32fec7aee8594"
+    },
+    "murac-full_weights": {
+      "path": "/root/murac-reviewer-v5-results-20260809/seed-robustness/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T033916Z-1189783/training/controller.safetensors",
+      "sha256": "ce1327bb51aef5516a4254c301b5d91b1fa90569c954c5e216712b0e15e19fd5"
+    },
+    "protocol": {
+      "path": "/root/murac-reviewer-v6-run2-20260810/configs/experiment/reviewer_v6/oracle_damage_v6.yaml",
+      "sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360"
+    }
+  },
+  "model": "deepseek-r1-distill-llama-8b",
+  "outputs": {
+    "checkpoint_scores.jsonl": "583a965455bfbf1e03ee307afba05ee2420206a8b85b0aaf9f5e1a32d36e74ce",
+    "operating_points.csv": "dacad7afa05490e07fe11f894afbcdd3ecda6ae0df4c289fa6a467eae0ae813f"
+  },
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "status": "ok",
+  "training_seed": 20260825
+}

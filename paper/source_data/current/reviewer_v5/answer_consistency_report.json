@@ -1,0 +1,118 @@
+{
+  "answer_probe_count": {
+    "estimate": 4.658,
+    "lower": 4.308,
+    "upper": 5.063025
+  },
+  "code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+  "consecutive_answer_threshold": 3,
+  "cumulative_finalization_tokens": {
+    "estimate": 134.075,
+    "lower": 123.86670000000001,
+    "upper": 145.78865000000002
+  },
+  "decision_signal_uses_gold_labels": false,
+  "implementation_fidelity": {
+    "deviations": [
+      "deterministic visible-punctuation boundaries replace NLTK Punkt sentence segmentation",
+      "replay uses already-sampled Qwen3-8B trajectories rather than the paper's model versions",
+      "the frozen matched prompt and 1024-token horizon replace the paper's prompt and longer horizon",
+      "offline prefix replay measures token outcomes but not native online serving latency"
+    ],
+    "equivalence_claim": false,
+    "matched": [
+      "cumulative sentence-like reasoning prefixes",
+      "greedy answer readout after closing the reasoning turn",
+      "three identical consecutive predicted answers as the stop signal",
+      "no ground-truth label used by the stopping decision",
+      "fallback to the last partial chain when convergence is not reached",
+      "all greedy answer-readout output tokens through the stopping decision are charged"
+    ]
+  },
+  "method": "answer-consistency-near-native",
+  "status": "ok",
+  "summary": {
+    "accuracy": {
+      "estimate": 0.251,
+      "lower": 0.213975,
+      "upper": 0.288
+    },
+    "item_count": 500,
+    "mean_controller_ms": {
+      "estimate": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "negative_flip_incident_rate": {
+      "estimate": 0.042,
+      "lower": 0.027,
+      "upper": 0.057
+    },
+    "positive_flip_capture_rate": {
+      "estimate": 0.035,
+      "lower": 0.023,
+      "upper": 0.048
+    },
+    "premature_stop_error_rate": {
+      "estimate": 0.329,
+      "lower": 0.291,
+      "upper": 0.368
+    },
+    "prevented_full_budget_damage_rate": {
+      "estimate": 0.023,
+      "lower": 0.012,
+      "upper": 0.035
+    },
+    "reasoning_tokens": {
+      "estimate": 100.274,
+      "lower": 92.2575,
+      "upper": 109.23145
+    },
+    "sparse_event_item_sensitivity": {
+      "negative_flip_incident": {
+        "estimate": 0.06,
+        "event_items": 30,
+        "item_count": 500,
+        "lower": 0.0408441817627769,
+        "method": "two-sided Clopper-Pearson",
+        "unit": "item_any_event_across_nested_seeds",
+        "upper": 0.08454855370760007
+      },
+      "positive_flip_capture": {
+        "estimate": 0.062,
+        "event_items": 31,
+        "item_count": 500,
+        "lower": 0.04251106129638552,
+        "method": "two-sided Clopper-Pearson",
+        "unit": "item_any_event_across_nested_seeds",
+        "upper": 0.08685259747910139
+      },
+      "premature_stop_error": {
+        "estimate": 0.388,
+        "event_items": 194,
+        "item_count": 500,
+        "lower": 0.34505988682090594,
+        "method": "two-sided Clopper-Pearson",
+        "unit": "item_any_event_across_nested_seeds",
+        "upper": 0.4322726417561613
+      },
+      "prevented_full_budget_damage": {
+        "estimate": 0.032,
+        "event_items": 16,
+        "item_count": 500,
+        "lower": 0.01839918532363991,
+        "method": "two-sided Clopper-Pearson",
+        "unit": "item_any_event_across_nested_seeds",
+        "upper": 0.05144676829164562
+      }
+    },
+    "total_tokens": {
+      "estimate": 234.349,
+      "lower": 216.785975,
+      "upper": 255.33874999999998
+    },
+    "trajectory_count": 1000
+  },
+  "threshold_reached_rate": 0.995,
+  "token_accounting": "reasoning prefix plus every greedy answer-readout output through the decision"
+}

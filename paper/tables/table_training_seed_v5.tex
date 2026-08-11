@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Controller-training-seed sensitivity on the frozen MATH-500
+trajectories. Values are mean (sample SD) across five optimizer seeds; brackets
+give the seedwise minimum and maximum. Evaluation uncertainty is reported
+separately in the source report and is not pooled with training uncertainty.}
+\label{tab:training-seed-v5}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Model & Controller & Accuracy & Generated-output tokens & Primary margin near-optimal \\
+\midrule
+Qwen3-8B & Damage-enabled & 0.3618 (0.0385) $[0.305,0.403]$ & 468.79 (67.66) $[370.73,547.67]$ & 0/5 \\
+Qwen3-8B & Damage-disabled & 0.3656 (0.0526) $[0.280,0.423]$ & 487.29 (113.73) $[311.29,629.50]$ & 0/5 \\
+DeepSeek-R1-Distill-Llama-8B & Damage-enabled & 0.4558 (0.0385) $[0.387,0.473]$ & 807.56 (111.01) $[608.98,857.20]$ & 0/5 \\
+DeepSeek-R1-Distill-Llama-8B & Damage-disabled & 0.4726 (0.0009) $[0.471,0.473]$ & 856.65 (1.24) $[854.44,857.20]$ & 0/5 \\
+\bottomrule
+\end{tabular}%
+}
+\begin{minipage}{0.98\textwidth}\small
+Near-optimality uses the prespecified common utility and a 0.01 tolerance. The
+frozen primary margins remain unchanged; ex-post optima are diagnostic only.
+\end{minipage}
+\end{table}

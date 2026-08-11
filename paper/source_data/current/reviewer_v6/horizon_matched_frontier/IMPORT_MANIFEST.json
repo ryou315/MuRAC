@@ -1,0 +1,54 @@
+{
+  "code_commit": "61c90d13b646cb6174bdb07f07413fd589d04c89",
+  "files": [
+    {
+      "bytes": 4349,
+      "path": "horizon_matched_frontier_v6.yaml",
+      "sha256": "9201a1ee33450ca77b01233fc312cbc6f297e16454f07da2b2cd5c04d7ee8a34"
+    },
+    {
+      "bytes": 737,
+      "path": "score_replay/START_GATE.json",
+      "sha256": "f21b98c32d014e276a22c0213e52cbb163635686f38fe5a5590a24d54383befd"
+    },
+    {
+      "bytes": 86732,
+      "path": "score_replay/orchestration_summary.json",
+      "sha256": "aa352ddc05b7232bce24dd88aca94d9efa55c5cc954697616c2edb040c1d9315"
+    },
+    {
+      "bytes": 120483,
+      "path": "horizon_matched_frontier_report.json",
+      "sha256": "cc786e8835fc06574ba643aa41c58a395f400002bb3ac5e468a2fcaf151f8434"
+    },
+    {
+      "bytes": 44566,
+      "path": "horizon_matched_token_summary.csv",
+      "sha256": "7246926ba074880c315b8a0db5a5775e9a31d6a959a17550e6dedb6f01fd09b3"
+    },
+    {
+      "bytes": 128357,
+      "path": "horizon_matched_accuracy_summary.csv",
+      "sha256": "d1c88a15b905a0a49f7ed4202c073a8d605e028dfe4a610ee26c1ea5a4595b29"
+    },
+    {
+      "bytes": 2931345,
+      "path": "horizon_pareto_summary.json",
+      "sha256": "df15c23ca32265f25ba13b615f9ccef665ed20b154fb75a1426874e4c96773d8"
+    },
+    {
+      "bytes": 9457253,
+      "path": "horizon_matched_policy_rows.jsonl.gz",
+      "sha256": "998d5810f192c38d21b2e54106ef3cb66739b1687c522327de7d3f0e43c42252"
+    },
+    {
+      "bytes": 50445,
+      "path": "input_output_sha256.json",
+      "sha256": "f75072079061e53b150b426530a7e58c6772cba34f3ea5db6e8340bb1bef3c95"
+    }
+  ],
+  "imported_file_count": 9,
+  "protocol_sha256": "9201a1ee33450ca77b01233fc312cbc6f297e16454f07da2b2cd5c04d7ee8a34",
+  "restricted_content_exported": false,
+  "status": "ok"
+}

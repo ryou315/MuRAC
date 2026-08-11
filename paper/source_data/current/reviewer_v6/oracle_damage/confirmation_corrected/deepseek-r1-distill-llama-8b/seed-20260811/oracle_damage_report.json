@@ -1,0 +1,23 @@
+{
+  "analysis_role": "retrospective_clairvoyant_positive_control_not_deployable",
+  "checkpoint_score_count": 1514,
+  "cohort": "confirmation_corrected",
+  "exact_point_counts": {
+    "murac-damage-disabled": 886,
+    "murac-full": 791,
+    "murac-learned-damage-plugin": 780,
+    "murac-oracle-damage": 876
+  },
+  "input_output_seal_sha256": "7e8f18c21e7a908fe8fb93b01a6d3d12d6d4e9bca92153724f2b6789699bfb1d",
+  "invariant_margin_count": 2336,
+  "item_count": 200,
+  "model": "deepseek-r1-distill-llama-8b",
+  "operating_point_count": 3358,
+  "oracle_correctness_violation_count": 0,
+  "oracle_later_violation_count": 0,
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "restricted_content_exported": false,
+  "status": "ok",
+  "training_seed": 20260811,
+  "trajectory_count": 400
+}

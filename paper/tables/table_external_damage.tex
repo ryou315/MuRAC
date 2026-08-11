@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Common-margin $2\times2$ damage attribution on MATH-500. All four cells for a model use the full controller's development-selected margin (Qwen: 0.00; DeepSeek: 0.50). Values are means with item-clustered 95\% bootstrap confidence intervals; two seeds are nested within each of 500 items.}
+\label{tab:external-damage}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrr}
+\toprule
+Model & Damage head & Damage penalty & Accuracy (\%) & Generated-output tokens & Negative flip (\%) & Premature stop (\%) \\
+\midrule
+Qwen3-8B & On & On & 35.0 [31.1, 39.0] & 445.8 [436.6, 454.7] & 2.8 [1.7, 4.0] & 21.0 [18.1, 24.0] \\
+Qwen3-8B & Off & On & 37.7 [34.0, 41.7] & 499.8 [482.5, 518.0] & 2.7 [1.6, 4.0] & 18.3 [15.5, 21.1] \\
+Qwen3-8B & On & Off & 39.2 [35.2, 43.5] & 515.2 [506.6, 524.1] & 2.5 [1.4, 3.7] & 17.2 [14.5, 20.0] \\
+Qwen3-8B & Off & Off & 36.4 [32.6, 40.4] & 488.5 [471.0, 505.9] & 2.9 [1.8, 4.2] & 19.9 [17.1, 22.8] \\
+\addlinespace
+DeepSeek-R1-Distill-Llama-8B & On & On & 47.3 [43.4, 51.6] & 857.2 [835.1, 878.6] & 3.7 [2.5, 5.1] & 0.0 [0.0, 0.0] \\
+DeepSeek-R1-Distill-Llama-8B & Off & On & 47.3 [43.4, 51.6] & 857.2 [835.1, 878.6] & 3.7 [2.5, 5.1] & 0.0 [0.0, 0.0] \\
+DeepSeek-R1-Distill-Llama-8B & On & Off & 47.3 [43.4, 51.6] & 857.2 [835.1, 878.6] & 3.7 [2.5, 5.1] & 0.0 [0.0, 0.0] \\
+DeepSeek-R1-Distill-Llama-8B & Off & Off & 47.3 [43.4, 51.6] & 857.2 [835.1, 878.6] & 3.7 [2.5, 5.1] & 0.0 [0.0, 0.0] \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

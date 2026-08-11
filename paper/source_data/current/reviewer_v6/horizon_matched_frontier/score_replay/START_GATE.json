@@ -1,0 +1,12 @@
+{
+  "base_model_generation_allowed": false,
+  "code_commit": "61c90d13b646cb6174bdb07f07413fd589d04c89",
+  "extrapolation_allowed": false,
+  "horizon_orchestration": "/root/murac-reviewer-v6-horizon-results-20260810/orchestrator/orchestration_summary.json",
+  "horizon_orchestration_sha256": "7037b8c01f133249c83b26382550380b8463dfeae3cf3a707b45aeffd64bfd6a",
+  "interpolation_allowed": false,
+  "protocol": "/root/murac-reviewer-v6-horizon-frontier-v2-20260811/configs/experiment/reviewer_v6/horizon_matched_frontier_v6.yaml",
+  "protocol_sha256": "9201a1ee33450ca77b01233fc312cbc6f297e16454f07da2b2cd5c04d7ee8a34",
+  "started_at_utc": "2026-08-11T01:24:43.464729+00:00",
+  "status": "locked_before_horizon_frontier_outcome_analysis"
+}

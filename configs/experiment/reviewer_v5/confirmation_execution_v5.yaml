@@ -1,0 +1,36 @@
+schema_version: 1
+experiment_id: murac-reviewer-v5-untouched-confirmation-execution
+frozen_before_outcomes: true
+selection_protocol: configs/experiment/reviewer_v5/confirmation_selection_v5.yaml
+cohort_lock: configs/experiment/reviewer_v5/confirmation_cohort_v5.lock.json
+cohort_lock_sha256: b72331430a815851ff2787bec5721b9fdf477b76b2e36aeec27a2dff48500503
+seed_manifest: configs/experiment/reviewer_v5/seed_robustness_v5.yaml
+expected_items: 200
+expected_trajectories_per_model: 400
+shard_count: 5
+generation:
+  checkpoints: [128, 256, 512, 1024]
+  maximum_reasoning_tokens: 1024
+  trajectory_seeds: [0, 1]
+  finalization_seed: 314159
+methods: [murac-full, murac-damage-disabled, fixed-512]
+metrics:
+  - accuracy
+  - total_tokens
+  - negative_flip_incident_rate
+  - premature_stop_error_rate
+  - prevented_full_budget_damage_rate
+models:
+  qwen3-8b:
+    display_name: Qwen3-8B
+    base_collection_config: configs/experiment/m1_final_math500_qwen.yaml
+    base_feature_config: configs/experiment/m3_features_final_math500_qwen.yaml
+  deepseek-r1-distill-llama-8b:
+    display_name: DeepSeek-R1-Distill-Llama-8B
+    base_collection_config: configs/experiment/m1_final_math500_deepseek_llama.yaml
+    base_feature_config: configs/experiment/m3_features_final_math500_deepseek_llama.yaml
+analysis:
+  bootstrap_unit: item_with_decoder_seeds_nested_within_item
+  training_seed_summary: [mean, sample_sd, min, max]
+  common_evaluation_utility: accuracy - 0.8*total_tokens/1024 - 0.5*negative_flip
+  report_regardless_of_direction: true

@@ -1,0 +1,16 @@
+run_id: murac-m4-reforc-final-math500-deepseek-r1-distill-llama-8b-causal-v3
+trajectory_records: artifacts/final/math500-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/math500-deepseek-r1-distill-llama-8b/feature_manifest.jsonl
+training_report: artifacts/corrective-v3/training/reforc-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+weights: artifacts/corrective-v3/training/reforc-train-minimal-deepseek-r1-distill-llama-8b/reforc.safetensors
+validation_ratio: 0.2
+evaluation_split: final_test
+lambda_cost:
+- 0.0
+- 0.1
+- 0.2
+- 0.4
+- 0.8
+- 1.6
+device: cuda:0
+output_dir: artifacts/corrective-v3/evaluation/math500-deepseek-r1-distill-llama-8b/reforc

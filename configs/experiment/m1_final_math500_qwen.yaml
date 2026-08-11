@@ -1,0 +1,21 @@
+run_id: murac-m1-final-math500-qwen3-8b
+dataset:
+  key: math500
+  selection: final_test
+  limit: 500
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+generation:
+  checkpoints: [128, 256, 512, 1024]
+  max_reasoning_tokens: 1024
+  max_finalization_tokens: 32
+  trajectory_seeds: [0, 1]
+  finalization_seed: 314159
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+output_dir: artifacts/final/math500-qwen3-8b/default

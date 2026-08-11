@@ -1,0 +1,23 @@
+{
+  "analysis_role": "retrospective_clairvoyant_positive_control_not_deployable",
+  "checkpoint_score_count": 3799,
+  "cohort": "math500",
+  "exact_point_counts": {
+    "murac-damage-disabled": 2263,
+    "murac-full": 2000,
+    "murac-learned-damage-plugin": 1993,
+    "murac-oracle-damage": 2233
+  },
+  "input_output_seal_sha256": "042ee4d1de14329af4e25d19cb176b0f2a0cd58fe5ed24575a646d27bbbaed03",
+  "invariant_margin_count": 5794,
+  "item_count": 500,
+  "model": "deepseek-r1-distill-llama-8b",
+  "operating_point_count": 8514,
+  "oracle_correctness_violation_count": 0,
+  "oracle_later_violation_count": 0,
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "restricted_content_exported": false,
+  "status": "ok",
+  "training_seed": 20260811,
+  "trajectory_count": 1000
+}

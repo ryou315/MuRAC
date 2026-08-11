@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Rule-faithful Answer Consistency adaptation on 1,000 frozen Qwen MATH-500 trajectories. Intervals are item-clustered 95\% bootstrap intervals where available. Every generated probe-output token through the decision is included in reported generated-output tokens; input/prefill tokens, caching, and online latency are not measured, so this is not service-cost accounting.}
+\label{tab:answer-consistency-v5}
+\begin{tabular}{lcc}
+\toprule
+Metric & Estimate & 95\% interval \\
+\midrule
+Accuracy & 25.1\% & [21.4, 28.8]\% \\
+Reasoning tokens & 100.3 & [92.3, 109.2] \\
+Cumulative probe-output tokens & 134.1 & [123.9, 145.8] \\
+Generated-output tokens & 234.3 & [216.8, 255.3] \\
+Answer probes & 4.66 & [4.31, 5.06] \\
+Premature-stop error & 32.9\% & [29.1, 36.8]\% \\
+Prevented full-budget damage & 2.3\% & [1.2, 3.5]\% \\
+Threshold reached & 99.5\% & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

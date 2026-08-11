@@ -1,0 +1,3 @@
+run_id: murac-m2-trajectory-structure-minimal-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+output_dir: artifacts/m2/trajectory-structure-minimal-deepseek-r1-distill-llama-8b

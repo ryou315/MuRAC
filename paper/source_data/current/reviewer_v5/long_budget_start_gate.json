@@ -1,0 +1,12 @@
+{
+  "code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+  "created_at_utc": "2026-08-09T05:01:22.863978+00:00",
+  "frozen_input_sha256": {
+    "aime-2024-2025-deepseek-r1-distill-llama-8b": "4467bc6af3f34916347ee56d36b31aa79edd444c33cb4aaf8e5ea1133c3090f5",
+    "aime-2024-2025-qwen3-8b": "c6ec5e1cebbda1a71613814423d9f1b1e4733fcd7fbafe086792ee400fd4a211",
+    "math500-deepseek-r1-distill-llama-8b": "fba42624d79c80ff7fdb599b05ab765f770404d658b8dd799253e6132bbdb9fd",
+    "math500-qwen3-8b": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada"
+  },
+  "manifest_sha256": "89b5f9da31ce6a1eadb9dae492a3362fa16b43bdd7d9f0186ebf643b6627c7e2",
+  "status": "locked_before_long_budget_outcomes"
+}

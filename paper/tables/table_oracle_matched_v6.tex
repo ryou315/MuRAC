@@ -1,0 +1,52 @@
+\begin{table}[!tbp]
+\centering
+\caption{Retrospective oracle and learned-controller contrasts on exact observed operating curves. At the rule-defined median token target within the observed common overlap, columns report accuracy differences in percentage points; at the corresponding rule-defined common-overlap accuracy target, they report generated-output-token differences. Every contrast is method minus the same-seed damage-disabled controller and is summarized as the mean [minimum, maximum] across five frozen controller-training seeds. Brackets summarize optimizer-seed variation; per-seed item-clustered intervals are reported in the Supplement and compact reports. The oracle is clairvoyant and diagnostic, not deployable. No interpolation or extrapolation is used. Panel c additionally gives each damage source's raw accuracy and generated-output-token mean [minimum, maximum] at the median token target; panels a and b give the corresponding contrasts against Disabled.}
+\label{tab:oracle-matched-v6}
+\begingroup
+\setlength{\tabcolsep}{2.2pt}
+\footnotesize
+\textbf{a. Matched generated-output tokens}\par\smallskip
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Cohort & Tokens & Oracle $\Delta$pp & Learned $\Delta$pp \\
+\midrule
+Qwen & MATH-500 & 581.3 & $+2.50$ [$+1.60$, $+4.10$] & $+0.28$ [$-0.70$, $+1.00$] \\
+Qwen & Locked confirm. & 580.4 & $+2.55$ [$+2.00$, $+3.00$] & $-0.90$ [$-3.00$, $+1.00$] \\
+DeepSeek & MATH-500 & 506.8 & $+3.08$ [$+2.00$, $+3.50$] & $-2.82$ [$-4.60$, $-0.70$] \\
+DeepSeek & Locked confirm. & 493.6 & $+3.40$ [$+2.50$, $+4.50$] & $-1.15$ [$-5.25$, $+1.50$] \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textbf{b. Matched accuracy}\par\smallskip
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Cohort & Accuracy & Oracle $\Delta$tokens & Learned $\Delta$tokens \\
+\midrule
+Qwen & MATH-500 & 0.35 & $-67.1$ [$-81.8$, $-59.8$] & $+1.1$ [$-19.4$, $+20.0$] \\
+Qwen & Locked confirm. & 0.35 & $-41.4$ [$-70.0$, $-28.5$] & $+36.1$ [$+18.6$, $+72.8$] \\
+DeepSeek & MATH-500 & 0.30 & $-37.5$ [$-42.9$, $-34.4$] & $+75.1$ [$+46.3$, $+101.1$] \\
+DeepSeek & Locked confirm. & 0.30 & $-36.3$ [$-50.1$, $-16.4$] & $+55.0$ [$+18.0$, $+88.9$] \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textbf{c. Damage-source operating points}\par\smallskip
+\begin{tabular}{@{}lllrr@{}}
+\toprule
+Model & Cohort & Source & Accuracy (\%) & Tokens \\
+\midrule
+Qwen & MATH-500 & Disabled & $41.08$ [$40.10$, $41.60$] & $581.4$ [$581.2$, $581.5$] \\
+Qwen & MATH-500 & Learned & $41.36$ [$40.70$, $41.80$] & $581.3$ [$581.1$, $581.5$] \\
+Qwen & MATH-500 & Oracle & $43.58$ [$43.10$, $44.20$] & $581.5$ [$581.3$, $581.7$] \\
+Qwen & Locked confirm. & Disabled & $41.95$ [$41.00$, $43.00$] & $580.3$ [$579.9$, $580.9$] \\
+Qwen & Locked confirm. & Learned & $41.05$ [$39.75$, $42.00$] & $580.6$ [$580.6$, $580.7$] \\
+Qwen & Locked confirm. & Oracle & $44.50$ [$43.75$, $45.00$] & $580.2$ [$580.0$, $580.4$] \\
+DeepSeek & MATH-500 & Disabled & $34.44$ [$33.40$, $35.50$] & $506.8$ [$506.5$, $507.2$] \\
+DeepSeek & MATH-500 & Learned & $31.62$ [$29.40$, $33.70$] & $506.8$ [$506.6$, $507.0$] \\
+DeepSeek & MATH-500 & Oracle & $37.52$ [$36.00$, $39.00$] & $506.6$ [$506.4$, $506.8$] \\
+DeepSeek & Locked confirm. & Disabled & $37.35$ [$36.50$, $38.25$] & $493.7$ [$493.0$, $494.3$] \\
+DeepSeek & Locked confirm. & Learned & $36.20$ [$32.75$, $38.25$] & $493.5$ [$492.8$, $494.4$] \\
+DeepSeek & Locked confirm. & Oracle & $40.75$ [$40.00$, $41.75$] & $494.0$ [$493.3$, $494.4$] \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

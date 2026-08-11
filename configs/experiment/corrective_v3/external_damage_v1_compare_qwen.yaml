@@ -1,0 +1,18 @@
+run_id: murac-external-damage-v1-compare-qwen
+policy_files:
+  - artifacts/external-damage-v1/qwen3-8b/damage-full/policy_rows.jsonl
+  - artifacts/external-damage-v1/qwen3-8b/damage-head-off/policy_rows.jsonl
+  - artifacts/external-damage-v1/qwen3-8b/damage-penalty-off/policy_rows.jsonl
+  - artifacts/external-damage-v1/qwen3-8b/damage-both-off/policy_rows.jsonl
+reference_method: damage-full
+baseline_methods: [damage-head-off, damage-penalty-off, damage-both-off]
+metrics:
+  - correct
+  - total_tokens
+  - negative_flip_incident
+  - premature_stop_error
+  - prevented_full_budget_damage
+  - positive_flip_capture
+bootstrap_resamples: 10000
+bootstrap_seed: 20260804
+output_file: artifacts/external-damage-v1/qwen3-8b/comparison.json

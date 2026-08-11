@@ -1,0 +1,1528 @@
+{
+  "generated_table_sha256": {
+    "table_answer_consistency_v5.tex": "45671f2327f09a4e7bc12d71eaa3cca1065dde041d3ba55056abd51c751ad254",
+    "table_long_budget_accuracy_v5.tex": "6ddef99c4890739afd653bf269940e68af266c8b62c30ce45aae1a5e30e40b33",
+    "table_long_budget_control_v5.tex": "2493d6d9f7be385e5025dcc14e570a4084e35ae466ac9d1e71ad2025627f2d30",
+    "table_long_budget_pairwise_transition_v5.tex": "cea33d0195c16bf739acef4f889a133e9d644e5bba5523ce0dfb9426c74ce492",
+    "table_long_budget_prediction_v5.tex": "a150b73b134226fb05face2f0ed27c4eee90d3188a22e916e028c6388104cf7e",
+    "table_long_budget_transition_v5.tex": "645c05d503ec61ad3d748a801f486f26d36dd38d992fa24775e2a74f8f2d6f07"
+  },
+  "generated_tables": [
+    "table_answer_consistency_v5.tex",
+    "table_long_budget_accuracy_v5.tex",
+    "table_long_budget_control_v5.tex",
+    "table_long_budget_pairwise_transition_v5.tex",
+    "table_long_budget_prediction_v5.tex",
+    "table_long_budget_transition_v5.tex"
+  ],
+  "inputs": {
+    "long_manifest": "long_budget_manifest.yaml",
+    "long_manifest_sha256": "89b5f9da31ce6a1eadb9dae492a3362fa16b43bdd7d9f0186ebf643b6627c7e2",
+    "long_report": "long_budget_report.json",
+    "long_report_sha256": "1e574e67deb0c989f3e6e9a08dab5c1c156d977fcebfbfa99e88e93d435bf465",
+    "near_native_report": "answer_consistency_report.json",
+    "near_native_report_sha256": "d04a9586301199faa2314520fc43d3a4b6d7b77f311b1eb0de626c90c7899c86"
+  },
+  "long_budget": {
+    "aime-2024-2025-deepseek-r1-distill-llama-8b": {
+      "any_harmful_later_transition": {
+        "defined": true,
+        "estimate": 0.0,
+        "item_count": 60,
+        "lower": 0.0,
+        "trajectory_count": 120,
+        "upper": 0.0
+      },
+      "any_repair_later_transition": {
+        "defined": true,
+        "estimate": 0.1,
+        "item_count": 60,
+        "lower": 0.041666666666666664,
+        "trajectory_count": 120,
+        "upper": 0.175
+      },
+      "damage_auprc_five_seed_summary": {
+        "1024_to_2048": {
+          "defined_seed_count": 0,
+          "max": null,
+          "mean": null,
+          "min": null,
+          "requested_seed_count": 5,
+          "sample_sd": null
+        },
+        "2048_to_4096": {
+          "defined_seed_count": 0,
+          "max": null,
+          "mean": null,
+          "min": null,
+          "requested_seed_count": 5,
+          "sample_sd": null
+        }
+      },
+      "damage_prediction_five_seed_summary": {
+        "1024_to_2048": {
+          "auprc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "auroc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.016383734616314587,
+            "mean": 0.012570715316184228,
+            "min": 0.007560280063181711,
+            "requested_seed_count": 5,
+            "sample_sd": 0.003425134975592301
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.12034038767839472,
+            "mean": 0.10550846158837279,
+            "min": 0.08250669529661536,
+            "requested_seed_count": 5,
+            "sample_sd": 0.014122305333816526
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        },
+        "2048_to_4096": {
+          "auprc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "auroc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.015392903420304022,
+            "mean": 0.01184228536912165,
+            "min": 0.006883543782918354,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0036125514001562674
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.11515132594509285,
+            "mean": 0.10314421814028955,
+            "min": 0.07978756037078986,
+            "requested_seed_count": 5,
+            "sample_sd": 0.015243033966421083
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        }
+      },
+      "dataset": "AIME 2024--2025",
+      "fixed_budget_accuracy": {
+        "1024": {
+          "carried_forward_natural_termination_count": 0,
+          "defined": true,
+          "estimate": 0.0,
+          "exact_checkpoint_trajectory_count": 120,
+          "item_count": 60,
+          "lower": 0.0,
+          "trajectory_count": 120,
+          "upper": 0.0
+        },
+        "2048": {
+          "carried_forward_natural_termination_count": 1,
+          "defined": true,
+          "estimate": 0.05,
+          "exact_checkpoint_trajectory_count": 119,
+          "item_count": 60,
+          "lower": 0.008333333333333333,
+          "trajectory_count": 120,
+          "upper": 0.1
+        },
+        "4096": {
+          "carried_forward_natural_termination_count": 21,
+          "defined": true,
+          "estimate": 0.1,
+          "exact_checkpoint_trajectory_count": 99,
+          "item_count": 60,
+          "lower": 0.041666666666666664,
+          "trajectory_count": 120,
+          "upper": 0.175
+        }
+      },
+      "full_minus_damage_disabled_accuracy": {
+        "defined_seed_count": 5,
+        "max": 0.0,
+        "mean": -0.026666666666666665,
+        "min": -0.1,
+        "negative_seed_count": 2,
+        "positive_seed_count": 0,
+        "requested_seed_count": 5,
+        "sample_sd": 0.04346134936801766
+      },
+      "full_minus_damage_disabled_common_utility": {
+        "defined_seed_count": 5,
+        "max": 2.348020833333334,
+        "mean": 0.7429947916666667,
+        "min": 0.0,
+        "negative_seed_count": 0,
+        "positive_seed_count": 3,
+        "requested_seed_count": 5,
+        "sample_sd": 1.0612112116929833
+      },
+      "full_minus_damage_disabled_total_tokens": {
+        "defined_seed_count": 5,
+        "max": 0.0,
+        "mean": -985.1666666666666,
+        "min": -3133.4666666666667,
+        "negative_seed_count": 3,
+        "positive_seed_count": 0,
+        "requested_seed_count": 5,
+        "sample_sd": 1412.6308743204409
+      },
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "pairwise_transitions": {
+        "1024_to_2048": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.0,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.0
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.05,
+              "item_count": 60,
+              "lower": 0.008333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.1
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.95,
+              "item_count": 60,
+              "lower": 0.9,
+              "trajectory_count": 120,
+              "upper": 0.9916666666666667
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.05,
+            "item_count": 60,
+            "lower": 0.008333333333333333,
+            "trajectory_count": 120,
+            "upper": 0.1
+          }
+        },
+        "1024_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.0,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.0
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.1,
+              "item_count": 60,
+              "lower": 0.041666666666666664,
+              "trajectory_count": 120,
+              "upper": 0.175
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.9,
+              "item_count": 60,
+              "lower": 0.825,
+              "trajectory_count": 120,
+              "upper": 0.9583333333333334
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.1,
+            "item_count": 60,
+            "lower": 0.041666666666666664,
+            "trajectory_count": 120,
+            "upper": 0.175
+          }
+        },
+        "2048_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.0,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.0
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.05,
+              "item_count": 60,
+              "lower": 0.008333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.1
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.05,
+              "item_count": 60,
+              "lower": 0.008333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.10833333333333334
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.9,
+              "item_count": 60,
+              "lower": 0.825,
+              "trajectory_count": 120,
+              "upper": 0.9583333333333334
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.05,
+            "item_count": 60,
+            "lower": 0.008333333333333333,
+            "trajectory_count": 120,
+            "upper": 0.10833333333333334
+          }
+        }
+      }
+    },
+    "aime-2024-2025-qwen3-8b": {
+      "any_harmful_later_transition": {
+        "defined": true,
+        "estimate": 0.016666666666666666,
+        "item_count": 60,
+        "lower": 0.0,
+        "trajectory_count": 120,
+        "upper": 0.041666666666666664
+      },
+      "any_repair_later_transition": {
+        "defined": true,
+        "estimate": 0.175,
+        "item_count": 60,
+        "lower": 0.09166666666666666,
+        "trajectory_count": 120,
+        "upper": 0.26666666666666666
+      },
+      "damage_auprc_five_seed_summary": {
+        "1024_to_2048": {
+          "defined_seed_count": 0,
+          "max": null,
+          "mean": null,
+          "min": null,
+          "requested_seed_count": 5,
+          "sample_sd": null
+        },
+        "2048_to_4096": {
+          "defined_seed_count": 5,
+          "max": 0.03649425287356322,
+          "mean": 0.02439971942602692,
+          "min": 0.017078071182548796,
+          "requested_seed_count": 5,
+          "sample_sd": 0.007863359133187527
+        }
+      },
+      "damage_prediction_five_seed_summary": {
+        "1024_to_2048": {
+          "auprc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "auroc": {
+            "defined_seed_count": 0,
+            "max": null,
+            "mean": null,
+            "min": null,
+            "requested_seed_count": 5,
+            "sample_sd": null
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.43951795787264647,
+            "mean": 0.33557355480990253,
+            "min": 0.24219952960151864,
+            "requested_seed_count": 5,
+            "sample_sd": 0.08730498068286525
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.659955217440923,
+            "mean": 0.5673642596354087,
+            "min": 0.4718567091971636,
+            "requested_seed_count": 5,
+            "sample_sd": 0.08267668279268939
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        },
+        "2048_to_4096": {
+          "auprc": {
+            "defined_seed_count": 5,
+            "max": 0.03649425287356322,
+            "mean": 0.02439971942602692,
+            "min": 0.017078071182548796,
+            "requested_seed_count": 5,
+            "sample_sd": 0.007863359133187527
+          },
+          "auroc": {
+            "defined_seed_count": 5,
+            "max": 0.5593220338983051,
+            "mean": 0.44237288135593217,
+            "min": 0.288135593220339,
+            "requested_seed_count": 5,
+            "sample_sd": 0.12857918016969613
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.5627384595794082,
+            "mean": 0.4455108025528764,
+            "min": 0.31112600281089975,
+            "requested_seed_count": 5,
+            "sample_sd": 0.09194827690202839
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.7385167757670084,
+            "mean": 0.6479463302592436,
+            "min": 0.539590614537398,
+            "requested_seed_count": 5,
+            "sample_sd": 0.07358200681499541
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.016666666666666666,
+            "mean": 0.016666666666666666,
+            "min": 0.016666666666666666,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        }
+      },
+      "dataset": "AIME 2024--2025",
+      "fixed_budget_accuracy": {
+        "1024": {
+          "carried_forward_natural_termination_count": 0,
+          "defined": true,
+          "estimate": 0.008333333333333333,
+          "exact_checkpoint_trajectory_count": 120,
+          "item_count": 60,
+          "lower": 0.0,
+          "trajectory_count": 120,
+          "upper": 0.025
+        },
+        "2048": {
+          "carried_forward_natural_termination_count": 0,
+          "defined": true,
+          "estimate": 0.09166666666666666,
+          "exact_checkpoint_trajectory_count": 120,
+          "item_count": 60,
+          "lower": 0.03333333333333333,
+          "trajectory_count": 120,
+          "upper": 0.15854166666666553
+        },
+        "4096": {
+          "carried_forward_natural_termination_count": 2,
+          "defined": true,
+          "estimate": 0.16666666666666666,
+          "exact_checkpoint_trajectory_count": 118,
+          "item_count": 60,
+          "lower": 0.08333333333333333,
+          "trajectory_count": 120,
+          "upper": 0.25833333333333336
+        }
+      },
+      "full_minus_damage_disabled_accuracy": {
+        "defined_seed_count": 5,
+        "max": 0.0,
+        "mean": -0.006666666666666666,
+        "min": -0.025,
+        "negative_seed_count": 2,
+        "positive_seed_count": 0,
+        "requested_seed_count": 5,
+        "sample_sd": 0.010865337342004415
+      },
+      "full_minus_damage_disabled_common_utility": {
+        "defined_seed_count": 5,
+        "max": 0.4684440104166667,
+        "mean": 0.1335846354166667,
+        "min": -0.14763020833333335,
+        "negative_seed_count": 2,
+        "positive_seed_count": 3,
+        "requested_seed_count": 5,
+        "sample_sd": 0.25298119090496446
+      },
+      "full_minus_damage_disabled_total_tokens": {
+        "defined_seed_count": 5,
+        "max": 188.96666666666667,
+        "mean": -179.52166666666668,
+        "min": -631.6083333333333,
+        "negative_seed_count": 3,
+        "positive_seed_count": 2,
+        "requested_seed_count": 5,
+        "sample_sd": 332.46871462047204
+      },
+      "model": "Qwen3-8B",
+      "pairwise_transitions": {
+        "1024_to_2048": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.0,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.0
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.008333333333333333,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.025
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.08333333333333333,
+              "item_count": 60,
+              "lower": 0.025,
+              "trajectory_count": 120,
+              "upper": 0.15
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.9083333333333333,
+              "item_count": 60,
+              "lower": 0.8414583333333333,
+              "trajectory_count": 120,
+              "upper": 0.9666666666666667
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.08333333333333333,
+            "item_count": 60,
+            "lower": 0.025,
+            "trajectory_count": 120,
+            "upper": 0.15
+          }
+        },
+        "1024_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.008333333333333333,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.025
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.0,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.0
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.008333333333333333,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.025
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.16666666666666666,
+              "item_count": 60,
+              "lower": 0.08333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.25833333333333336
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.825,
+              "item_count": 60,
+              "lower": 0.7333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.9083333333333333
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.16666666666666666,
+            "item_count": 60,
+            "lower": 0.08333333333333333,
+            "trajectory_count": 120,
+            "upper": 0.25833333333333336
+          }
+        },
+        "2048_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.016666666666666666,
+            "item_count": 60,
+            "lower": 0.0,
+            "trajectory_count": 120,
+            "upper": 0.041666666666666664
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.075,
+              "item_count": 60,
+              "lower": 0.016666666666666666,
+              "trajectory_count": 120,
+              "upper": 0.14166666666666666
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.016666666666666666,
+              "item_count": 60,
+              "lower": 0.0,
+              "trajectory_count": 120,
+              "upper": 0.041666666666666664
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.09166666666666666,
+              "item_count": 60,
+              "lower": 0.03333333333333333,
+              "trajectory_count": 120,
+              "upper": 0.15833333333333333
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.8166666666666667,
+              "item_count": 60,
+              "lower": 0.725,
+              "trajectory_count": 120,
+              "upper": 0.9
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.09166666666666666,
+            "item_count": 60,
+            "lower": 0.03333333333333333,
+            "trajectory_count": 120,
+            "upper": 0.15833333333333333
+          }
+        }
+      }
+    },
+    "math500-deepseek-r1-distill-llama-8b": {
+      "any_harmful_later_transition": {
+        "defined": true,
+        "estimate": 0.035,
+        "item_count": 500,
+        "lower": 0.023,
+        "trajectory_count": 1000,
+        "upper": 0.049
+      },
+      "any_repair_later_transition": {
+        "defined": true,
+        "estimate": 0.174,
+        "item_count": 500,
+        "lower": 0.147,
+        "trajectory_count": 1000,
+        "upper": 0.203
+      },
+      "damage_auprc_five_seed_summary": {
+        "1024_to_2048": {
+          "defined_seed_count": 5,
+          "max": 0.06271325708373089,
+          "mean": 0.0583456723443494,
+          "min": 0.05043025777740905,
+          "requested_seed_count": 5,
+          "sample_sd": 0.005156864871547857
+        },
+        "2048_to_4096": {
+          "defined_seed_count": 5,
+          "max": 0.08916048231517952,
+          "mean": 0.05977277006860354,
+          "min": 0.04339166096269932,
+          "requested_seed_count": 5,
+          "sample_sd": 0.017307282363656726
+        }
+      },
+      "damage_prediction_five_seed_summary": {
+        "1024_to_2048": {
+          "auprc": {
+            "defined_seed_count": 5,
+            "max": 0.06271325708373089,
+            "mean": 0.0583456723443494,
+            "min": 0.05043025777740905,
+            "requested_seed_count": 5,
+            "sample_sd": 0.005156864871547857
+          },
+          "auroc": {
+            "defined_seed_count": 5,
+            "max": 0.564874387254902,
+            "mean": 0.5512561274509804,
+            "min": 0.5229779411764706,
+            "requested_seed_count": 5,
+            "sample_sd": 0.016505634481566642
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.048004135760928886,
+            "mean": 0.04532588154572496,
+            "min": 0.04248261355885468,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0021598666820643792
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.0761193900146115,
+            "mean": 0.060167962842634024,
+            "min": 0.0384808000714951,
+            "requested_seed_count": 5,
+            "sample_sd": 0.01379417977672516
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.04225352112676056,
+            "mean": 0.04225352112676056,
+            "min": 0.04225352112676056,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        },
+        "2048_to_4096": {
+          "auprc": {
+            "defined_seed_count": 5,
+            "max": 0.08916048231517952,
+            "mean": 0.05977277006860354,
+            "min": 0.04339166096269932,
+            "requested_seed_count": 5,
+            "sample_sd": 0.017307282363656726
+          },
+          "auroc": {
+            "defined_seed_count": 5,
+            "max": 0.6032608695652174,
+            "mean": 0.5887351778656127,
+            "min": 0.5760869565217391,
+            "requested_seed_count": 5,
+            "sample_sd": 0.01027412603187655
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.034917618314981975,
+            "mean": 0.033305777964185726,
+            "min": 0.030462621838608407,
+            "requested_seed_count": 5,
+            "sample_sd": 0.001959163237198596
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.07919716375995436,
+            "mean": 0.06752310279845247,
+            "min": 0.04698380915384179,
+            "requested_seed_count": 5,
+            "sample_sd": 0.012986098118556137
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.029023746701846966,
+            "mean": 0.029023746701846966,
+            "min": 0.029023746701846966,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        }
+      },
+      "dataset": "MATH-500",
+      "fixed_budget_accuracy": {
+        "1024": {
+          "carried_forward_natural_termination_count": 432,
+          "defined": true,
+          "estimate": 0.473,
+          "exact_checkpoint_trajectory_count": 568,
+          "item_count": 500,
+          "lower": 0.434,
+          "trajectory_count": 1000,
+          "upper": 0.516
+        },
+        "2048": {
+          "carried_forward_natural_termination_count": 621,
+          "defined": true,
+          "estimate": 0.562,
+          "exact_checkpoint_trajectory_count": 379,
+          "item_count": 500,
+          "lower": 0.526,
+          "trajectory_count": 1000,
+          "upper": 0.603
+        },
+        "4096": {
+          "carried_forward_natural_termination_count": 774,
+          "defined": true,
+          "estimate": 0.612,
+          "exact_checkpoint_trajectory_count": 226,
+          "item_count": 500,
+          "lower": 0.573,
+          "trajectory_count": 1000,
+          "upper": 0.651
+        }
+      },
+      "full_minus_damage_disabled_accuracy": {
+        "defined_seed_count": 5,
+        "max": 0.0,
+        "mean": -0.0444,
+        "min": -0.179,
+        "negative_seed_count": 3,
+        "positive_seed_count": 0,
+        "requested_seed_count": 5,
+        "sample_sd": 0.07724830095218924
+      },
+      "full_minus_damage_disabled_common_utility": {
+        "defined_seed_count": 5,
+        "max": 0.7805375000000001,
+        "mean": 0.22877656250000006,
+        "min": 0.0007312500000000001,
+        "negative_seed_count": 0,
+        "positive_seed_count": 5,
+        "requested_seed_count": 5,
+        "sample_sd": 0.3388503685843265
+      },
+      "full_minus_damage_disabled_total_tokens": {
+        "defined_seed_count": 5,
+        "max": -0.936,
+        "mean": -348.25800000000004,
+        "min": -1217.968,
+        "negative_seed_count": 5,
+        "positive_seed_count": 0,
+        "requested_seed_count": 5,
+        "sample_sd": 526.9859441384561
+      },
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "pairwise_transitions": {
+        "1024_to_2048": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.024,
+            "item_count": 500,
+            "lower": 0.014,
+            "trajectory_count": 1000,
+            "upper": 0.035
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.449,
+              "item_count": 500,
+              "lower": 0.41,
+              "trajectory_count": 1000,
+              "upper": 0.491
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.024,
+              "item_count": 500,
+              "lower": 0.014,
+              "trajectory_count": 1000,
+              "upper": 0.035
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.113,
+              "item_count": 500,
+              "lower": 0.091,
+              "trajectory_count": 1000,
+              "upper": 0.137
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.414,
+              "item_count": 500,
+              "lower": 0.373975,
+              "trajectory_count": 1000,
+              "upper": 0.45
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.113,
+            "item_count": 500,
+            "lower": 0.091,
+            "trajectory_count": 1000,
+            "upper": 0.137
+          }
+        },
+        "1024_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.014,
+            "item_count": 500,
+            "lower": 0.006,
+            "trajectory_count": 1000,
+            "upper": 0.024
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.459,
+              "item_count": 500,
+              "lower": 0.42,
+              "trajectory_count": 1000,
+              "upper": 0.501
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.014,
+              "item_count": 500,
+              "lower": 0.006,
+              "trajectory_count": 1000,
+              "upper": 0.024
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.153,
+              "item_count": 500,
+              "lower": 0.129,
+              "trajectory_count": 1000,
+              "upper": 0.18002499999999985
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.374,
+              "item_count": 500,
+              "lower": 0.335,
+              "trajectory_count": 1000,
+              "upper": 0.411
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.153,
+            "item_count": 500,
+            "lower": 0.129,
+            "trajectory_count": 1000,
+            "upper": 0.18002499999999985
+          }
+        },
+        "2048_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.011,
+            "item_count": 500,
+            "lower": 0.005,
+            "trajectory_count": 1000,
+            "upper": 0.019
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.551,
+              "item_count": 500,
+              "lower": 0.514,
+              "trajectory_count": 1000,
+              "upper": 0.592
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.011,
+              "item_count": 500,
+              "lower": 0.005,
+              "trajectory_count": 1000,
+              "upper": 0.019
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.061,
+              "item_count": 500,
+              "lower": 0.044,
+              "trajectory_count": 1000,
+              "upper": 0.07802499999999986
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.377,
+              "item_count": 500,
+              "lower": 0.338,
+              "trajectory_count": 1000,
+              "upper": 0.415
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.061,
+            "item_count": 500,
+            "lower": 0.044,
+            "trajectory_count": 1000,
+            "upper": 0.07802499999999986
+          }
+        }
+      }
+    },
+    "math500-qwen3-8b": {
+      "any_harmful_later_transition": {
+        "defined": true,
+        "estimate": 0.095,
+        "item_count": 500,
+        "lower": 0.075,
+        "trajectory_count": 1000,
+        "upper": 0.115
+      },
+      "any_repair_later_transition": {
+        "defined": true,
+        "estimate": 0.231,
+        "item_count": 500,
+        "lower": 0.199,
+        "trajectory_count": 1000,
+        "upper": 0.263
+      },
+      "damage_auprc_five_seed_summary": {
+        "1024_to_2048": {
+          "defined_seed_count": 5,
+          "max": 0.08077297410823303,
+          "mean": 0.07468752305070306,
+          "min": 0.06767887804089501,
+          "requested_seed_count": 5,
+          "sample_sd": 0.005495151251338876
+        },
+        "2048_to_4096": {
+          "defined_seed_count": 5,
+          "max": 0.056351382248196,
+          "mean": 0.05386070738278187,
+          "min": 0.05106204594303345,
+          "requested_seed_count": 5,
+          "sample_sd": 0.0020821122633156997
+        }
+      },
+      "damage_prediction_five_seed_summary": {
+        "1024_to_2048": {
+          "auprc": {
+            "defined_seed_count": 5,
+            "max": 0.08077297410823303,
+            "mean": 0.07468752305070306,
+            "min": 0.06767887804089501,
+            "requested_seed_count": 5,
+            "sample_sd": 0.005495151251338876
+          },
+          "auroc": {
+            "defined_seed_count": 5,
+            "max": 0.6321847842658942,
+            "mean": 0.5933640798902272,
+            "min": 0.5674454947400519,
+            "requested_seed_count": 5,
+            "sample_sd": 0.032711054110903165
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.47961253139525084,
+            "mean": 0.4035720277142915,
+            "min": 0.31386029148238204,
+            "requested_seed_count": 5,
+            "sample_sd": 0.06014256311412544
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.6518985969122323,
+            "mean": 0.5851915965087464,
+            "min": 0.5074203973270255,
+            "requested_seed_count": 5,
+            "sample_sd": 0.053354585232916224
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.05639476334340383,
+            "mean": 0.056394763343403834,
+            "min": 0.05639476334340383,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        },
+        "2048_to_4096": {
+          "auprc": {
+            "defined_seed_count": 5,
+            "max": 0.056351382248196,
+            "mean": 0.05386070738278187,
+            "min": 0.05106204594303345,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0020821122633156997
+          },
+          "auroc": {
+            "defined_seed_count": 5,
+            "max": 0.5215117746763316,
+            "mean": 0.511194056763677,
+            "min": 0.49100219986295934,
+            "requested_seed_count": 5,
+            "sample_sd": 0.01242889493054863
+          },
+          "brier": {
+            "defined_seed_count": 5,
+            "max": 0.5753824215053744,
+            "mean": 0.48695526982076504,
+            "min": 0.3684083961279955,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0756070848428182
+          },
+          "ece_10_bin": {
+            "defined_seed_count": 5,
+            "max": 0.7250801307360333,
+            "mean": 0.656605679599444,
+            "min": 0.5610726071198782,
+            "requested_seed_count": 5,
+            "sample_sd": 0.059836351505079016
+          },
+          "prevalence": {
+            "defined_seed_count": 5,
+            "max": 0.052,
+            "mean": 0.052000000000000005,
+            "min": 0.052,
+            "requested_seed_count": 5,
+            "sample_sd": 0.0
+          }
+        }
+      },
+      "dataset": "MATH-500",
+      "fixed_budget_accuracy": {
+        "1024": {
+          "carried_forward_natural_termination_count": 7,
+          "defined": true,
+          "estimate": 0.536,
+          "exact_checkpoint_trajectory_count": 993,
+          "item_count": 500,
+          "lower": 0.494975,
+          "trajectory_count": 1000,
+          "upper": 0.577
+        },
+        "2048": {
+          "carried_forward_natural_termination_count": 250,
+          "defined": true,
+          "estimate": 0.613,
+          "exact_checkpoint_trajectory_count": 750,
+          "item_count": 500,
+          "lower": 0.5739749999999999,
+          "trajectory_count": 1000,
+          "upper": 0.653
+        },
+        "4096": {
+          "carried_forward_natural_termination_count": 607,
+          "defined": true,
+          "estimate": 0.672,
+          "exact_checkpoint_trajectory_count": 393,
+          "item_count": 500,
+          "lower": 0.634,
+          "trajectory_count": 1000,
+          "upper": 0.7100249999999998
+        }
+      },
+      "full_minus_damage_disabled_accuracy": {
+        "defined_seed_count": 5,
+        "max": 0.112,
+        "mean": -0.0246,
+        "min": -0.112,
+        "negative_seed_count": 3,
+        "positive_seed_count": 2,
+        "requested_seed_count": 5,
+        "sample_sd": 0.08746313509130575
+      },
+      "full_minus_damage_disabled_common_utility": {
+        "defined_seed_count": 5,
+        "max": 0.13259921875000003,
+        "mean": 0.036121562500000017,
+        "min": -0.04861718749999999,
+        "negative_seed_count": 2,
+        "positive_seed_count": 3,
+        "requested_seed_count": 5,
+        "sample_sd": 0.07098236408810041
+      },
+      "full_minus_damage_disabled_total_tokens": {
+        "defined_seed_count": 5,
+        "max": 205.59,
+        "mean": -77.7236,
+        "min": -311.807,
+        "negative_seed_count": 3,
+        "positive_seed_count": 2,
+        "requested_seed_count": 5,
+        "sample_sd": 198.1931574835519
+      },
+      "model": "Qwen3-8B",
+      "pairwise_transitions": {
+        "1024_to_2048": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.056,
+            "item_count": 500,
+            "lower": 0.041,
+            "trajectory_count": 1000,
+            "upper": 0.073
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.48,
+              "item_count": 500,
+              "lower": 0.439,
+              "trajectory_count": 1000,
+              "upper": 0.522
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.056,
+              "item_count": 500,
+              "lower": 0.041,
+              "trajectory_count": 1000,
+              "upper": 0.073
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.133,
+              "item_count": 500,
+              "lower": 0.109,
+              "trajectory_count": 1000,
+              "upper": 0.158
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.331,
+              "item_count": 500,
+              "lower": 0.292,
+              "trajectory_count": 1000,
+              "upper": 0.3700249999999999
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.133,
+            "item_count": 500,
+            "lower": 0.109,
+            "trajectory_count": 1000,
+            "upper": 0.158
+          }
+        },
+        "1024_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.038,
+            "item_count": 500,
+            "lower": 0.025,
+            "trajectory_count": 1000,
+            "upper": 0.053
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.498,
+              "item_count": 500,
+              "lower": 0.458,
+              "trajectory_count": 1000,
+              "upper": 0.541
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.038,
+              "item_count": 500,
+              "lower": 0.025,
+              "trajectory_count": 1000,
+              "upper": 0.053
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.174,
+              "item_count": 500,
+              "lower": 0.146975,
+              "trajectory_count": 1000,
+              "upper": 0.203
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.29,
+              "item_count": 500,
+              "lower": 0.253,
+              "trajectory_count": 1000,
+              "upper": 0.3260249999999999
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.174,
+            "item_count": 500,
+            "lower": 0.146975,
+            "trajectory_count": 1000,
+            "upper": 0.203
+          }
+        },
+        "2048_to_4096": {
+          "harmful_absolute": {
+            "defined": true,
+            "estimate": 0.039,
+            "item_count": 500,
+            "lower": 0.027,
+            "trajectory_count": 1000,
+            "upper": 0.051
+          },
+          "quadrant_rates": {
+            "CC": {
+              "defined": true,
+              "estimate": 0.574,
+              "item_count": 500,
+              "lower": 0.536,
+              "trajectory_count": 1000,
+              "upper": 0.615
+            },
+            "CI": {
+              "defined": true,
+              "estimate": 0.039,
+              "item_count": 500,
+              "lower": 0.027,
+              "trajectory_count": 1000,
+              "upper": 0.051
+            },
+            "IC": {
+              "defined": true,
+              "estimate": 0.098,
+              "item_count": 500,
+              "lower": 0.077,
+              "trajectory_count": 1000,
+              "upper": 0.121
+            },
+            "II": {
+              "defined": true,
+              "estimate": 0.289,
+              "item_count": 500,
+              "lower": 0.252,
+              "trajectory_count": 1000,
+              "upper": 0.328
+            }
+          },
+          "repair_absolute": {
+            "defined": true,
+            "estimate": 0.098,
+            "item_count": 500,
+            "lower": 0.077,
+            "trajectory_count": 1000,
+            "upper": 0.121
+          }
+        }
+      }
+    }
+  },
+  "near_native": {
+    "answer_probe_count": {
+      "estimate": 4.658,
+      "lower": 4.308,
+      "upper": 5.063025
+    },
+    "cumulative_finalization_tokens": {
+      "estimate": 134.075,
+      "lower": 123.86670000000001,
+      "upper": 145.78865000000002
+    },
+    "implementation_fidelity": {
+      "deviations": [
+        "deterministic visible-punctuation boundaries replace NLTK Punkt sentence segmentation",
+        "replay uses already-sampled Qwen3-8B trajectories rather than the paper's model versions",
+        "the frozen matched prompt and 1024-token horizon replace the paper's prompt and longer horizon",
+        "offline prefix replay measures token outcomes but not native online serving latency"
+      ],
+      "equivalence_claim": false,
+      "matched": [
+        "cumulative sentence-like reasoning prefixes",
+        "greedy answer readout after closing the reasoning turn",
+        "three identical consecutive predicted answers as the stop signal",
+        "no ground-truth label used by the stopping decision",
+        "fallback to the last partial chain when convergence is not reached",
+        "all greedy answer-readout output tokens through the stopping decision are charged"
+      ]
+    },
+    "method": "answer-consistency-near-native",
+    "premature_stop_error_rate": {
+      "estimate": 0.329,
+      "lower": 0.291,
+      "upper": 0.368
+    },
+    "prevented_full_budget_damage_rate": {
+      "estimate": 0.023,
+      "lower": 0.012,
+      "upper": 0.035
+    },
+    "summary": {
+      "accuracy": {
+        "estimate": 0.251,
+        "lower": 0.213975,
+        "upper": 0.288
+      },
+      "item_count": 500,
+      "mean_controller_ms": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "negative_flip_incident_rate": {
+        "estimate": 0.042,
+        "lower": 0.027,
+        "upper": 0.057
+      },
+      "positive_flip_capture_rate": {
+        "estimate": 0.035,
+        "lower": 0.023,
+        "upper": 0.048
+      },
+      "premature_stop_error_rate": {
+        "estimate": 0.329,
+        "lower": 0.291,
+        "upper": 0.368
+      },
+      "prevented_full_budget_damage_rate": {
+        "estimate": 0.023,
+        "lower": 0.012,
+        "upper": 0.035
+      },
+      "reasoning_tokens": {
+        "estimate": 100.274,
+        "lower": 92.2575,
+        "upper": 109.23145
+      },
+      "sparse_event_item_sensitivity": {
+        "negative_flip_incident": {
+          "estimate": 0.06,
+          "event_items": 30,
+          "item_count": 500,
+          "lower": 0.0408441817627769,
+          "method": "two-sided Clopper-Pearson",
+          "unit": "item_any_event_across_nested_seeds",
+          "upper": 0.08454855370760007
+        },
+        "positive_flip_capture": {
+          "estimate": 0.062,
+          "event_items": 31,
+          "item_count": 500,
+          "lower": 0.04251106129638552,
+          "method": "two-sided Clopper-Pearson",
+          "unit": "item_any_event_across_nested_seeds",
+          "upper": 0.08685259747910139
+        },
+        "premature_stop_error": {
+          "estimate": 0.388,
+          "event_items": 194,
+          "item_count": 500,
+          "lower": 0.34505988682090594,
+          "method": "two-sided Clopper-Pearson",
+          "unit": "item_any_event_across_nested_seeds",
+          "upper": 0.4322726417561613
+        },
+        "prevented_full_budget_damage": {
+          "estimate": 0.032,
+          "event_items": 16,
+          "item_count": 500,
+          "lower": 0.01839918532363991,
+          "method": "two-sided Clopper-Pearson",
+          "unit": "item_any_event_across_nested_seeds",
+          "upper": 0.05144676829164562
+        }
+      },
+      "total_tokens": {
+        "estimate": 234.349,
+        "lower": 216.785975,
+        "upper": 255.33874999999998
+      },
+      "trajectory_count": 1000
+    },
+    "threshold_reached_rate": 0.995
+  },
+  "status": "ok"
+}

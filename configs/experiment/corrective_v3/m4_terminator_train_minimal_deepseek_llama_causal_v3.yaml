@@ -1,0 +1,18 @@
+run_id: murac-m4-terminator-train-minimal-deepseek-r1-distill-llama-8b-causal-v3
+trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/development-deepseek-r1-distill-llama-8b/feature_manifest.jsonl
+probe:
+  model_dim: 256
+  attention_heads: 4
+  dropout: 0.1
+training:
+  seed: 20260804
+  validation_ratio: 0.2
+  device: cuda:0
+  epochs: 30
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  deterministic: false
+output_dir: artifacts/corrective-v3/training/terminator-train-minimal-deepseek-r1-distill-llama-8b

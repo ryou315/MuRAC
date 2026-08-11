@@ -1,0 +1,282 @@
+{
+  "DeepSeek-R1-Distill-Llama-8B|4 replicas": {
+    "fixed-1024": {
+      "end_to_end_ms": {
+        "estimate": 67.75736649675916,
+        "lower": 37.06299745099386,
+        "upper": 99.96710262833707
+      },
+      "energy_joules": {
+        "estimate": -51.67105363853536,
+        "lower": -68.63729108374278,
+        "upper": -36.98832749628579
+      },
+      "total_tokens": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "fixed-512": {
+      "end_to_end_ms": {
+        "estimate": 7049.083592156724,
+        "lower": 5526.596003488035,
+        "upper": 8411.438117782138
+      },
+      "energy_joules": {
+        "estimate": 2296.601281402693,
+        "lower": 1806.5590389931494,
+        "upper": 2733.11235890611
+      },
+      "total_tokens": {
+        "estimate": 385.375,
+        "lower": 299.6625,
+        "upper": 461.8354166666666
+      }
+    },
+    "lynx-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -30.237168655730784,
+        "lower": -62.21330763558702,
+        "upper": 1.31444649208181
+      },
+      "energy_joules": {
+        "estimate": -62.409500205036274,
+        "lower": -75.62075871900221,
+        "upper": -50.84718564522111
+      },
+      "total_tokens": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "reforc-c0.8": {
+      "end_to_end_ms": {
+        "estimate": 6782.0077572832815,
+        "lower": 5271.6769655011985,
+        "upper": 8139.755035410053
+      },
+      "energy_joules": {
+        "estimate": 2162.0046368827934,
+        "lower": 1678.859701666284,
+        "upper": 2592.880289142997
+      },
+      "total_tokens": {
+        "estimate": 385.375,
+        "lower": 299.6625,
+        "upper": 461.8354166666666
+      }
+    }
+  },
+  "DeepSeek-R1-Distill-Llama-8B|Batch 1": {
+    "fixed-1024": {
+      "end_to_end_ms": {
+        "estimate": 126.26458846110229,
+        "lower": 96.70348164363531,
+        "upper": 157.39333464589436
+      },
+      "energy_joules": {
+        "estimate": 3.297132737187951,
+        "lower": -0.37566142540596315,
+        "upper": 7.000893101948219
+      },
+      "total_tokens": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "fixed-512": {
+      "end_to_end_ms": {
+        "estimate": 6835.003091371618,
+        "lower": 5357.632680221286,
+        "upper": 8153.03436248602
+      },
+      "energy_joules": {
+        "estimate": 2183.064557639861,
+        "lower": 1708.7457726954117,
+        "upper": 2604.5250133971804
+      },
+      "total_tokens": {
+        "estimate": 385.375,
+        "lower": 299.6625,
+        "upper": 461.8354166666666
+      }
+    },
+    "lynx-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -19.837525906041265,
+        "lower": -45.15817322923491,
+        "upper": 6.6584206292948895
+      },
+      "energy_joules": {
+        "estimate": -12.950227220307434,
+        "lower": -17.09059615897862,
+        "upper": -8.790331487231375
+      },
+      "total_tokens": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "reforc-c0.8": {
+      "end_to_end_ms": {
+        "estimate": 6583.031527504015,
+        "lower": 5112.160403566182,
+        "upper": 7895.386244585097
+      },
+      "energy_joules": {
+        "estimate": 2115.3934616395504,
+        "lower": 1644.3023387978874,
+        "upper": 2535.7361921172273
+      },
+      "total_tokens": {
+        "estimate": 385.375,
+        "lower": 299.6625,
+        "upper": 461.8354166666666
+      }
+    }
+  },
+  "Qwen3-8B|4 replicas": {
+    "fixed-1024": {
+      "end_to_end_ms": {
+        "estimate": -13786.651562239664,
+        "lower": -14999.94166278387,
+        "upper": -12736.544695665361
+      },
+      "energy_joules": {
+        "estimate": -3964.029292901376,
+        "lower": -4295.2847690377,
+        "upper": -3666.530223778416
+      },
+      "total_tokens": {
+        "estimate": -586.3333333333334,
+        "lower": -639.4166666666666,
+        "upper": -543.25
+      }
+    },
+    "fixed-512": {
+      "end_to_end_ms": {
+        "estimate": -1504.895873600617,
+        "lower": -2749.5952716912143,
+        "upper": -479.32040644567076
+      },
+      "energy_joules": {
+        "estimate": -400.47697015562454,
+        "lower": -740.719495523225,
+        "upper": -115.46316985678024
+      },
+      "total_tokens": {
+        "estimate": -74.58333333333333,
+        "lower": -127.5,
+        "upper": -31.875
+      }
+    },
+    "lynx-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -3881.4094428477497,
+        "lower": -7007.985045280657,
+        "upper": -845.0893939516391
+      },
+      "energy_joules": {
+        "estimate": -1121.8029529387406,
+        "lower": -2007.2874122984092,
+        "upper": -261.41439732299085
+      },
+      "total_tokens": {
+        "estimate": -165.41666666666666,
+        "lower": -298.875,
+        "upper": -37.207291666666684
+      }
+    },
+    "reforc-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -2295.987728983164,
+        "lower": -4106.329982797611,
+        "upper": -775.043612343628
+      },
+      "energy_joules": {
+        "estimate": -662.5377031424712,
+        "lower": -1168.262259388856,
+        "upper": -240.98623639559364
+      },
+      "total_tokens": {
+        "estimate": -96.16666666666667,
+        "lower": -171.50729166666642,
+        "upper": -32.041666666666664
+      }
+    }
+  },
+  "Qwen3-8B|Batch 1": {
+    "fixed-1024": {
+      "end_to_end_ms": {
+        "estimate": -14028.799034790913,
+        "lower": -15225.059318973701,
+        "upper": -12977.539582077588
+      },
+      "energy_joules": {
+        "estimate": -4085.85644728343,
+        "lower": -4442.530444008328,
+        "upper": -3789.424549917509
+      },
+      "total_tokens": {
+        "estimate": -586.3333333333334,
+        "lower": -639.4166666666666,
+        "upper": -543.25
+      }
+    },
+    "fixed-512": {
+      "end_to_end_ms": {
+        "estimate": -1444.1345669329166,
+        "lower": -2703.1136207689997,
+        "upper": -409.19003515931166
+      },
+      "energy_joules": {
+        "estimate": -434.2285124358221,
+        "lower": -780.749479022565,
+        "upper": -140.57897183137442
+      },
+      "total_tokens": {
+        "estimate": -74.58333333333333,
+        "lower": -127.5,
+        "upper": -31.875
+      }
+    },
+    "lynx-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -3970.021428404531,
+        "lower": -7163.8612207573415,
+        "upper": -894.2257867670075
+      },
+      "energy_joules": {
+        "estimate": -1153.2026088978043,
+        "lower": -2076.1836085924065,
+        "upper": -264.5182866379953
+      },
+      "total_tokens": {
+        "estimate": -165.41666666666666,
+        "lower": -298.875,
+        "upper": -37.207291666666684
+      }
+    },
+    "reforc-c0.8": {
+      "end_to_end_ms": {
+        "estimate": -2274.462500528898,
+        "lower": -4102.511361136077,
+        "upper": -741.248373046983
+      },
+      "energy_joules": {
+        "estimate": -662.6013408918965,
+        "lower": -1187.5286555411844,
+        "upper": -221.45316902448977
+      },
+      "total_tokens": {
+        "estimate": -96.16666666666667,
+        "lower": -171.50729166666642,
+        "upper": -32.041666666666664
+      }
+    }
+  }
+}

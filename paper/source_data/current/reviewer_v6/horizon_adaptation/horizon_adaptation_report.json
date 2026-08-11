@@ -1,0 +1,2658 @@
+{
+  "analysis_code_commit": "54b62083d82754bec2eadf5da38f5ee09000a994",
+  "interpretation_contract": {
+    "deepseek_sparse_events": "Undefined or unstable discrimination under sparse positives is reported, not pooled away.",
+    "existence": "Observed adjacent correct-to-incorrect events in each final horizon view.",
+    "exploitability": "Paired full-minus-disabled primary-policy outcomes at one development-selected common margin.",
+    "non_equivalence": "No layer is treated as evidence for either of the other two.",
+    "predictability": "Frozen full-controller damage-head discrimination and calibration.",
+    "separate_from_v5_zero_shot": true
+  },
+  "jobs": {
+    "deepseek-r1-distill-llama-8b/horizon-1024": {
+      "existence": {
+        "actionable_checkpoint_count": 2799,
+        "harmful_adjacent_count": 95,
+        "harmful_adjacent_prevalence": 0.033940693104680245,
+        "harmful_item_count": 77,
+        "item_any_harmful_rate": 0.154,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.094,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.15960600316777043,
+            "mean": 0.15013347880412475,
+            "min": 0.1350900980461726,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.009646089624007263,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.7494199626284646,
+            "mean": 0.7403359545312986,
+            "min": 0.7219518841482404,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.010850374333006915,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.14315102372914756,
+            "mean": 0.10925406420896473,
+            "min": 0.07563398022563882,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.031534987436487145,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.31130931924638605,
+            "mean": 0.22148749435872173,
+            "min": 0.1320610413445601,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.07415028934210052,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.033940693104680245,
+            "mean": 0.033940693104680245,
+            "min": 0.033940693104680245,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.035235937500000016,
+            "mean": 0.009953124999999997,
+            "min": -0.015401562500000006,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.020215892386750478,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "correct": {
+            "max": 0.115,
+            "mean": 0.0362,
+            "min": -0.145,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 0.10702663219965393,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "negative_flip_incident": {
+            "max": 0.007,
+            "mean": 0.0020000000000000005,
+            "min": -0.011,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 0.0073824115301167,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "premature_stop_error": {
+            "max": 0.146,
+            "mean": -0.0368,
+            "min": -0.118,
+            "negative_count": 4,
+            "positive_count": 1,
+            "sample_sd": 0.10814203623013578,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.001,
+            "mean": -0.0006000000000000001,
+            "min": -0.003,
+            "negative_count": 2,
+            "positive_count": 2,
+            "sample_sd": 0.0018165902124584951,
+            "seed_count": 5,
+            "zero_count": 1
+          },
+          "total_tokens": {
+            "max": 123.932,
+            "mean": 32.315999999999995,
+            "min": -223.662,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 146.30406955549802,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 1024,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.015401562500000006,
+              "lower": -0.035693203125,
+              "upper": 0.004349824218749982
+            },
+            "correct": {
+              "estimate": 0.063,
+              "lower": 0.042,
+              "upper": 0.085
+            },
+            "negative_flip_incident": {
+              "estimate": 0.004,
+              "lower": -0.002,
+              "upper": 0.01
+            },
+            "premature_stop_error": {
+              "estimate": -0.065,
+              "lower": -0.086,
+              "upper": -0.045
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.002,
+              "lower": -0.008,
+              "upper": 0.004
+            },
+            "total_tokens": {
+              "estimate": 97.794,
+              "lower": 81.516975,
+              "upper": 114.32029999999999
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.017824999999999994,
+              "correct": 0.22,
+              "negative_flip_incident": 0.01,
+              "premature_stop_error": 0.269,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 252.384
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.0024234374999999833,
+              "correct": 0.283,
+              "negative_flip_incident": 0.014,
+              "premature_stop_error": 0.204,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 350.178
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.005114843750000003,
+              "lower": -0.02309240234375,
+              "upper": 0.012608613281249997
+            },
+            "correct": {
+              "estimate": 0.034,
+              "lower": 0.016,
+              "upper": 0.053
+            },
+            "negative_flip_incident": {
+              "estimate": 0.006,
+              "lower": 0.0,
+              "upper": 0.013
+            },
+            "premature_stop_error": {
+              "estimate": -0.033,
+              "lower": -0.051,
+              "upper": -0.016
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.001,
+              "lower": -0.003,
+              "upper": 0.005
+            },
+            "total_tokens": {
+              "estimate": 46.227,
+              "lower": 32.378899999999994,
+              "upper": 60.906199999999984
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.03127499999999999,
+              "correct": 0.247,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.239,
+              "prevented_full_budget_damage": 0.013,
+              "total_tokens": 270.368
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.026160156249999986,
+              "correct": 0.281,
+              "negative_flip_incident": 0.015,
+              "premature_stop_error": 0.206,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 316.595
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.035235937500000016,
+              "lower": 0.00808125000000002,
+              "upper": 0.062464238281250015
+            },
+            "correct": {
+              "estimate": -0.145,
+              "lower": -0.172,
+              "upper": -0.119
+            },
+            "negative_flip_incident": {
+              "estimate": -0.011,
+              "lower": -0.021,
+              "upper": -0.002
+            },
+            "premature_stop_error": {
+              "estimate": 0.146,
+              "lower": 0.121,
+              "upper": 0.172
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.001,
+              "lower": -0.007,
+              "upper": 0.009
+            },
+            "total_tokens": {
+              "estimate": -223.662,
+              "lower": -242.528125,
+              "upper": -205.546825
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": -0.019235156250000027,
+              "correct": 0.398,
+              "negative_flip_incident": 0.023,
+              "premature_stop_error": 0.091,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 519.341
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.016000781249999988,
+              "correct": 0.253,
+              "negative_flip_incident": 0.012,
+              "premature_stop_error": 0.237,
+              "prevented_full_budget_damage": 0.017,
+              "total_tokens": 295.679
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.015178124999999989,
+              "lower": -0.006966562500000011,
+              "upper": 0.03745181640624998
+            },
+            "correct": {
+              "estimate": 0.114,
+              "lower": 0.089,
+              "upper": 0.14
+            },
+            "negative_flip_incident": {
+              "estimate": 0.004,
+              "lower": -0.003,
+              "upper": 0.011
+            },
+            "premature_stop_error": {
+              "estimate": -0.114,
+              "lower": -0.14,
+              "upper": -0.09
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": -0.005,
+              "upper": 0.005
+            },
+            "total_tokens": {
+              "estimate": 123.932,
+              "lower": 105.93452500000001,
+              "upper": 142.053075
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.012995312499999995,
+              "correct": 0.181,
+              "negative_flip_incident": 0.008,
+              "premature_stop_error": 0.306,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 209.926
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.028173437499999985,
+              "correct": 0.295,
+              "negative_flip_incident": 0.012,
+              "premature_stop_error": 0.192,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 333.858
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.019867968749999992,
+              "lower": -0.0013486718750000085,
+              "upper": 0.04162124999999999
+            },
+            "correct": {
+              "estimate": 0.115,
+              "lower": 0.091,
+              "upper": 0.14
+            },
+            "negative_flip_incident": {
+              "estimate": 0.007,
+              "lower": 0.0,
+              "upper": 0.014
+            },
+            "premature_stop_error": {
+              "estimate": -0.118,
+              "lower": -0.142,
+              "upper": -0.095
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.003,
+              "lower": -0.01,
+              "upper": 0.003
+            },
+            "total_tokens": {
+              "estimate": 117.289,
+              "lower": 100.7798,
+              "upper": 134.29177499999997
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.022997656249999995,
+              "correct": 0.187,
+              "negative_flip_incident": 0.005,
+              "premature_stop_error": 0.303,
+              "prevented_full_budget_damage": 0.017,
+              "total_tokens": 206.723
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.04286562499999999,
+              "correct": 0.302,
+              "negative_flip_incident": 0.012,
+              "premature_stop_error": 0.185,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 324.012
+            }
+          }
+        }
+      }
+    },
+    "deepseek-r1-distill-llama-8b/horizon-2048": {
+      "existence": {
+        "actionable_checkpoint_count": 3367,
+        "harmful_adjacent_count": 119,
+        "harmful_adjacent_prevalence": 0.035343035343035345,
+        "harmful_item_count": 95,
+        "item_any_harmful_rate": 0.19,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.117,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.16526923445752673,
+            "mean": 0.11670461593176654,
+            "min": 0.06335656851427147,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.03869408887711137,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.7220163927640023,
+            "mean": 0.7047827751790371,
+            "min": 0.6825040360971975,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.016342863229835823,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.255224983217894,
+            "mean": 0.12456441953146244,
+            "min": 0.07077046977451261,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.07456405492254234,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.42921275600131553,
+            "mean": 0.23361606937746,
+            "min": 0.16038428781372097,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.11134855491599856,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.035343035343035345,
+            "mean": 0.035343035343035345,
+            "min": 0.035343035343035345,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.026997656249999995,
+            "mean": -0.0015693750000000037,
+            "min": -0.05411328125000001,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.03497086551772195,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "correct": {
+            "max": 0.168,
+            "mean": 0.06620000000000001,
+            "min": -0.023,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 0.07873182329909552,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "negative_flip_incident": {
+            "max": 0.004,
+            "mean": -0.0016,
+            "min": -0.008,
+            "negative_count": 2,
+            "positive_count": 2,
+            "sample_sd": 0.005594640292279746,
+            "seed_count": 5,
+            "zero_count": 1
+          },
+          "premature_stop_error": {
+            "max": 0.028,
+            "mean": -0.063,
+            "min": -0.159,
+            "negative_count": 4,
+            "positive_count": 1,
+            "sample_sd": 0.07646894794620886,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.009,
+            "mean": 0.0032,
+            "min": -0.002,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 0.004147288270665544,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "total_tokens": {
+            "max": 282.385,
+            "mean": 87.7688,
+            "min": -57.858,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 131.1410361984379,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 4,
+            "rank_summary": {
+              "max": 2.0,
+              "mean": 1.2,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.4472135954999579,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 2048,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.026997656249999995,
+              "lower": 0.0013739648437499886,
+              "upper": 0.05261392578124997
+            },
+            "correct": {
+              "estimate": 0.123,
+              "lower": 0.09897500000000002,
+              "upper": 0.148
+            },
+            "negative_flip_incident": {
+              "estimate": -0.007,
+              "lower": -0.017,
+              "upper": 0.002
+            },
+            "premature_stop_error": {
+              "estimate": -0.12,
+              "lower": -0.145,
+              "upper": -0.096
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.003,
+              "lower": -0.002,
+              "upper": 0.008
+            },
+            "total_tokens": {
+              "estimate": 127.363,
+              "lower": 111.734775,
+              "upper": 144.100025
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": -0.007917187500000011,
+              "correct": 0.229,
+              "negative_flip_incident": 0.024,
+              "premature_stop_error": 0.342,
+              "prevented_full_budget_damage": 0.009,
+              "total_tokens": 287.894
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.01908046874999998,
+              "correct": 0.352,
+              "negative_flip_incident": 0.017,
+              "premature_stop_error": 0.222,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 415.257
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.019844531250000005,
+              "lower": -0.03470632812500001,
+              "upper": -0.00528960937500001
+            },
+            "correct": {
+              "estimate": 0.052,
+              "lower": 0.035,
+              "upper": 0.07
+            },
+            "negative_flip_incident": {
+              "estimate": 0.004,
+              "lower": -0.001,
+              "upper": 0.01
+            },
+            "premature_stop_error": {
+              "estimate": -0.051,
+              "lower": -0.069,
+              "upper": -0.034
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.001,
+              "lower": -0.003,
+              "upper": 0.006
+            },
+            "total_tokens": {
+              "estimate": 89.401,
+              "lower": 73.132875,
+              "upper": 106.68705
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.04096093749999999,
+              "correct": 0.337,
+              "negative_flip_incident": 0.011,
+              "premature_stop_error": 0.238,
+              "prevented_full_budget_damage": 0.013,
+              "total_tokens": 371.89
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.02111640624999998,
+              "correct": 0.389,
+              "negative_flip_incident": 0.015,
+              "premature_stop_error": 0.187,
+              "prevented_full_budget_damage": 0.014,
+              "total_tokens": 461.291
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.01291171875,
+              "lower": 0.0008764257812500006,
+              "upper": 0.024970742187499995
+            },
+            "correct": {
+              "estimate": 0.011,
+              "lower": -0.002,
+              "upper": 0.024
+            },
+            "negative_flip_incident": {
+              "estimate": 0.0,
+              "lower": -0.004,
+              "upper": 0.004
+            },
+            "premature_stop_error": {
+              "estimate": -0.013,
+              "lower": -0.026,
+              "upper": -0.001
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.002,
+              "lower": -0.005,
+              "upper": 0.0
+            },
+            "total_tokens": {
+              "estimate": -2.447,
+              "lower": -10.017,
+              "upper": 5.205349999999995
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 2,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.02946796874999999,
+              "correct": 0.242,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.332,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 266.281
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.04237968749999999,
+              "correct": 0.253,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.319,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 263.834
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.05411328125000001,
+              "lower": -0.0849759375,
+              "upper": -0.024473535156250028
+            },
+            "correct": {
+              "estimate": 0.168,
+              "lower": 0.136,
+              "upper": 0.2
+            },
+            "negative_flip_incident": {
+              "estimate": 0.003,
+              "lower": -0.004,
+              "upper": 0.01
+            },
+            "premature_stop_error": {
+              "estimate": -0.159,
+              "lower": -0.191,
+              "upper": -0.128
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.009,
+              "lower": 0.002,
+              "upper": 0.016
+            },
+            "total_tokens": {
+              "estimate": 282.385,
+              "lower": 244.76559999999998,
+              "upper": 320.11005
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.02892109374999999,
+              "correct": 0.239,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.334,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 263.141
+            },
+            "murac-full": {
+              "common_evaluation_utility": -0.025192187500000025,
+              "correct": 0.407,
+              "negative_flip_incident": 0.012,
+              "premature_stop_error": 0.175,
+              "prevented_full_budget_damage": 0.02,
+              "total_tokens": 545.526
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.026201562500000004,
+              "lower": 0.009568710937500002,
+              "upper": 0.043057167968750004
+            },
+            "correct": {
+              "estimate": -0.023,
+              "lower": -0.04,
+              "upper": -0.007
+            },
+            "negative_flip_incident": {
+              "estimate": -0.008,
+              "lower": -0.014,
+              "upper": -0.003
+            },
+            "premature_stop_error": {
+              "estimate": 0.028,
+              "lower": 0.013,
+              "upper": 0.044
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.005,
+              "lower": 0.001,
+              "upper": 0.01
+            },
+            "total_tokens": {
+              "estimate": -57.858,
+              "lower": -70.726175,
+              "upper": -45.111850000000004
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.012657812499999982,
+              "correct": 0.324,
+              "negative_flip_incident": 0.016,
+              "premature_stop_error": 0.248,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 388.278
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.03885937499999999,
+              "correct": 0.301,
+              "negative_flip_incident": 0.008,
+              "premature_stop_error": 0.276,
+              "prevented_full_budget_damage": 0.015,
+              "total_tokens": 330.42
+            }
+          }
+        }
+      }
+    },
+    "deepseek-r1-distill-llama-8b/horizon-4096": {
+      "existence": {
+        "actionable_checkpoint_count": 3746,
+        "harmful_adjacent_count": 130,
+        "harmful_adjacent_prevalence": 0.034703683929524824,
+        "harmful_item_count": 103,
+        "item_any_harmful_rate": 0.206,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.128,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.12301491560477891,
+            "mean": 0.09407445092192225,
+            "min": 0.07537920936318705,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.01846436163707755,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.7043375595643294,
+            "mean": 0.6933381552076241,
+            "min": 0.6809032505105513,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.010217212439914943,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.19805516614976398,
+            "mean": 0.1560833700326874,
+            "min": 0.13190638870299765,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.02477133431550036,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.3973671573085449,
+            "mean": 0.3035265107840514,
+            "min": 0.24369910369227898,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.06406913242046139,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.034703683929524824,
+            "mean": 0.034703683929524824,
+            "min": 0.034703683929524824,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.011235156249999996,
+            "mean": -0.00836390625,
+            "min": -0.034571875,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 0.018617141883861443,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "correct": {
+            "max": 0.09,
+            "mean": -0.032600000000000004,
+            "min": -0.177,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 0.10427511687838091,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "negative_flip_incident": {
+            "max": 0.009,
+            "mean": -0.0006000000000000001,
+            "min": -0.011,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.00726636084983398,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "premature_stop_error": {
+            "max": 0.178,
+            "mean": 0.0324,
+            "min": -0.092,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.10534846937663593,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.001,
+            "mean": -0.0002,
+            "min": -0.002,
+            "negative_count": 2,
+            "positive_count": 2,
+            "sample_sd": 0.0013038404810405298,
+            "seed_count": 5,
+            "zero_count": 1
+          },
+          "total_tokens": {
+            "max": 112.318,
+            "mean": -30.6382,
+            "min": -194.042,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 114.41237977247043,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 4096,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.034571875,
+              "lower": -0.05148765625,
+              "upper": -0.0181575390625
+            },
+            "correct": {
+              "estimate": -0.085,
+              "lower": -0.106,
+              "upper": -0.066
+            },
+            "negative_flip_incident": {
+              "estimate": 0.001,
+              "lower": -0.002,
+              "upper": 0.004
+            },
+            "premature_stop_error": {
+              "estimate": 0.086,
+              "lower": 0.067,
+              "upper": 0.106
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.001,
+              "lower": 0.0,
+              "upper": 0.003
+            },
+            "total_tokens": {
+              "estimate": -65.188,
+              "lower": -77.986225,
+              "upper": -53.086800000000004
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.022328906249999992,
+              "correct": 0.209,
+              "negative_flip_incident": 0.002,
+              "premature_stop_error": 0.414,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 237.659
+            },
+            "murac-full": {
+              "common_evaluation_utility": -0.012242968750000003,
+              "correct": 0.124,
+              "negative_flip_incident": 0.003,
+              "premature_stop_error": 0.5,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 172.471
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.011235156249999996,
+              "lower": -0.0026875585937500045,
+              "upper": 0.025234746093749993
+            },
+            "correct": {
+              "estimate": 0.037,
+              "lower": 0.02,
+              "upper": 0.055
+            },
+            "negative_flip_incident": {
+              "estimate": 0.001,
+              "lower": -0.002,
+              "upper": 0.005
+            },
+            "premature_stop_error": {
+              "estimate": -0.037,
+              "lower": -0.055,
+              "upper": -0.02
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": -0.003,
+              "upper": 0.003
+            },
+            "total_tokens": {
+              "estimate": 32.339,
+              "lower": 22.44545,
+              "upper": 42.833025
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.006549218749999996,
+              "correct": 0.162,
+              "negative_flip_incident": 0.007,
+              "premature_stop_error": 0.46,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 194.497
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.017784374999999995,
+              "correct": 0.199,
+              "negative_flip_incident": 0.008,
+              "premature_stop_error": 0.423,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 226.836
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.002248437500000009,
+              "lower": -0.024771250000000015,
+              "upper": 0.019981835937499984
+            },
+            "correct": {
+              "estimate": 0.09,
+              "lower": 0.066,
+              "upper": 0.115
+            },
+            "negative_flip_incident": {
+              "estimate": 0.009,
+              "lower": 0.003,
+              "upper": 0.016
+            },
+            "premature_stop_error": {
+              "estimate": -0.092,
+              "lower": -0.117,
+              "upper": -0.068
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.002,
+              "lower": -0.006,
+              "upper": 0.002
+            },
+            "total_tokens": {
+              "estimate": 112.318,
+              "lower": 95.88057500000001,
+              "upper": 129.31404999999998
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.009201562499999998,
+              "correct": 0.15,
+              "negative_flip_incident": 0.001,
+              "premature_stop_error": 0.473,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 179.582
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.00695312499999999,
+              "correct": 0.24,
+              "negative_flip_incident": 0.01,
+              "premature_stop_error": 0.381,
+              "prevented_full_budget_damage": 0.009,
+              "total_tokens": 291.9
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.019904687499999987,
+              "lower": -0.044903046874999984,
+              "upper": 0.0059028906249999945
+            },
+            "correct": {
+              "estimate": -0.177,
+              "lower": -0.205,
+              "upper": -0.149
+            },
+            "negative_flip_incident": {
+              "estimate": -0.011,
+              "lower": -0.018,
+              "upper": -0.005
+            },
+            "premature_stop_error": {
+              "estimate": 0.178,
+              "lower": 0.151,
+              "upper": 0.206
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.001,
+              "lower": -0.005,
+              "upper": 0.007
+            },
+            "total_tokens": {
+              "estimate": -194.042,
+              "lower": -215.286225,
+              "upper": -173.4709
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.022261718749999982,
+              "correct": 0.329,
+              "negative_flip_incident": 0.013,
+              "premature_stop_error": 0.293,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 384.305
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.0023570312499999963,
+              "correct": 0.152,
+              "negative_flip_incident": 0.002,
+              "premature_stop_error": 0.471,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 190.263
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.003670312500000005,
+              "lower": -0.012749414062499997,
+              "upper": 0.020036054687500002
+            },
+            "correct": {
+              "estimate": -0.028,
+              "lower": -0.045024999999999975,
+              "upper": -0.011
+            },
+            "negative_flip_incident": {
+              "estimate": -0.003,
+              "lower": -0.008,
+              "upper": 0.002
+            },
+            "premature_stop_error": {
+              "estimate": 0.027,
+              "lower": 0.011,
+              "upper": 0.044
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.001,
+              "lower": -0.006,
+              "upper": 0.003
+            },
+            "total_tokens": {
+              "estimate": -38.618,
+              "lower": -53.087975,
+              "upper": -24.91432500000001
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.02808515624999999,
+              "correct": 0.259,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.364,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 289.811
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.031755468749999995,
+              "correct": 0.231,
+              "negative_flip_incident": 0.006,
+              "premature_stop_error": 0.391,
+              "prevented_full_budget_damage": 0.01,
+              "total_tokens": 251.193
+            }
+          }
+        }
+      }
+    },
+    "qwen3-8b/horizon-1024": {
+      "existence": {
+        "actionable_checkpoint_count": 3000,
+        "harmful_adjacent_count": 73,
+        "harmful_adjacent_prevalence": 0.024333333333333332,
+        "harmful_item_count": 55,
+        "item_any_harmful_rate": 0.11,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.073,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.07614763780694618,
+            "mean": 0.05897311066205677,
+            "min": 0.036418827842823895,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.015685356131120702,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.6891576301884672,
+            "mean": 0.6353253366156381,
+            "min": 0.5839023545544318,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.05105267200557211,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.22933508322883825,
+            "mean": 0.1952052204215803,
+            "min": 0.15793001319314112,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.03232710765202354,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.4508111375272274,
+            "mean": 0.40918715743223827,
+            "min": 0.35299331899484004,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.04318887615708133,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.024333333333333332,
+            "mean": 0.024333333333333332,
+            "min": 0.024333333333333332,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.07134453125000002,
+            "mean": 0.015996875000000004,
+            "min": 0.0,
+            "negative_count": 0,
+            "positive_count": 2,
+            "sample_sd": 0.031165642101834347,
+            "seed_count": 5,
+            "zero_count": 3
+          },
+          "correct": {
+            "max": 0.0,
+            "mean": -0.028600000000000004,
+            "min": -0.108,
+            "negative_count": 2,
+            "positive_count": 0,
+            "sample_sd": 0.04690202554261383,
+            "seed_count": 5,
+            "zero_count": 3
+          },
+          "negative_flip_incident": {
+            "max": 0.0,
+            "mean": -0.0048000000000000004,
+            "min": -0.018,
+            "negative_count": 2,
+            "positive_count": 0,
+            "sample_sd": 0.007823042886243178,
+            "seed_count": 5,
+            "zero_count": 3
+          },
+          "premature_stop_error": {
+            "max": 0.105,
+            "mean": 0.027200000000000002,
+            "min": 0.0,
+            "negative_count": 0,
+            "positive_count": 2,
+            "sample_sd": 0.04551593127686173,
+            "seed_count": 5,
+            "zero_count": 3
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.0,
+            "mean": -0.0014,
+            "min": -0.004,
+            "negative_count": 2,
+            "positive_count": 0,
+            "sample_sd": 0.001949358868961793,
+            "seed_count": 5,
+            "zero_count": 3
+          },
+          "total_tokens": {
+            "max": 0.0,
+            "mean": -54.012,
+            "min": -218.041,
+            "negative_count": 2,
+            "positive_count": 0,
+            "sample_sd": 94.42109579167148,
+            "seed_count": 5,
+            "zero_count": 3
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 1024,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.008639843750000003,
+              "lower": -0.005572812499999998,
+              "upper": 0.023047773437500002
+            },
+            "correct": {
+              "estimate": -0.035,
+              "lower": -0.05,
+              "upper": -0.021
+            },
+            "negative_flip_incident": {
+              "estimate": -0.006,
+              "lower": -0.011,
+              "upper": -0.002
+            },
+            "premature_stop_error": {
+              "estimate": 0.031,
+              "lower": 0.018,
+              "upper": 0.045
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.004,
+              "lower": -0.01,
+              "upper": 0.001
+            },
+            "total_tokens": {
+              "estimate": -52.019,
+              "lower": -60.958,
+              "upper": -43.58595
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12097343749999999,
+              "correct": 0.269,
+              "negative_flip_incident": 0.006,
+              "premature_stop_error": 0.287,
+              "prevented_full_budget_damage": 0.02,
+              "total_tokens": 185.634
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "correct": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "negative_flip_incident": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "premature_stop_error": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "total_tokens": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "correct": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "negative_flip_incident": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "premature_stop_error": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "total_tokens": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "correct": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "negative_flip_incident": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "premature_stop_error": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            },
+            "total_tokens": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.07134453125000002,
+              "lower": 0.04639126953125001,
+              "upper": 0.0970624609375
+            },
+            "correct": {
+              "estimate": -0.108,
+              "lower": -0.134,
+              "upper": -0.083
+            },
+            "negative_flip_incident": {
+              "estimate": -0.018,
+              "lower": -0.028,
+              "upper": -0.01
+            },
+            "premature_stop_error": {
+              "estimate": 0.105,
+              "lower": 0.082,
+              "upper": 0.129
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.003,
+              "lower": -0.013,
+              "upper": 0.006
+            },
+            "total_tokens": {
+              "estimate": -218.041,
+              "lower": -245.611075,
+              "upper": -191.69722500000003
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.05826874999999999,
+              "correct": 0.342,
+              "negative_flip_incident": 0.018,
+              "premature_stop_error": 0.213,
+              "prevented_full_budget_damage": 0.019,
+              "total_tokens": 351.656
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12961328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.318,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 133.615
+            }
+          }
+        }
+      }
+    },
+    "qwen3-8b/horizon-2048": {
+      "existence": {
+        "actionable_checkpoint_count": 3993,
+        "harmful_adjacent_count": 129,
+        "harmful_adjacent_prevalence": 0.032306536438767845,
+        "harmful_item_count": 95,
+        "item_any_harmful_rate": 0.19,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.123,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.06630534198110172,
+            "mean": 0.06340822574646045,
+            "min": 0.06006171985520646,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.00232983271397788,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.6865159612884587,
+            "mean": 0.6745766928274511,
+            "min": 0.653548156707914,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.01348767100494693,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.314748899878316,
+            "mean": 0.21978926832708695,
+            "min": 0.15729766902152964,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.06334445883915767,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.5077881264322358,
+            "mean": 0.40308163685329035,
+            "min": 0.3401065859061985,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.06834277035844585,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.032306536438767845,
+            "mean": 0.032306536438767845,
+            "min": 0.032306536438767845,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.04963671875000001,
+            "mean": 0.006715312500000001,
+            "min": -0.009632812500000004,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 0.02444774142390214,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "correct": {
+            "max": 0.066,
+            "mean": -0.003399999999999998,
+            "min": -0.088,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 0.05675649742540496,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "negative_flip_incident": {
+            "max": 0.005,
+            "mean": -0.0026000000000000003,
+            "min": -0.021,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.010526157893552615,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "premature_stop_error": {
+            "max": 0.082,
+            "mean": 0.004000000000000002,
+            "min": -0.059,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.051657526073167696,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.007,
+            "mean": 0.0006000000000000001,
+            "min": -0.006,
+            "negative_count": 2,
+            "positive_count": 2,
+            "sample_sd": 0.005412947441089743,
+            "seed_count": 5,
+            "zero_count": 1
+          },
+          "total_tokens": {
+            "max": 94.89,
+            "mean": -11.283600000000003,
+            "min": -162.735,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 95.31416306247462,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 4,
+            "rank_summary": {
+              "max": 2.0,
+              "mean": 1.2,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.4472135954999579,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 2048,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.009632812500000004,
+              "lower": -0.028133027343749995,
+              "upper": 0.008768242187499995
+            },
+            "correct": {
+              "estimate": 0.066,
+              "lower": 0.048,
+              "upper": 0.085
+            },
+            "negative_flip_incident": {
+              "estimate": 0.003,
+              "lower": -0.003,
+              "upper": 0.009
+            },
+            "premature_stop_error": {
+              "estimate": -0.059,
+              "lower": -0.077,
+              "upper": -0.042
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.007,
+              "lower": 0.0,
+              "upper": 0.015
+            },
+            "total_tokens": {
+              "estimate": 94.89,
+              "lower": 82.9295,
+              "upper": 107.26462499999998
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12417109375,
+              "correct": 0.249,
+              "negative_flip_incident": 0.008,
+              "premature_stop_error": 0.385,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 154.661
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.11453828125,
+              "correct": 0.315,
+              "negative_flip_incident": 0.011,
+              "premature_stop_error": 0.326,
+              "prevented_full_budget_damage": 0.028,
+              "total_tokens": 249.551
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.004712500000000002,
+              "lower": -0.017593847656249998,
+              "upper": 0.007712441406249974
+            },
+            "correct": {
+              "estimate": 0.025,
+              "lower": 0.013,
+              "upper": 0.038
+            },
+            "negative_flip_incident": {
+              "estimate": 0.005,
+              "lower": 0.001,
+              "upper": 0.01
+            },
+            "premature_stop_error": {
+              "estimate": -0.02,
+              "lower": -0.031,
+              "upper": -0.01
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.005,
+              "lower": -0.001,
+              "upper": 0.012
+            },
+            "total_tokens": {
+              "estimate": 34.832,
+              "lower": 26.627975,
+              "upper": 43.80205
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.1300171875,
+              "correct": 0.235,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.399,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 134.378
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.1253046875,
+              "correct": 0.26,
+              "negative_flip_incident": 0.005,
+              "premature_stop_error": 0.379,
+              "prevented_full_budget_damage": 0.026,
+              "total_tokens": 169.21
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.0033835937500000008,
+              "lower": -0.002002441406249999,
+              "upper": 0.009055683593749997
+            },
+            "correct": {
+              "estimate": -0.007,
+              "lower": -0.013,
+              "upper": -0.001
+            },
+            "negative_flip_incident": {
+              "estimate": -0.001,
+              "lower": -0.003,
+              "upper": 0.0
+            },
+            "premature_stop_error": {
+              "estimate": 0.007,
+              "lower": 0.002,
+              "upper": 0.012
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.0,
+              "lower": -0.003,
+              "upper": 0.003
+            },
+            "total_tokens": {
+              "estimate": -12.651,
+              "lower": -17.248,
+              "upper": -8.595875000000001
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 2
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.1261296875,
+              "correct": 0.241,
+              "negative_flip_incident": 0.001,
+              "premature_stop_error": 0.393,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 146.394
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12951328125,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.4,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 133.743
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.04963671875000001,
+              "lower": 0.022622089843750005,
+              "upper": 0.07733222656250001
+            },
+            "correct": {
+              "estimate": -0.088,
+              "lower": -0.114,
+              "upper": -0.062
+            },
+            "negative_flip_incident": {
+              "estimate": -0.021,
+              "lower": -0.032,
+              "upper": -0.012
+            },
+            "premature_stop_error": {
+              "estimate": 0.082,
+              "lower": 0.059,
+              "upper": 0.106
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.006,
+              "lower": -0.017,
+              "upper": 0.005
+            },
+            "total_tokens": {
+              "estimate": -162.735,
+              "lower": -176.699475,
+              "upper": -149.40485
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.07690156249999999,
+              "correct": 0.324,
+              "negative_flip_incident": 0.023,
+              "premature_stop_error": 0.316,
+              "prevented_full_budget_damage": 0.027,
+              "total_tokens": 301.566
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.12653828125,
+              "correct": 0.236,
+              "negative_flip_incident": 0.002,
+              "premature_stop_error": 0.398,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 138.831
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.0050984375000000005,
+              "lower": -0.01497587890625,
+              "upper": 0.004303769531249991
+            },
+            "correct": {
+              "estimate": -0.013,
+              "lower": -0.024,
+              "upper": -0.003
+            },
+            "negative_flip_incident": {
+              "estimate": 0.001,
+              "lower": -0.002,
+              "upper": 0.005
+            },
+            "premature_stop_error": {
+              "estimate": 0.01,
+              "lower": 0.001,
+              "upper": 0.02
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.003,
+              "lower": -0.009,
+              "upper": 0.002
+            },
+            "total_tokens": {
+              "estimate": -10.754,
+              "lower": -16.023075,
+              "upper": -5.832725000000004
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.1294984375,
+              "correct": 0.25,
+              "negative_flip_incident": 0.003,
+              "premature_stop_error": 0.387,
+              "prevented_full_budget_damage": 0.024,
+              "total_tokens": 152.322
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.1244,
+              "correct": 0.237,
+              "negative_flip_incident": 0.004,
+              "premature_stop_error": 0.397,
+              "prevented_full_budget_damage": 0.021,
+              "total_tokens": 141.568
+            }
+          }
+        }
+      }
+    },
+    "qwen3-8b/horizon-4096": {
+      "existence": {
+        "actionable_checkpoint_count": 4743,
+        "harmful_adjacent_count": 168,
+        "harmful_adjacent_prevalence": 0.03542061986084757,
+        "harmful_item_count": 127,
+        "item_any_harmful_rate": 0.254,
+        "item_count": 500,
+        "trajectory_any_harmful_rate": 0.161,
+        "trajectory_count": 1000
+      },
+      "five_seed_summary": {
+        "damage_predictability": {
+          "auprc": {
+            "max": 0.06298054869741915,
+            "mean": 0.059232031357473736,
+            "min": 0.05737420627310859,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.002182280687197317,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "auroc": {
+            "max": 0.6731628935727296,
+            "mean": 0.6649864689045016,
+            "min": 0.6540372105126203,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.007282867922988466,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "brier": {
+            "max": 0.28985497173161395,
+            "mean": 0.22548086597168063,
+            "min": 0.162405017246994,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.048457365976767613,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "ece_10_bin": {
+            "max": 0.47538129727083395,
+            "mean": 0.4035806042243729,
+            "min": 0.33205482839356737,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.05410026346685243,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevalence": {
+            "max": 0.03542061986084757,
+            "mean": 0.03542061986084757,
+            "min": 0.03542061986084757,
+            "negative_count": 0,
+            "positive_count": 5,
+            "sample_sd": 0.0,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "full_minus_damage_disabled": {
+          "common_evaluation_utility": {
+            "max": 0.17523281250000003,
+            "mean": -0.0019012500000000008,
+            "min": -0.11972578125000002,
+            "negative_count": 4,
+            "positive_count": 1,
+            "sample_sd": 0.10796110222524115,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "correct": {
+            "max": 0.158,
+            "mean": 0.013599999999999998,
+            "min": -0.197,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.13231515408296965,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "negative_flip_incident": {
+            "max": 0.024,
+            "mean": 0.0023999999999999994,
+            "min": -0.033,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 0.02144294755857972,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "premature_stop_error": {
+            "max": 0.187,
+            "mean": -0.013199999999999998,
+            "min": -0.151,
+            "negative_count": 3,
+            "positive_count": 2,
+            "sample_sd": 0.12621489610976985,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "prevented_full_budget_damage": {
+            "max": 0.007,
+            "mean": 0.0004,
+            "min": -0.01,
+            "negative_count": 2,
+            "positive_count": 3,
+            "sample_sd": 0.00650384501660364,
+            "seed_count": 5,
+            "zero_count": 0
+          },
+          "total_tokens": {
+            "max": 340.129,
+            "mean": 18.3056,
+            "min": -455.338,
+            "negative_count": 1,
+            "positive_count": 4,
+            "sample_sd": 292.4979964483518,
+            "seed_count": 5,
+            "zero_count": 0
+          }
+        },
+        "pareto": {
+          "murac-damage-disabled": {
+            "nondominated_seed_count": 5,
+            "rank_summary": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.0,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          },
+          "murac-full": {
+            "nondominated_seed_count": 3,
+            "rank_summary": {
+              "max": 2.0,
+              "mean": 1.4,
+              "min": 1.0,
+              "negative_count": 0,
+              "positive_count": 5,
+              "sample_sd": 0.5477225575051661,
+              "seed_count": 5,
+              "zero_count": 0
+            }
+          }
+        }
+      },
+      "horizon": 4096,
+      "per_seed": {
+        "20260804": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.0134125,
+              "lower": -0.02528068359375,
+              "upper": -0.002117128906250003
+            },
+            "correct": {
+              "estimate": -0.011,
+              "lower": -0.023,
+              "upper": 0.0
+            },
+            "negative_flip_incident": {
+              "estimate": 0.001,
+              "lower": -0.003,
+              "upper": 0.005
+            },
+            "premature_stop_error": {
+              "estimate": 0.013,
+              "lower": 0.003,
+              "upper": 0.024
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.002,
+              "lower": -0.002,
+              "upper": 0.006
+            },
+            "total_tokens": {
+              "estimate": 2.448,
+              "lower": -3.833075,
+              "upper": 8.80005
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 2
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.1248203125,
+              "correct": 0.252,
+              "negative_flip_incident": 0.007,
+              "premature_stop_error": 0.429,
+              "prevented_full_budget_damage": 0.009,
+              "total_tokens": 158.31
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.1114078125,
+              "correct": 0.241,
+              "negative_flip_incident": 0.008,
+              "premature_stop_error": 0.442,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 160.758
+            }
+          }
+        },
+        "20260811": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.019150000000000004,
+              "lower": -0.03956800781250001,
+              "upper": 0.001076601562499996
+            },
+            "correct": {
+              "estimate": 0.066,
+              "lower": 0.046,
+              "upper": 0.087
+            },
+            "negative_flip_incident": {
+              "estimate": 0.009,
+              "lower": 0.004,
+              "upper": 0.015
+            },
+            "premature_stop_error": {
+              "estimate": -0.062,
+              "lower": -0.082,
+              "upper": -0.043
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.004,
+              "lower": -0.002,
+              "upper": 0.012
+            },
+            "total_tokens": {
+              "estimate": 103.232,
+              "lower": 86.974925,
+              "upper": 120.638175
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.1290140625,
+              "correct": 0.235,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.449,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 135.662
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.10986406249999998,
+              "correct": 0.301,
+              "negative_flip_incident": 0.009,
+              "premature_stop_error": 0.387,
+              "prevented_full_budget_damage": 0.016,
+              "total_tokens": 238.894
+            }
+          }
+        },
+        "20260818": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.032450781250000005,
+              "lower": -0.054685585937499996,
+              "upper": -0.010397558593750007
+            },
+            "correct": {
+              "estimate": 0.052,
+              "lower": 0.032,
+              "upper": 0.073
+            },
+            "negative_flip_incident": {
+              "estimate": 0.011,
+              "lower": 0.003,
+              "upper": 0.02
+            },
+            "premature_stop_error": {
+              "estimate": -0.053,
+              "lower": -0.073,
+              "upper": -0.034
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.001,
+              "lower": -0.007,
+              "upper": 0.004
+            },
+            "total_tokens": {
+              "estimate": 101.057,
+              "lower": 89.8563,
+              "upper": 112.21225
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12284375,
+              "correct": 0.26,
+              "negative_flip_incident": 0.004,
+              "premature_stop_error": 0.424,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 173.0
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.09039296875,
+              "correct": 0.312,
+              "negative_flip_incident": 0.015,
+              "premature_stop_error": 0.371,
+              "prevented_full_budget_damage": 0.011,
+              "total_tokens": 274.057
+            }
+          }
+        },
+        "20260825": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": 0.17523281250000003,
+              "lower": 0.13991779296875004,
+              "upper": 0.2105715625
+            },
+            "correct": {
+              "estimate": -0.197,
+              "lower": -0.232,
+              "upper": -0.163
+            },
+            "negative_flip_incident": {
+              "estimate": -0.033,
+              "lower": -0.047,
+              "upper": -0.021
+            },
+            "premature_stop_error": {
+              "estimate": 0.187,
+              "lower": 0.156,
+              "upper": 0.22
+            },
+            "prevented_full_budget_damage": {
+              "estimate": -0.01,
+              "lower": -0.022,
+              "upper": 0.001
+            },
+            "total_tokens": {
+              "estimate": -455.338,
+              "lower": -484.4647,
+              "upper": -426.793775
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 2
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": -0.04591875000000002,
+              "correct": 0.431,
+              "negative_flip_incident": 0.033,
+              "premature_stop_error": 0.263,
+              "prevented_full_budget_damage": 0.022,
+              "total_tokens": 589.336
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.1293140625,
+              "correct": 0.234,
+              "negative_flip_incident": 0.0,
+              "premature_stop_error": 0.45,
+              "prevented_full_budget_damage": 0.012,
+              "total_tokens": 133.998
+            }
+          }
+        },
+        "20260901": {
+          "full_minus_damage_disabled": {
+            "common_evaluation_utility": {
+              "estimate": -0.11972578125000002,
+              "lower": -0.15230568359375002,
+              "upper": -0.08720988281250003
+            },
+            "correct": {
+              "estimate": 0.158,
+              "lower": 0.128,
+              "upper": 0.189
+            },
+            "negative_flip_incident": {
+              "estimate": 0.024,
+              "lower": 0.013,
+              "upper": 0.036
+            },
+            "premature_stop_error": {
+              "estimate": -0.151,
+              "lower": -0.181,
+              "upper": -0.122
+            },
+            "prevented_full_budget_damage": {
+              "estimate": 0.007,
+              "lower": -0.002,
+              "upper": 0.017
+            },
+            "total_tokens": {
+              "estimate": 340.129,
+              "lower": 311.806325,
+              "upper": 369.62629999999996
+            }
+          },
+          "pareto_rank_among_full_disabled_and_fixed_budgets": {
+            "murac-damage-disabled": 1,
+            "murac-full": 1
+          },
+          "primary_operating_points": {
+            "murac-damage-disabled": {
+              "common_evaluation_utility": 0.12673828125,
+              "correct": 0.244,
+              "negative_flip_incident": 0.003,
+              "premature_stop_error": 0.441,
+              "prevented_full_budget_damage": 0.013,
+              "total_tokens": 148.175
+            },
+            "murac-full": {
+              "common_evaluation_utility": 0.007012499999999982,
+              "correct": 0.402,
+              "negative_flip_incident": 0.027,
+              "premature_stop_error": 0.29,
+              "prevented_full_budget_damage": 0.02,
+              "total_tokens": 488.304
+            }
+          }
+        }
+      }
+    }
+  },
+  "manifest": "/root/murac-reviewer-v6-horizon-20260810/configs/experiment/reviewer_v6/horizon_adaptation_v6.yaml",
+  "manifest_sha256": "18df7a2455453cb3d9c631177d6848462795975107601c43c7159c3f487ca559",
+  "orchestration": "/root/murac-reviewer-v6-horizon-results-20260810/orchestrator/orchestration_summary.json",
+  "orchestration_sha256": "7037b8c01f133249c83b26382550380b8463dfeae3cf3a707b45aeffd64bfd6a",
+  "status": "ok",
+  "uncertainty": {
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260804,
+    "evaluation": "item-clustered 95% bootstrap with decoder seeds nested within item",
+    "training": "five frozen seeds summarized by mean, sample SD, min, max, and sign counts"
+  }
+}

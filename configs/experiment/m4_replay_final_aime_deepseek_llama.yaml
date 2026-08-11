@@ -1,0 +1,12 @@
+run_id: murac-m4-replay-final-aime-2024-2025-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/features/merged/feature_manifest.jsonl
+training_report: artifacts/m3/controller-minimal-deepseek-r1-distill-llama-8b/training_report.json
+controller_weights: artifacts/m3/controller-minimal-deepseek-r1-distill-llama-8b/controller.safetensors
+evaluation_split: final_test
+validation_ratio: 0.2
+stop_margin: 0.30
+calibration: {enabled: false}
+fixed_budgets: [128, 256, 512, 1024]
+device: cuda:0
+output_dir: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/murac

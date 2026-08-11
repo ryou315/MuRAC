@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Horizon-adapted learned intervention. Panel c reports full-minus-damage-disabled paired contrasts as the mean [minimum, maximum] over five frozen controller-training seeds at one development-selected common margin. Signs are positive/negative/zero accuracy contrasts; utility uses the frozen $\lambda_c=0.8$ coefficient.}
+\label{tab:horizon-adapted-v6-effects}
+\begingroup
+\setlength{\tabcolsep}{2.4pt}
+\small
+\textbf{c. Learned intervention}\par\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Horizon & $\Delta$accuracy (pp) & $\Delta$tokens & $\Delta$utility & Signs \\
+\midrule
+Qwen & 1024 & $-2.86$ [$-10.80$, $+0.00$] & $-54.0$ [$-218.0$, $+0.0$] & $+0.0160$ [$+0.0000$, $+0.0713$] & 0/2/3 \\
+Qwen & 2048 & $-0.34$ [$-8.80$, $+6.60$] & $-11.3$ [$-162.7$, $+94.9$] & $+0.0067$ [$-0.0096$, $+0.0496$] & 2/3/0 \\
+Qwen & 4096 & $+1.36$ [$-19.70$, $+15.80$] & $+18.3$ [$-455.3$, $+340.1$] & $-0.0019$ [$-0.1197$, $+0.1752$] & 3/2/0 \\
+DeepSeek & 1024 & $+3.62$ [$-14.50$, $+11.50$] & $+32.3$ [$-223.7$, $+123.9$] & $+0.0100$ [$-0.0154$, $+0.0352$] & 4/1/0 \\
+DeepSeek & 2048 & $+6.62$ [$-2.30$, $+16.80$] & $+87.8$ [$-57.9$, $+282.4$] & $-0.0016$ [$-0.0541$, $+0.0270$] & 4/1/0 \\
+DeepSeek & 4096 & $-3.26$ [$-17.70$, $+9.00$] & $-30.6$ [$-194.0$, $+112.3$] & $-0.0084$ [$-0.0346$, $+0.0112$] & 2/3/0 \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}

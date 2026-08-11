@@ -1,0 +1,40 @@
+run_id: murac-systems-v1-qwen3-8b-batch1
+trajectory_records: artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  dtype: bfloat16
+  local_files_only: true
+checkpoints: [128, 256, 512, 1024]
+maximum_reasoning_tokens: 1024
+maximum_finalization_tokens: 32
+finalization_seed: 314159
+sampling:
+  seed: 0
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+item_count: 24
+warmup_item_count: 1
+energy_sample_interval_seconds: 0.02
+replicas: 1
+devices: [cuda:0]
+policies:
+  - {name: fixed-512, kind: fixed, budget: 512}
+  - name: murac
+    kind: murac
+    training_report: artifacts/corrective-v3/training/controller-minimal-qwen3-8b/training_report.json
+    weights: artifacts/corrective-v3/training/controller-minimal-qwen3-8b/controller.safetensors
+    stop_margin: 0.1
+  - name: reforc-c0.8
+    kind: reforc
+    training_report: artifacts/corrective-v3/training/reforc-train-minimal-qwen3-8b/training_report.json
+    weights: artifacts/corrective-v3/training/reforc-train-minimal-qwen3-8b/reforc.safetensors
+    lambda_cost: 0.8
+  - name: lynx-c0.8
+    kind: lynx
+    training_report: artifacts/corrective-v3/training/lynx-train-minimal-qwen3-8b/training_report.json
+    weights: artifacts/corrective-v3/training/lynx-train-minimal-qwen3-8b/lynx.safetensors
+    threshold: 0.549199640750885
+  - {name: fixed-1024, kind: fixed, budget: 1024}
+output_dir: artifacts/system-v1/qwen3-8b/batch1

@@ -1,0 +1,16 @@
+run_id: murac-m4-reforc-final-aime-2024-2025-qwen3-8b-causal-v3
+trajectory_records: artifacts/final/aime-2024-2025-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/aime-2024-2025-qwen3-8b/feature_manifest.jsonl
+training_report: artifacts/corrective-v3/training/reforc-train-minimal-qwen3-8b/training_report.json
+weights: artifacts/corrective-v3/training/reforc-train-minimal-qwen3-8b/reforc.safetensors
+validation_ratio: 0.2
+evaluation_split: final_test
+lambda_cost:
+- 0.0
+- 0.1
+- 0.2
+- 0.4
+- 0.8
+- 1.6
+device: cuda:0
+output_dir: artifacts/corrective-v3/evaluation/aime-2024-2025-qwen3-8b/reforc

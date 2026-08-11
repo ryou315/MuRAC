@@ -1,0 +1,1125 @@
+{
+  "orderings": {
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260804/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260811/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260818/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260825/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.4/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.6/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.6/preferred": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.8/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/confirmation_corrected/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260804/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260811/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260818/lambda-0.8/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.8/frozen": [
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260825/lambda-0.8/preferred": [
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.4/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.6/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.6/preferred": [
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.8/frozen": [
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "deepseek-r1-distill-llama-8b/math500/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260804/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.6/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260811/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.6/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260818/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.2/frozen": [
+      "murac-full",
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260825/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/confirmation_corrected/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.6/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260804/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260811/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512",
+      "murac-oracle-damage",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260818/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.2/frozen": [
+      "fixed-512",
+      "murac-full",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.8/frozen": [
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260825/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.2/frozen": [
+      "murac-oracle-damage",
+      "murac-full",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.2/preferred": [
+      "murac-oracle-damage",
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.4/frozen": [
+      "murac-oracle-damage",
+      "fixed-512",
+      "murac-full",
+      "murac-damage-disabled",
+      "murac-learned-damage-plugin"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.4/preferred": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "murac-full",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.6/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "fixed-512",
+      "murac-damage-disabled",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.6/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.8/frozen": [
+      "murac-oracle-damage",
+      "murac-learned-damage-plugin",
+      "murac-damage-disabled",
+      "fixed-512",
+      "murac-full"
+    ],
+    "qwen3-8b/math500/seed-20260901/lambda-0.8/preferred": [
+      "murac-damage-disabled",
+      "murac-full",
+      "murac-learned-damage-plugin",
+      "murac-oracle-damage",
+      "fixed-512"
+    ]
+  },
+  "status": "ok"
+}

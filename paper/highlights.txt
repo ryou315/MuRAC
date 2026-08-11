@@ -1,0 +1,5 @@
+Harmful-continuation incidence persists through 4096-token horizons.
+Adjacent-transition harmful-event prevalence remains 2.43--3.54%.
+A retrospective oracle improves matched-token accuracy in every seed.
+Learned damage control lacks a directionally consistent matched gain.
+Utility rankings change with the declared token-cost preference.

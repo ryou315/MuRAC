@@ -1,0 +1,1453 @@
+{
+  "analysis_code_commit": "80396c53d3b0e43c713275db0790f8f251e2e78e",
+  "margin_experiment_code_commit": "80396c53d3b0e43c713275db0790f8f251e2e78e",
+  "margin_manifest_sha256": "ce43ab82ab0409d819c3757b49aab12fb3535fab68c7833d0fce0401768ec82e",
+  "near_optimal_utility_tolerance": 0.01,
+  "primary_operating_points_unchanged": true,
+  "results": {
+    "deepseek-r1-distill-llama-8b": {
+      "murac-damage-disabled": {
+        "best_margin_summary": {
+          "max": 0.0,
+          "mean": -0.5,
+          "min": -1.0,
+          "sample_sd": 0.5
+        },
+        "distinct_best_margins": [
+          -1.0,
+          -0.5,
+          0.0
+        ],
+        "frozen_near_optimal_seed_count": 0,
+        "frozen_primary_margin": 0.5,
+        "frozen_utility_regret_summary": {
+          "max": 0.22681874999999996,
+          "mean": 0.21053703124999998,
+          "min": 0.1988656250000001,
+          "sample_sd": 0.014257600315201914
+        },
+        "per_seed": {
+          "20260804": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260804/attempt-20260809T045728Z-1946354",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.314,
+                "margin": 0.0,
+                "negative_flip": 0.019,
+                "total_tokens": 465.41,
+                "utility": -0.05910156250000003
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1990265625,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260811": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260811/attempt-20260809T045911Z-1994988",
+            "best": {
+              "accuracy": 0.223,
+              "margin": 0.0,
+              "negative_flip": 0.007,
+              "total_tokens": 268.033,
+              "utility": 0.010099218749999975
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.223,
+                "margin": 0.0,
+                "negative_flip": 0.007,
+                "total_tokens": 268.033,
+                "utility": 0.010099218749999975
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.22528984374999997,
+            "near_optimal_margins": [
+              0.0
+            ]
+          },
+          "20260818": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260818/attempt-20260809T050054Z-2045183",
+            "best": {
+              "accuracy": 0.239,
+              "margin": 0.0,
+              "negative_flip": 0.006,
+              "total_tokens": 287.196,
+              "utility": 0.011628124999999965
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.239,
+                "margin": 0.0,
+                "negative_flip": 0.006,
+                "total_tokens": 287.196,
+                "utility": 0.011628124999999965
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.22681874999999996,
+            "near_optimal_margins": [
+              0.0
+            ]
+          },
+          "20260825": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260825/attempt-20260809T050238Z-2094310",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.342,
+                "margin": 0.0,
+                "negative_flip": 0.017,
+                "total_tokens": 518.84,
+                "utility": -0.07184375000000004
+              },
+              {
+                "accuracy": 0.471,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 854.438,
+                "utility": -0.2150296875000001
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.471,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 854.438,
+              "utility": -0.2150296875000001
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1988656250000001,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260901": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-damage-disabled/seed-20260901/attempt-20260809T050421Z-2142958",
+            "best": {
+              "accuracy": 0.112,
+              "margin": -0.5,
+              "negative_flip": 0.0,
+              "total_tokens": 159.368,
+              "utility": -0.012506249999999997
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.112,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 159.368,
+                "utility": -0.012506249999999997
+              },
+              {
+                "accuracy": 0.468,
+                "margin": 0.0,
+                "negative_flip": 0.035,
+                "total_tokens": 845.645,
+                "utility": -0.21016015625000006
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.202684375,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          }
+        },
+        "seed_count": 5
+      },
+      "murac-full": {
+        "best_margin_summary": {
+          "max": -1.0,
+          "mean": -1.0,
+          "min": -1.0,
+          "sample_sd": 0.0
+        },
+        "distinct_best_margins": [
+          -1.0
+        ],
+        "frozen_near_optimal_seed_count": 0,
+        "frozen_primary_margin": 0.5,
+        "frozen_utility_regret_summary": {
+          "max": 0.1990265625,
+          "mean": 0.17644203125,
+          "min": 0.08610390624999997,
+          "sample_sd": 0.05050054711496831
+        },
+        "per_seed": {
+          "20260804": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-full/seed-20260804/attempt-20260809T044848Z-1701851",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.423,
+                "margin": 0.0,
+                "negative_flip": 0.03,
+                "total_tokens": 767.541,
+                "utility": -0.1916414062500001
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1990265625,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260811": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-full/seed-20260811/attempt-20260809T045034Z-1750516",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.366,
+                "margin": 0.0,
+                "negative_flip": 0.021,
+                "total_tokens": 578.439,
+                "utility": -0.09640546874999999
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1990265625,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260818": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-full/seed-20260818/attempt-20260809T045218Z-1799182",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.382,
+                "margin": 0.0,
+                "negative_flip": 0.024,
+                "total_tokens": 596.946,
+                "utility": -0.09636406250000006
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1990265625,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260825": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-full/seed-20260825/attempt-20260809T045400Z-1847839",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.31,
+                "margin": 0.0,
+                "negative_flip": 0.028,
+                "total_tokens": 529.718,
+                "utility": -0.11784218750000001
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 0.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.473,
+              "margin": 0.5,
+              "negative_flip": 0.037,
+              "total_tokens": 857.204,
+              "utility": -0.215190625
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.1990265625,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260901": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/deepseek-r1-distill-llama-8b/murac-full/seed-20260901/attempt-20260809T045543Z-1896495",
+            "best": {
+              "accuracy": 0.106,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 156.37,
+              "utility": -0.016164062500000007
+            },
+            "curve": [
+              {
+                "accuracy": 0.106,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.106,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 156.37,
+                "utility": -0.016164062500000007
+              },
+              {
+                "accuracy": 0.18,
+                "margin": 0.0,
+                "negative_flip": 0.009,
+                "total_tokens": 248.805,
+                "utility": -0.018878906250000018
+              },
+              {
+                "accuracy": 0.387,
+                "margin": 0.5,
+                "negative_flip": 0.027,
+                "total_tokens": 608.983,
+                "utility": -0.10226796874999998
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.0,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              },
+              {
+                "accuracy": 0.473,
+                "margin": 1.5,
+                "negative_flip": 0.037,
+                "total_tokens": 857.204,
+                "utility": -0.215190625
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.387,
+              "margin": 0.5,
+              "negative_flip": 0.027,
+              "total_tokens": 608.983,
+              "utility": -0.10226796874999998
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.08610390624999997,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5,
+              0.0
+            ]
+          }
+        },
+        "seed_count": 5
+      }
+    },
+    "qwen3-8b": {
+      "murac-damage-disabled": {
+        "best_margin_summary": {
+          "max": -1.0,
+          "mean": -1.0,
+          "min": -1.0,
+          "sample_sd": 0.0
+        },
+        "distinct_best_margins": [
+          -1.0
+        ],
+        "frozen_near_optimal_seed_count": 0,
+        "frozen_primary_margin": 0.0,
+        "frozen_utility_regret_summary": {
+          "max": 0.21290937500000007,
+          "mean": 0.15880578125000003,
+          "min": 0.10680781249999997,
+          "sample_sd": 0.03760408566617549
+        },
+        "per_seed": {
+          "20260804": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260804/attempt-20260809T043958Z-1458547",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.24,
+                "margin": -0.5,
+                "negative_flip": 0.003,
+                "total_tokens": 146.72,
+                "utility": 0.12387499999999999
+              },
+              {
+                "accuracy": 0.364,
+                "margin": 0.0,
+                "negative_flip": 0.029,
+                "total_tokens": 488.463,
+                "utility": -0.03211171875000006
+              },
+              {
+                "accuracy": 0.53,
+                "margin": 0.5,
+                "negative_flip": 0.023,
+                "total_tokens": 883.153,
+                "utility": -0.17146328125000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.364,
+              "margin": 0.0,
+              "negative_flip": 0.029,
+              "total_tokens": 488.463,
+              "utility": -0.03211171875000006
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.16172500000000006,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260811": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260811/attempt-20260809T044144Z-1507213",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.379,
+                "margin": 0.0,
+                "negative_flip": 0.03,
+                "total_tokens": 501.911,
+                "utility": -0.02811796875000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 0.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.379,
+              "margin": 0.0,
+              "negative_flip": 0.03,
+              "total_tokens": 501.911,
+              "utility": -0.02811796875000004
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.15773125000000005,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260818": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260818/attempt-20260809T044329Z-1555873",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.423,
+                "margin": 0.0,
+                "negative_flip": 0.029,
+                "total_tokens": 629.499,
+                "utility": -0.08329609375000006
+              },
+              {
+                "accuracy": 0.544,
+                "margin": 0.5,
+                "negative_flip": 0.032,
+                "total_tokens": 992.49,
+                "utility": -0.24738281250000005
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.423,
+              "margin": 0.0,
+              "negative_flip": 0.029,
+              "total_tokens": 629.499,
+              "utility": -0.08329609375000006
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.21290937500000007,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260825": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260825/attempt-20260809T044516Z-1604521",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.28,
+                "margin": 0.0,
+                "negative_flip": 0.028,
+                "total_tokens": 311.289,
+                "utility": 0.022805468750000016
+              },
+              {
+                "accuracy": 0.479,
+                "margin": 0.5,
+                "negative_flip": 0.023,
+                "total_tokens": 748.827,
+                "utility": -0.11752109375000001
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.28,
+              "margin": 0.0,
+              "negative_flip": 0.028,
+              "total_tokens": 311.289,
+              "utility": 0.022805468750000016
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.10680781249999997,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260901": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-damage-disabled/seed-20260901/attempt-20260809T044702Z-1653176",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.382,
+                "margin": 0.0,
+                "negative_flip": 0.025,
+                "total_tokens": 505.27,
+                "utility": -0.025242187500000002
+              },
+              {
+                "accuracy": 0.532,
+                "margin": 0.5,
+                "negative_flip": 0.024,
+                "total_tokens": 901.082,
+                "utility": -0.18397031250000007
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.382,
+              "margin": 0.0,
+              "negative_flip": 0.025,
+              "total_tokens": 505.27,
+              "utility": -0.025242187500000002
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.15485546875,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          }
+        },
+        "seed_count": 5
+      },
+      "murac-full": {
+        "best_margin_summary": {
+          "max": -1.0,
+          "mean": -1.0,
+          "min": -1.0,
+          "sample_sd": 0.0
+        },
+        "distinct_best_margins": [
+          -1.0
+        ],
+        "frozen_near_optimal_seed_count": 0,
+        "frozen_primary_margin": 0.0,
+        "frozen_utility_regret_summary": {
+          "max": 0.16848125000000003,
+          "mean": 0.14799203125000004,
+          "min": 0.12774609375,
+          "sample_sd": 0.01502411815727661
+        },
+        "per_seed": {
+          "20260804": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260804/attempt-20260809T043111Z-1214265",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.35,
+                "margin": 0.0,
+                "negative_flip": 0.028,
+                "total_tokens": 445.819,
+                "utility": -0.012296093750000058
+              },
+              {
+                "accuracy": 0.539,
+                "margin": 0.5,
+                "negative_flip": 0.034,
+                "total_tokens": 986.917,
+                "utility": -0.24902890625000007
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.35,
+              "margin": 0.0,
+              "negative_flip": 0.028,
+              "total_tokens": 445.819,
+              "utility": -0.012296093750000058
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.14190937500000006,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260811": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260811/attempt-20260809T043256Z-1262927",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.305,
+                "margin": 0.0,
+                "negative_flip": 0.027,
+                "total_tokens": 370.73,
+                "utility": 0.0018671874999999904
+              },
+              {
+                "accuracy": 0.529,
+                "margin": 0.5,
+                "negative_flip": 0.035,
+                "total_tokens": 960.795,
+                "utility": -0.23912109374999996
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.305,
+              "margin": 0.0,
+              "negative_flip": 0.027,
+              "total_tokens": 370.73,
+              "utility": 0.0018671874999999904
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.12774609375,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260818": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260818/attempt-20260809T043442Z-1311571",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.36,
+                "margin": 0.0,
+                "negative_flip": 0.027,
+                "total_tokens": 466.822,
+                "utility": -0.018204687500000025
+              },
+              {
+                "accuracy": 0.52,
+                "margin": 0.5,
+                "negative_flip": 0.033,
+                "total_tokens": 922.925,
+                "utility": -0.21753515625000003
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.36,
+              "margin": 0.0,
+              "negative_flip": 0.027,
+              "total_tokens": 466.822,
+              "utility": -0.018204687500000025
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.14781796875000003,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260825": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260825/attempt-20260809T043627Z-1360213",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.391,
+                "margin": 0.0,
+                "negative_flip": 0.029,
+                "total_tokens": 513.142,
+                "utility": -0.024392187500000037
+              },
+              {
+                "accuracy": 0.537,
+                "margin": 0.5,
+                "negative_flip": 0.039,
+                "total_tokens": 1027.731,
+                "utility": -0.28541484375
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.391,
+              "margin": 0.0,
+              "negative_flip": 0.029,
+              "total_tokens": 513.142,
+              "utility": -0.024392187500000037
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.15400546875000004,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          },
+          "20260901": {
+            "attempt": "/root/murac-reviewer-v5-results-20260809/margin-stability/qwen3-8b/murac-full/seed-20260901/attempt-20260809T043813Z-1409765",
+            "best": {
+              "accuracy": 0.234,
+              "margin": -1.0,
+              "negative_flip": 0.0,
+              "total_tokens": 133.615,
+              "utility": 0.12961328125
+            },
+            "curve": [
+              {
+                "accuracy": 0.234,
+                "margin": -1.0,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.234,
+                "margin": -0.5,
+                "negative_flip": 0.0,
+                "total_tokens": 133.615,
+                "utility": 0.12961328125
+              },
+              {
+                "accuracy": 0.403,
+                "margin": 0.0,
+                "negative_flip": 0.028,
+                "total_tokens": 547.671,
+                "utility": -0.03886796875000002
+              },
+              {
+                "accuracy": 0.532,
+                "margin": 0.5,
+                "negative_flip": 0.029,
+                "total_tokens": 940.04,
+                "utility": -0.21690625000000002
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.0,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              },
+              {
+                "accuracy": 0.536,
+                "margin": 1.5,
+                "negative_flip": 0.04,
+                "total_tokens": 1029.069,
+                "utility": -0.28796015625000004
+              }
+            ],
+            "frozen": {
+              "accuracy": 0.403,
+              "margin": 0.0,
+              "negative_flip": 0.028,
+              "total_tokens": 547.671,
+              "utility": -0.03886796875000002
+            },
+            "frozen_is_near_optimal": false,
+            "frozen_utility_regret": 0.16848125000000003,
+            "near_optimal_margins": [
+              -1.0,
+              -0.5
+            ]
+          }
+        },
+        "seed_count": 5
+      }
+    }
+  },
+  "seed_manifest_sha256": "b4cd1e51fd8d2c69faf82997366a25d3461a0358b0f8e07c32a35c09d0c0c8fe",
+  "selection_rule": {
+    "primary": "maximum_common_evaluation_utility",
+    "tie_breakers": [
+      "maximum_accuracy",
+      "minimum_total_tokens",
+      "minimum_negative_flip",
+      "minimum_margin"
+    ]
+  },
+  "status": "ok"
+}

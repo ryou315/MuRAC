@@ -1,0 +1,11 @@
+run_id: murac-m4-baselines-final-math500-qwen3-8b
+trajectory_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/m3/features-minimal-qwen3-8b/merged/feature_manifest.jsonl
+evaluation_trajectory_records: artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl
+evaluation_feature_manifest: artifacts/final/math500-qwen3-8b/features/merged/feature_manifest.jsonl
+evaluation_split: final_test
+validation_ratio: 0.2
+lambda_cost: 0.8
+lambda_damage: 0.5
+seed: 20260804
+output_dir: artifacts/final/math500-qwen3-8b/baselines

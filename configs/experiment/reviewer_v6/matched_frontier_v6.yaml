@@ -1,0 +1,115 @@
+schema_version: 1
+analysis_id: murac-reviewer-v6-matched-frontier
+frozen_before_outcomes: true
+analysis_role: post_hoc_descriptive_frontier_analysis_not_policy_selection
+oracle_protocol: configs/experiment/reviewer_v6/oracle_damage_v6.yaml
+input_root: /root/murac-reviewer-v6-results-20260810/oracle-damage
+output_root: /root/murac-reviewer-v6-results-20260810/matched-frontier
+
+models:
+  - qwen3-8b
+  - deepseek-r1-distill-llama-8b
+cohorts:
+  - math500
+  - confirmation_corrected
+controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+primary_controllers:
+  - murac-full
+  - murac-damage-disabled
+  - murac-oracle-damage
+supplemental_controllers:
+  - murac-learned-damage-plugin
+  - fixed-512
+
+curve_preprocessing:
+  use_only_observed_deterministic_points: true
+  collapse_identical_stop_signatures: true
+  equal_token_tie_break:
+    - higher_accuracy
+    - lower_negative_flip_rate
+    - lower_premature_stop_rate
+    - lexicographically_smaller_signature_sha256
+  extrapolation: forbidden
+  deterministic_interpolation: forbidden
+
+matched_token:
+  overlap_scope: intersection_across_primary_controllers_and_all_training_seeds_within_model_cohort
+  target_rule: [overlap_25_percent, overlap_50_percent, overlap_75_percent]
+  observed_point_rule: nearest_mean_total_tokens
+  tie_break:
+    - smaller_absolute_token_distance
+    - lower_mean_total_tokens
+    - higher_accuracy
+    - lexicographically_smaller_signature_sha256
+  caliper: max_1_token_or_0.5_percent_of_target
+  unmatched_action: report_na
+  supplemental_fixed_512: report_only_when_within_the_same_caliper
+
+matched_accuracy:
+  overlap_scope: intersection_across_primary_controllers_and_all_training_seeds_within_model_cohort
+  target_grid_step: 0.05
+  include_overlap_endpoints: true
+  point_rule: minimum_mean_total_tokens_with_accuracy_at_least_target
+  tie_break:
+    - lower_mean_total_tokens
+    - higher_accuracy
+    - lower_negative_flip_rate
+    - lexicographically_smaller_signature_sha256
+  extrapolation: forbidden
+  interpretation: retrospective_descriptive_inversion
+
+pareto:
+  objectives:
+    accuracy: maximize
+    mean_total_tokens: minimize
+  strict_dominance: >-
+    A point dominates B only when its accuracy is no lower and its mean total
+    tokens are no higher, with at least one strict inequality.
+  identical_points: shared_frontier_contribution
+  report:
+    - observed_point_count
+    - nondominated_point_count
+    - accuracy_range
+    - token_range
+    - controller_frontier_contribution
+    - pairwise_dominance_relationships
+
+paired_inference:
+  unit: item
+  decoder_seeds: nested_within_item
+  controller_training_seed_handling: separate_then_mean_sd_min_max_and_sign_counts
+  selected_operating_points:
+    matched_token: overlap_50_percent
+    matched_accuracy: median_of_the_predeclared_common_accuracy_grid
+  metrics:
+    - correct
+    - total_tokens
+    - negative_flip_incident
+    - premature_stop_error
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260804
+  confidence_level: 0.95
+  exact_correctness_sensitivity: mcnemar_on_trajectory_pairs_labeled_sensitivity_only
+  multiple_comparison_adjustment: holm_within_each_prespecified_metric_family
+
+required_comparisons:
+  - murac-oracle-damage_vs_murac-damage-disabled
+  - murac-oracle-damage_vs_murac-full
+  - murac-full_vs_murac-damage-disabled
+
+required_exports:
+  - matched_token_summary.csv
+  - matched_accuracy_summary.csv
+  - pareto_summary.json
+  - matched_policy_rows.jsonl
+  - matched_frontier_report.json
+  - input_output_sha256.json
+
+fail_closed_checks:
+  - identical_item_seed_support_within_each_paired_comparison
+  - no_margin_point_treated_as_an_independent_statistical_sample
+  - no_training_seed_pooled_with_items_or_decoder_seeds
+  - no_target_outside_common_observed_overlap
+  - every_selected_point_has_a_reconstructable_stop_signature
+  - duplicated_fixed_budget_rows_are_removed_by_item_seed_method
+  - all_outputs_are_traceable_to_oracle_protocol_and_score_hashes

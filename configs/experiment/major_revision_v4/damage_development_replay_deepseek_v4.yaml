@@ -1,0 +1,20 @@
+run_id: murac-major-revision-v4-damage-development-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/corrective-v3/features/development-deepseek-r1-distill-llama-8b/feature_manifest.jsonl
+training_report: unused
+controller_weights: unused
+evaluation_split: validation
+validation_ratio: 0.2
+calibration:
+  enabled: true
+  stop_margins: [0.0, 0.02, 0.05, 0.10, 0.20, 0.30, 0.50]
+  lambda_cost: 0.8
+  lambda_damage: 0.5
+  utility_tolerance: 0.01
+  cost_mode: fixed_budget_normalized
+  fixed_budget_tokens: 1024.0
+operating_curve:
+  stop_margins: [-1.0, -0.5, -0.3, -0.2, -0.1, -0.05, 0.0, 0.02, 0.05, 0.10, 0.20, 0.30, 0.50, 0.75, 1.0]
+fixed_budgets: [128, 256, 512, 1024]
+device: cuda:1
+output_dir: ${MURAC_OUTPUT_ROOT}/development-deepseek/base

@@ -1,0 +1,136 @@
+{
+  "backend": "Python/matplotlib only",
+  "current_source_copies": [
+    {
+      "path": "paper/figures/figure3_policy_frontiers_source.csv",
+      "sha256": "20c38fe4a3d4ca571748fe05631d18562843e0a9dcef099b4c006b7a23703554"
+    }
+  ],
+  "curve_group_count": 24,
+  "interval": "item-clustered percentile bootstrap stored in source",
+  "line_semantics": "Lines connect ordered prespecified grid points and do not imply interpolation between policies.",
+  "main_panel_count": 4,
+  "outputs": [
+    {
+      "bytes": 219201,
+      "path": "paper/figures/figure3_policy_frontiers.svg",
+      "sha256": "5265a8a5ba5d014971a79c04c35a87533a7f863ba14b60c2d2bd677d300ee8c6"
+    },
+    {
+      "bytes": 45477,
+      "path": "paper/figures/figure3_policy_frontiers.pdf",
+      "sha256": "73e32c8bbece791fa42cebf16dc24c60097fddccfb1e8d5dab9532efbe0a6185"
+    },
+    {
+      "bytes": 295400,
+      "path": "paper/figures/figure3_policy_frontiers.png",
+      "sha256": "fc63615ba13db33375ec145c87f47e7072da58263c00ad0e510e8051d0a2f371"
+    },
+    {
+      "bytes": 1264790,
+      "path": "paper/figures/figure3_policy_frontiers.tiff",
+      "sha256": "aaafef509e2ec746bbc18b52b6f6e9b36cb9fc8f16c2c25c1e9babf59bad3455"
+    },
+    {
+      "bytes": 109847,
+      "path": "paper/figures/supplement_curve_murac_open_loop.svg",
+      "sha256": "1acfdccb5a617e94c9cae4dd41edf2fc277a166916e0e0ffe00751da54641068"
+    },
+    {
+      "bytes": 32644,
+      "path": "paper/figures/supplement_curve_murac_open_loop.pdf",
+      "sha256": "62b9782235cf6d792657a82abfda6d9d17ad9eb7a5bf50f39e1d47f35f7164e4"
+    },
+    {
+      "bytes": 182039,
+      "path": "paper/figures/supplement_curve_murac_open_loop.png",
+      "sha256": "08340400d3a7e893e8d3f8f44edf1fc3ec85170eae4f59604bc96e12cec8c97e"
+    },
+    {
+      "bytes": 71115,
+      "path": "paper/figures/supplement_curve_reforc_shared_forecaster.svg",
+      "sha256": "c9d9ad9d3183622fe519f490cd334ca30decdf2a39c115220fe1e95f863dccde"
+    },
+    {
+      "bytes": 27087,
+      "path": "paper/figures/supplement_curve_reforc_shared_forecaster.pdf",
+      "sha256": "450dfbacba2b7803f3b6ea9777a03ce0fa7547617228408ee9f2adfab3af9379"
+    },
+    {
+      "bytes": 172664,
+      "path": "paper/figures/supplement_curve_reforc_shared_forecaster.png",
+      "sha256": "75452285704fd29d542a53ab06b4d93e889ad9c6df1af3d625cabce987b4b449"
+    },
+    {
+      "bytes": 57759,
+      "path": "paper/figures/supplement_curve_lynx_fixed_probe.svg",
+      "sha256": "cd157d4879583db19473988492208af2d698999fbcb23682d06bb422bf49d874"
+    },
+    {
+      "bytes": 26487,
+      "path": "paper/figures/supplement_curve_lynx_fixed_probe.pdf",
+      "sha256": "bd2d8c949819d9e32c1ba302130cf822b484bf043c2fddc381a8c84420f74d97"
+    },
+    {
+      "bytes": 166450,
+      "path": "paper/figures/supplement_curve_lynx_fixed_probe.png",
+      "sha256": "388027e1a0ac1b2451cb1e42318a9243914a9b82ede7c87f7c6ddb72247b9ea3"
+    },
+    {
+      "bytes": 71134,
+      "path": "paper/figures/supplement_curve_terminator_checkpoint_adaptation.svg",
+      "sha256": "c2e29fab4476e782d2049b194ca45e36fc7ac5d9d2b030edf57ffe8a33cfd3e2"
+    },
+    {
+      "bytes": 27340,
+      "path": "paper/figures/supplement_curve_terminator_checkpoint_adaptation.pdf",
+      "sha256": "8adee7ca10f8e9fb10f31d8e41a29f544dcb04a3e5f1d407c6d6f794915704c8"
+    },
+    {
+      "bytes": 169642,
+      "path": "paper/figures/supplement_curve_terminator_checkpoint_adaptation.png",
+      "sha256": "6fd2c1d3ebc7a29a7fd792f18fb865d8e8a91a06a5b9855a430090a44aee24cb"
+    },
+    {
+      "bytes": 53364,
+      "path": "paper/figures/supplement_curve_conformal_fixed_probe.svg",
+      "sha256": "a3a4a0fd26ceab52365e856d8ae1631fddae7cbef25d9cc674be93b4112a751d"
+    },
+    {
+      "bytes": 27346,
+      "path": "paper/figures/supplement_curve_conformal_fixed_probe.pdf",
+      "sha256": "f3ebfaa18668fdc88e2adfcc2f8fb9a6bb704b7148e573ddbe05db9590b0cf3b"
+    },
+    {
+      "bytes": 151199,
+      "path": "paper/figures/supplement_curve_conformal_fixed_probe.png",
+      "sha256": "94f886c090db8be0efeaf471818a82b001789e2782053956905964bac17c7e18"
+    },
+    {
+      "bytes": 53410,
+      "path": "paper/figures/supplement_curve_learnstop_scalar.svg",
+      "sha256": "0d6cc3f907ff92d2a6b75841ac6d5985dd8ce301d00fc000997cce5244cb785f"
+    },
+    {
+      "bytes": 25724,
+      "path": "paper/figures/supplement_curve_learnstop_scalar.pdf",
+      "sha256": "0e802289a3a2e6b73dfebe2c954d0cb859381bea9fcbe2483afb97942a436e4e"
+    },
+    {
+      "bytes": 144281,
+      "path": "paper/figures/supplement_curve_learnstop_scalar.png",
+      "sha256": "094b28f0fddccbc118386ff65df630241bdcc6a20b989979142542ccdeb3ebb3"
+    },
+    {
+      "bytes": 256826,
+      "path": "paper/figures/figure3_policy_frontiers_source.csv",
+      "sha256": "20c38fe4a3d4ca571748fe05631d18562843e0a9dcef099b4c006b7a23703554"
+    }
+  ],
+  "point_count": 136,
+  "selected_point_count": 24,
+  "source": "paper/source_data/current/all_learned_policy_operating_curves_v5.csv",
+  "source_sha256": "20c38fe4a3d4ca571748fe05631d18562843e0a9dcef099b4c006b7a23703554",
+  "status": "pass",
+  "supplement_figure_count": 6
+}

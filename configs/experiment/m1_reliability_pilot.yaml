@@ -1,0 +1,17 @@
+run_id: murac-m1-reliability-pilot-qwen3-8b
+input_records: artifacts/m1/label-pilot-qwen3-8b/merged/m1_records.jsonl
+model:
+  id: Qwen/Qwen3-8B
+  revision: b968826d9c46dd6066d109eabc6255188de91218
+  device: cuda:0
+  dtype: bfloat16
+  local_files_only: true
+generation:
+  max_finalization_tokens: 32
+  finalization_seed: 314159
+  temperature: 0.6
+  top_p: 0.95
+reliability:
+  prefix_limit: 200
+  rollout_seeds: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007]
+output_dir: artifacts/m1/reliability-pilot-qwen3-8b/default

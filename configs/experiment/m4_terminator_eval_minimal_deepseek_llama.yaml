@@ -1,0 +1,11 @@
+run_id: murac-m4-terminator-eval-minimal-deepseek-r1-distill-llama-8b
+trajectory_records: artifacts/m1/minimal-deepseek-r1-distill-llama-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/m3/features-minimal-deepseek-r1-distill-llama-8b/merged/feature_manifest.jsonl
+training_report: artifacts/m4/terminator-train-minimal-deepseek-r1-distill-llama-8b/training_report.json
+weights: artifacts/m4/terminator-train-minimal-deepseek-r1-distill-llama-8b/terminator.safetensors
+validation_ratio: 0.2
+evaluation_split: validation
+threshold: [0.5, 0.7, 0.9]
+window: [1, 2]
+device: cuda:0
+output_dir: artifacts/m4/terminator-eval-minimal-deepseek-r1-distill-llama-8b

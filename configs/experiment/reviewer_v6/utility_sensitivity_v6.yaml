@@ -1,0 +1,69 @@
+schema_version: 1
+analysis_id: murac-reviewer-v6-utility-sensitivity
+frozen_before_outcomes: true
+analysis_role: preference_sensitivity_not_final_test_retuning
+oracle_protocol: configs/experiment/reviewer_v6/oracle_damage_v6.yaml
+input_root: /root/murac-reviewer-v6-results-20260810/oracle-damage
+output_root: /root/murac-reviewer-v6-results-20260810/utility-sensitivity
+
+utility:
+  formula: accuracy_minus_lambda_token_times_mean_total_tokens_over_1024_minus_0.5_times_negative_flip_rate
+  token_denominator: 1024.0
+  lambda_token: [0.2, 0.4, 0.6, 0.8]
+  lambda_damage: 0.5
+
+models:
+  - qwen3-8b
+  - deepseek-r1-distill-llama-8b
+cohorts:
+  - math500
+  - confirmation_corrected
+controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+controllers:
+  primary:
+    - murac-full
+    - murac-damage-disabled
+    - murac-oracle-damage
+  supplemental:
+    - murac-learned-damage-plugin
+    - fixed-512
+
+analysis_families:
+  frozen_primary_margin:
+    qwen3-8b: 0.0
+    deepseek-r1-distill-llama-8b: 0.5
+    action: recompute_utility_and_controller_ordering_without_changing_policy
+  frozen_grid_preference:
+    margins: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5]
+    role: post_hoc_preference_sensitivity
+    selection_order:
+      - maximum_utility
+      - maximum_accuracy
+      - minimum_mean_total_tokens
+      - minimum_negative_flip_rate
+      - maximum_margin
+
+training_seed_handling:
+  analyze_each_seed_separately: true
+  summaries:
+    - mean
+    - sample_sd
+    - min
+    - max
+    - positive_negative_zero_ordering_counts
+  pooling_with_items_or_decoder_seeds: forbidden
+
+required_exports:
+  - frozen_margin_utility.csv
+  - preferred_margin_utility.csv
+  - utility_ordering.json
+  - utility_sensitivity_report.json
+  - input_output_sha256.json
+
+fail_closed_checks:
+  - lambda_0.8_reproduces_the_v5_common_utility_formula
+  - only_the_frozen_margin_grid_can_select_a_preferred_margin
+  - primary_v5_margins_are_never_changed
+  - oracle_is_labeled_retrospective_in_every_output
+  - fixed_512_is_deduplicated_before_ordering
+  - no_test_selected_margin_is_presented_as_a_deployed_policy

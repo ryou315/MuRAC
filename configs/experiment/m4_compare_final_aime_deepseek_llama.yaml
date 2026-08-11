@@ -1,0 +1,15 @@
+run_id: murac-m4-compare-final-aime-2024-2025-deepseek-r1-distill-llama-8b
+policy_files:
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/murac/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/reforc/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/lynx/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/terminator/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/conformal-thinking/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/learnstop/policy_rows.jsonl
+  - artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/baselines/baseline_rows.jsonl
+reference_method: murac-action-value
+baseline_methods: [reforc-c0.8, lynx-c0.8, terminator-t0.9-w2, conformal-thinking-balanced, learnstop-a0.15, fixed-512, lexical-repetition]
+metrics: [correct, total_tokens, negative_flip_incident, premature_stop_error]
+bootstrap_resamples: 10000
+bootstrap_seed: 20260804
+output_file: artifacts/final/aime-2024-2025-deepseek-r1-distill-llama-8b/primary_comparison.json

@@ -1,0 +1,2 @@
+Existence, predictability, and exploitability are reported separately.
+No layer is used as a proxy for either of the other two.

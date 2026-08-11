@@ -1,0 +1,116 @@
+{
+  "analysis_role": "retrospective_clairvoyant_positive_control_not_deployable",
+  "base_model_generation_invoked": false,
+  "code_commit": "d452d750196a4a1c4d6ffeaa96106e21c7f13d5d",
+  "device": "cpu",
+  "expected_unit_count": 20,
+  "output_root": "/root/murac-reviewer-v6-results-20260810-rerun1/oracle-damage",
+  "protocol": "/root/murac-reviewer-v6-run2-20260810/configs/experiment/reviewer_v6/oracle_damage_v6.yaml",
+  "protocol_sha256": "2bfee0be9dc171c772cce12b140d4c9fc755363013414a69d797c6712ce0c360",
+  "status": "armed",
+  "torch_threads_per_worker": 1,
+  "units": [
+    {
+      "cohort": "math500",
+      "model": "qwen3-8b",
+      "training_seed": 20260804
+    },
+    {
+      "cohort": "math500",
+      "model": "qwen3-8b",
+      "training_seed": 20260811
+    },
+    {
+      "cohort": "math500",
+      "model": "qwen3-8b",
+      "training_seed": 20260818
+    },
+    {
+      "cohort": "math500",
+      "model": "qwen3-8b",
+      "training_seed": 20260825
+    },
+    {
+      "cohort": "math500",
+      "model": "qwen3-8b",
+      "training_seed": 20260901
+    },
+    {
+      "cohort": "math500",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260804
+    },
+    {
+      "cohort": "math500",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260811
+    },
+    {
+      "cohort": "math500",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260818
+    },
+    {
+      "cohort": "math500",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260825
+    },
+    {
+      "cohort": "math500",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260901
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "qwen3-8b",
+      "training_seed": 20260804
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "qwen3-8b",
+      "training_seed": 20260811
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "qwen3-8b",
+      "training_seed": 20260818
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "qwen3-8b",
+      "training_seed": 20260825
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "qwen3-8b",
+      "training_seed": 20260901
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260804
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260811
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260818
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260825
+    },
+    {
+      "cohort": "confirmation_corrected",
+      "model": "deepseek-r1-distill-llama-8b",
+      "training_seed": 20260901
+    }
+  ],
+  "v5_root": "/root/murac-reviewer-v5-results-20260809",
+  "workers": 8
+}

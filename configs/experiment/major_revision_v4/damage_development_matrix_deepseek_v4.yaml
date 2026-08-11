@@ -1,0 +1,24 @@
+run_id: murac-major-revision-v4-damage-matrix-deepseek-r1-distill-llama-8b
+base_training_config: configs/experiment/major_revision_v4/m3_controller_deepseek_v4.yaml
+base_evaluation_config: configs/experiment/major_revision_v4/damage_development_replay_deepseek_v4.yaml
+variants:
+  - name: damage-full
+    purpose: Full controller with damage supervision and damage penalty.
+  - name: damage-head-off
+    purpose: Remove damage-head supervision while retaining the decision penalty.
+    training_overrides:
+      loss_weights:
+        damage: 0.0
+  - name: damage-penalty-off
+    purpose: Remove the decision penalty while retaining damage-head supervision.
+    training_overrides:
+      utility:
+        lambda_damage: 0.0
+  - name: damage-both-off
+    purpose: Remove both damage-head supervision and the decision penalty.
+    training_overrides:
+      utility:
+        lambda_damage: 0.0
+      loss_weights:
+        damage: 0.0
+output_dir: ${MURAC_OUTPUT_ROOT}/development-deepseek/damage-matrix

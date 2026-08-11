@@ -1,0 +1,3 @@
+Training uncertainty: five-seed mean/sample-SD/min/max.
+Evaluation uncertainty: item-clustered 95% interval within each seed.
+See seed_robustness_report.json for sign, rank, and margin stability.

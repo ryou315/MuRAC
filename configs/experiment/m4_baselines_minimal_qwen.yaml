@@ -1,0 +1,9 @@
+run_id: murac-m4-baselines-minimal-qwen3-8b
+trajectory_records: artifacts/m1/minimal-qwen3-8b/merged/m1_records.jsonl
+feature_manifest: artifacts/m3/features-minimal-qwen3-8b/merged/feature_manifest.jsonl
+validation_ratio: 0.2
+lambda_cost: 0.8
+lambda_damage: 0.5
+seed: 20260804
+output_dir: artifacts/m4/baselines-minimal-qwen3-8b
+

@@ -1,0 +1,46 @@
+{
+  "failure_count": 0,
+  "failures": [],
+  "file_count": 628,
+  "gpqa_json_file_count": 0,
+  "policy": {
+    "restricted_gpqa_keys": [
+      "answer",
+      "choices",
+      "correct_answer",
+      "final_answer",
+      "generated_text",
+      "generation",
+      "gold_answer",
+      "options",
+      "problem",
+      "prompt",
+      "question",
+      "reasoning_text",
+      "solution",
+      "stop_answer"
+    ],
+    "restricted_gpqa_path_terms": [
+      "generation",
+      "generations",
+      "m1_records",
+      "prompts",
+      "questions",
+      "raw",
+      "trajectories",
+      "trajectory_records"
+    ],
+    "secret_patterns": [
+      "AWS access key",
+      "Bearer credential",
+      "GitHub access token",
+      "Hugging Face access token",
+      "OpenAI-style secret",
+      "private key material"
+    ]
+  },
+  "root": "C:\\Users\\A\\Documents\\New project 66\\MuRAC_PUBLIC_RELEASE_SNAPSHOT_c2cda3b",
+  "status": "pass",
+  "text_bytes_scanned": 34820479,
+  "text_file_count": 581
+}

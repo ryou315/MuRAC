@@ -1,0 +1,1274 @@
+{
+  "candidate_dataset": {
+    "count": 5000,
+    "key": "math_test_confirmation",
+    "repository": "EleutherAI/hendrycks_math",
+    "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+    "split": "test"
+  },
+  "code_commit": "bb7f880d28bc0c968ad2b569461374b08ca19886",
+  "created_at_utc": "2026-08-09T03:56:28.974257+00:00",
+  "exact_question_overlap_excluded": 500,
+  "exclusion_dataset": {
+    "count": 500,
+    "key": "math500",
+    "repository": "HuggingFaceH4/MATH-500",
+    "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be"
+  },
+  "experiment_id": "murac-reviewer-v5-untouched-confirmation",
+  "items": [
+    {
+      "item_id": "math-confirmation-5eaa31805c90a20276ac",
+      "level": "Level 2",
+      "question_sha256": "5eaa31805c90a20276acf6fa23784787d5859f42e2eed53adf4fe0684bfe29db",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-d45d981b58119e0c313e",
+      "level": "Level 5",
+      "question_sha256": "d45d981b58119e0c313e50df5482a7ff404d2a7650d428dab41264ebc809e630",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-7f7662c26471fae5af2d",
+      "level": "Level 5",
+      "question_sha256": "7f7662c26471fae5af2ddc26278138bfb1b65ccdde12d1622b73544bb14beabd",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-fc91c2faca18e68429a3",
+      "level": "Level 1",
+      "question_sha256": "fc91c2faca18e68429a3ad12d1edcaf5eaa84183506aaf27b8e0c86ab7ced1e1",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-ce394aea7ab37250d261",
+      "level": "Level 2",
+      "question_sha256": "ce394aea7ab37250d261e221055fb1b15cac57be84cf8d564f7da6764b981db2",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-057a444039fade8192f6",
+      "level": "Level 3",
+      "question_sha256": "057a444039fade8192f66b6c6ab2d3d723927d7a2ba26a439d43ffa7c686e00c",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-dce62b9c5b2543c6c57e",
+      "level": "Level 3",
+      "question_sha256": "dce62b9c5b2543c6c57edb107aeb4b00fc95aade5f5c3b4f12d41fd39f5dce50",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-f55dc47b81c18a97d469",
+      "level": "Level 5",
+      "question_sha256": "f55dc47b81c18a97d4694343d3fdead629b998b30c0c5d70be911f7e9496d529",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-479a9edfe2c9224cd2d7",
+      "level": "Level 4",
+      "question_sha256": "479a9edfe2c9224cd2d7fef5324a351d49309e1e949cc3637448bf2f17884ce7",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-2081d8605caa7afcfbb6",
+      "level": "Level 5",
+      "question_sha256": "2081d8605caa7afcfbb6ed214eac0fdbd706f177e2ebfab8ac3a71ec5f95ed6b",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-3cb3960f14fa65ad1d2d",
+      "level": "Level 3",
+      "question_sha256": "3cb3960f14fa65ad1d2df98f9403bd59e7c16f352dfab288434a92f7e30a04f0",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-9b7efaeffa7cbd8d8593",
+      "level": "Level 3",
+      "question_sha256": "9b7efaeffa7cbd8d859374b16f725e78af8edbc5ccbc8187b6c625af3a31a53c",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-46667a0eb79658fa24db",
+      "level": "Level 2",
+      "question_sha256": "46667a0eb79658fa24db7e1b1cd1a14eefb821a8d6e3d486a0a88274077a76eb",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-946f80b15cd46d255aaf",
+      "level": "Level 5",
+      "question_sha256": "946f80b15cd46d255aaffc31283c48a766e7ff73ccde37c37d5498c61dba3355",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-8ddcbbf17f2c9acae104",
+      "level": "Level 5",
+      "question_sha256": "8ddcbbf17f2c9acae10483ffcbdb5a03296d0a192fe27214ddc94a91513fb0f3",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-52e659d6b3f013713bb2",
+      "level": "Level 4",
+      "question_sha256": "52e659d6b3f013713bb200c3f49ece86c846acac3ead42e6946afd69f185db57",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-81827dda9392e5c6f474",
+      "level": "Level 1",
+      "question_sha256": "81827dda9392e5c6f474fd3fa908678b97413e80c3a835040d866db153b8766c",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-1e90c9b5138355ad9d7a",
+      "level": "Level 5",
+      "question_sha256": "1e90c9b5138355ad9d7a68a7297a50410bb31e1fca7e7f45e144066d0b778782",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-08b4a1296a4f59ed85ca",
+      "level": "Level 2",
+      "question_sha256": "08b4a1296a4f59ed85ca995a41bda77c18112d1d0491ad274df700ed57732c63",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-6ecdcc27f93e4ee9f693",
+      "level": "Level 4",
+      "question_sha256": "6ecdcc27f93e4ee9f6933a65529785c76d2c7354492d1ff2d41dc808f4fb2c79",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-7bbf63678d42fbc1be81",
+      "level": "Level 1",
+      "question_sha256": "7bbf63678d42fbc1be8127e6f92c03066def0ac85d4811433730417081f97320",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-5ca65b6e7995a66dabc9",
+      "level": "Level 1",
+      "question_sha256": "5ca65b6e7995a66dabc92a22ccb9b41511a3bd299ebe2fe9a19da09301d22d91",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-9ee962cc6399a2a28131",
+      "level": "Level 4",
+      "question_sha256": "9ee962cc6399a2a281312f4a8f6f512a72fbaf3f7c6c007abe169c9f5620014d",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-fa1521940def050d9e1e",
+      "level": "Level 4",
+      "question_sha256": "fa1521940def050d9e1ed3e4ceb936f887605429b5842e7f9a42b0281703c7ba",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-3a7a1416b78b4e297ea2",
+      "level": "Level 2",
+      "question_sha256": "3a7a1416b78b4e297ea254d90a91537b61ada81c102c0c90b298d9a4b66ef1f5",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-2d046e8e308e500e7913",
+      "level": "Level 4",
+      "question_sha256": "2d046e8e308e500e7913142353342c3a77b487597c17a09dc54da4c24c1118b2",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-101d880a3f3937471290",
+      "level": "Level 1",
+      "question_sha256": "101d880a3f393747129067e796f2c024a9adef5c1fecb0048610ff0d562acf4a",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-c4d8366c61570b96aba0",
+      "level": "Level 3",
+      "question_sha256": "c4d8366c61570b96aba058ad254665e92d8b714dab7c30deccd0cffa3db2f822",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-7407ddf4a42c7680885d",
+      "level": "Level 4",
+      "question_sha256": "7407ddf4a42c7680885dfed9e52d8723a0324512289a260a44aa243ab42a372b",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-b6f7e10a2edc8bf9ec7d",
+      "level": "Level 3",
+      "question_sha256": "b6f7e10a2edc8bf9ec7d6e7e4a373844a0703274103f5c956e31178683f5af52",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-5665862e2bf6397b7b0f",
+      "level": "Level 5",
+      "question_sha256": "5665862e2bf6397b7b0f57fe4198a6f32dfe9fecbdc10b1909bb70d4f26d0046",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-4b5e1ee07d3520af4a53",
+      "level": "Level 5",
+      "question_sha256": "4b5e1ee07d3520af4a53812e2c8b3275cfcbed7c2b45865e1a2de7d347dbdb43",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-f75f60a4ace2e5af2a3a",
+      "level": "Level 5",
+      "question_sha256": "f75f60a4ace2e5af2a3a9cf93294c06d1f5cec2b48c1ede6c59089e7962f4756",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-9d34eddeb101e72c0064",
+      "level": "Level 2",
+      "question_sha256": "9d34eddeb101e72c00641fb9780dfcb5942085e06a3d5dc6275bf5c7c3782744",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-3297ed0077b32ad2d71f",
+      "level": "Level 5",
+      "question_sha256": "3297ed0077b32ad2d71f7c983cde4119c6b937276d21d95505cebdae294f01e9",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-b2e7498b58c08f44b80a",
+      "level": "Level 3",
+      "question_sha256": "b2e7498b58c08f44b80ab5c1848206c6c1493a195640ec66552696ce04cd9c32",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-dd4a6275f88ac8ff4961",
+      "level": "Level 1",
+      "question_sha256": "dd4a6275f88ac8ff4961073730f0c13b29e6f96ce0160c05df6b9de774c1e6d3",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-ae105dc5e6ced33dadfc",
+      "level": "Level 2",
+      "question_sha256": "ae105dc5e6ced33dadfca21680398b6bded52b31ae994774acd5b4c8d56e6950",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-1eba50d280b6340272da",
+      "level": "Level 3",
+      "question_sha256": "1eba50d280b6340272da7be0567c1b0765920d5241f65cd080ceef4049684641",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-f4e513b7eefed9a72e1c",
+      "level": "Level 5",
+      "question_sha256": "f4e513b7eefed9a72e1cef57bf6dfde1de41e287e9cd3c5cbcd092290dfae189",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-1d98d8f4d72834b3e35b",
+      "level": "Level 4",
+      "question_sha256": "1d98d8f4d72834b3e35bbff2ed9c54084a48f0e6416655cc34de6f47aa4bd4d3",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-64e6b1b0e88664ebe5f4",
+      "level": "Level 1",
+      "question_sha256": "64e6b1b0e88664ebe5f4dedf345ca33fbeb3c8ebf5fbfc8026e44a661a4744e0",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-e3c5c59641dcd3831bf9",
+      "level": "Level 3",
+      "question_sha256": "e3c5c59641dcd3831bf942ef3bd2d8e853fc7740357617f216a3894158f72dfc",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-1ed78df2ee7dc54528fe",
+      "level": "Level 3",
+      "question_sha256": "1ed78df2ee7dc54528fe0f8b5ac639f67614a93931f5e18e41b770043bd6ae2e",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-6f6a4390884e7dd13fbd",
+      "level": "Level 3",
+      "question_sha256": "6f6a4390884e7dd13fbd7d7011fb4b097ba57371381373565f1fdada5f62f0cb",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-469985d762c49a765a4b",
+      "level": "Level 3",
+      "question_sha256": "469985d762c49a765a4b72795b6ddd11693de8d7aa27808eacf646e9024ed9a7",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-d2656d7451979613f72b",
+      "level": "Level 5",
+      "question_sha256": "d2656d7451979613f72bd208d7a165df10b65ee2bc30126bf4cc0c0de198f9ed",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-d4b13c1b2b523ce09f6e",
+      "level": "Level 3",
+      "question_sha256": "d4b13c1b2b523ce09f6e23a004f63ed15c266e98cd5c6d404b970480b8d820ac",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-79c5bfb4dec42ef52799",
+      "level": "Level 4",
+      "question_sha256": "79c5bfb4dec42ef527997d933a06ad14392aaf4f677fce97c322fbdd9f12e069",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-669471052e5d965f56c4",
+      "level": "Level 5",
+      "question_sha256": "669471052e5d965f56c4c546f20f206bcdb9138447ee873ecdb4bbf02afccc72",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-0fd4343d806001467dab",
+      "level": "Level 4",
+      "question_sha256": "0fd4343d806001467dabe53ae94cbdb32aed31bbbf45073423e6f410b353f04d",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-bc217473d4974ee97a19",
+      "level": "Level 3",
+      "question_sha256": "bc217473d4974ee97a196ed2a86c4a19f64f4ba8966d65580982aa812c4c88f0",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-f385d33e99854b0a7e3a",
+      "level": "Level 3",
+      "question_sha256": "f385d33e99854b0a7e3aae7aab4926a01ff498901d6bce34041eeebbda4508ee",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-770c7007954f8e3029a2",
+      "level": "Level 3",
+      "question_sha256": "770c7007954f8e3029a29a45420de38ca85cf5da942fdc80158dadca5b7ac6d1",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-1025efb0b293672c38b1",
+      "level": "Level 2",
+      "question_sha256": "1025efb0b293672c38b1e7f050c6dc37d1f97be795dff91de68672429b43ad21",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-af0eb3eb95a26bc19374",
+      "level": "Level 1",
+      "question_sha256": "af0eb3eb95a26bc1937459538abeee9ce6e1149db6e1156beb1f16b8ce305522",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-dbad1550790105930c94",
+      "level": "Level 5",
+      "question_sha256": "dbad1550790105930c9475ed571f8c6d461440f7afc13cf7e160c4adfcc49318",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-1b33a20955bd885df4f3",
+      "level": "Level 2",
+      "question_sha256": "1b33a20955bd885df4f3d6bc638ed61c2d18d54b135a7baa6b91418c29229144",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-4af1fb34e194a7678be7",
+      "level": "Level 3",
+      "question_sha256": "4af1fb34e194a7678be7e55e38bd622e34a7263af6bdc773455e483308385e56",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-692f3529cce5981b4720",
+      "level": "Level 4",
+      "question_sha256": "692f3529cce5981b4720cde0622c94f97e49ce522d007851f7d9d0d77b654914",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-ee1fb516adbf65069818",
+      "level": "Level 4",
+      "question_sha256": "ee1fb516adbf650698182c14b0fab028edf1685d280cf49650499be65b176f7a",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-839df79baa57817870a3",
+      "level": "Level 3",
+      "question_sha256": "839df79baa57817870a3f129e08e8f79caa7f8d69732561b03b67a865a10aebe",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-256f27e15b2e39628ee2",
+      "level": "Level 5",
+      "question_sha256": "256f27e15b2e39628ee2aed52087530da2fa7d9a8152589ab458843961a063ed",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-578207673a34d148ac71",
+      "level": "Level 2",
+      "question_sha256": "578207673a34d148ac710230d62a95426eef5ae3af13354f3e49a9b38517e92a",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-df445f92f537ebe8d32e",
+      "level": "Level 1",
+      "question_sha256": "df445f92f537ebe8d32ef5522a0de2c9e1df0fa5186f11ae3048f25557f13fe9",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-8bd7caf54313a3b1b034",
+      "level": "Level 3",
+      "question_sha256": "8bd7caf54313a3b1b03495cd3253128ebb14748a2baf9d7287b630f1d1f4a92b",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-f1d7eeb5e30cc891c121",
+      "level": "Level 4",
+      "question_sha256": "f1d7eeb5e30cc891c12165caaa60971354eeee06a221629dbb5fe0ea848c466a",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-eb2990f9fde13c44012d",
+      "level": "Level 3",
+      "question_sha256": "eb2990f9fde13c44012d23d2125438071b567da0635b53d35d4976ad2b270264",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-f21767ce65a39d2ed687",
+      "level": "Level 2",
+      "question_sha256": "f21767ce65a39d2ed6878a68e68d679fbe6549f2806dc5d7a161556b26912ac2",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-1555d8276c12f036d550",
+      "level": "Level 5",
+      "question_sha256": "1555d8276c12f036d55022997a616416c5fbf49ad51219bb4cae5f2314dfe7d4",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-511a1159405e37b5eeed",
+      "level": "Level 3",
+      "question_sha256": "511a1159405e37b5eeed6b4a8c011c5b0b5c3d1c03526091bb8e4d629421e572",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-66f536283315fbe4f192",
+      "level": "Level 3",
+      "question_sha256": "66f536283315fbe4f192b89d006e86150f46202287a299c9dbd2c7c50b44b50f",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-69a2cb8abdcc6c23f00d",
+      "level": "Level 5",
+      "question_sha256": "69a2cb8abdcc6c23f00d19b61b3d11530a60b8b0199984d487eeaecce8a0cc7c",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-075600c2f398f6dbbc26",
+      "level": "Level 2",
+      "question_sha256": "075600c2f398f6dbbc26f8a0fceb46ed9cfd4c2b63424efb5f2f879858faf19b",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-099019b4ab29c053dce2",
+      "level": "Level 2",
+      "question_sha256": "099019b4ab29c053dce203630d81c44cc1aac8c0be1a8dd2099103161180f231",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-a9c9a7ece6d52447f724",
+      "level": "Level 2",
+      "question_sha256": "a9c9a7ece6d52447f724fb60b3459e09809dbd954804109fce6a0ba55b785908",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-de922fcdbabfe0b929ff",
+      "level": "Level 5",
+      "question_sha256": "de922fcdbabfe0b929ffb5dc204bfef6236e2d6c18358606a330bb341f8cd9be",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-e7454c5932f14f717740",
+      "level": "Level 4",
+      "question_sha256": "e7454c5932f14f717740b3ed35f1aad1138ccb7d48a235a59e5e316b3e9ec320",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-48069154c0395f2925ce",
+      "level": "Level 3",
+      "question_sha256": "48069154c0395f2925ced0d034480dc51fa34158a8809cacea24958217390199",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-1e032d14712586dca693",
+      "level": "Level 3",
+      "question_sha256": "1e032d14712586dca693a21042688b99d4dd07bae35cf7d390d345ee22c6871e",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-1cf51d6d2d95ded9db24",
+      "level": "Level 1",
+      "question_sha256": "1cf51d6d2d95ded9db24b1dd33ee3fd621df6ef61ff86cdc8a63d1a7bb821f35",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-00dae79b7e58fae25cba",
+      "level": "Level 2",
+      "question_sha256": "00dae79b7e58fae25cba87277482c0168256070cd698a7b26e13f381f27fc200",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-edefed05effeb02b5aa8",
+      "level": "Level 3",
+      "question_sha256": "edefed05effeb02b5aa8ba88ddd56059d957b3a61def875e1ee8697af2d97711",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-6f43f1ccd1361dc7fb9a",
+      "level": "Level 5",
+      "question_sha256": "6f43f1ccd1361dc7fb9af641dba1ac8b2db005c8660db3c8bb9626ee68a02dfe",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-4ab41f367c4ebb4257b8",
+      "level": "Level 4",
+      "question_sha256": "4ab41f367c4ebb4257b850bbbe24b64e1df40ee5912f409adcfbc423d637be67",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-ff9c3fd8f84285b312fc",
+      "level": "Level 4",
+      "question_sha256": "ff9c3fd8f84285b312fcc1b786e4d1bf297f0104175ef720a2064d8bfd19f35b",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-1bfcc073b719b436dba9",
+      "level": "Level 3",
+      "question_sha256": "1bfcc073b719b436dba9c8fcde22a457cb06ec21bca86399e13a54a69a7a2667",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-094a4f9de148c92a2943",
+      "level": "Level 3",
+      "question_sha256": "094a4f9de148c92a29438045612ed2dceaf10a7df84cf8471a9c8fead47e5a50",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-74594cc5b088ed6bb877",
+      "level": "Level 4",
+      "question_sha256": "74594cc5b088ed6bb87782e14204851acd80c1dc988cefb3832b0af46f8ff6f6",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-f8ea03f9cdb982b7e282",
+      "level": "Level 1",
+      "question_sha256": "f8ea03f9cdb982b7e2821e97d7bd496cbddb5c6bb349cbdbe31ea420e7a70620",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-ead1a265a732f0073dfc",
+      "level": "Level 5",
+      "question_sha256": "ead1a265a732f0073dfcc4b90735c488f3073113983802d961b89b67b6c792f9",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-85281a4dfca5bbba8f52",
+      "level": "Level 4",
+      "question_sha256": "85281a4dfca5bbba8f528457241f78cbe906f9ccbc399e1b7245da54dfb43a0a",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-2c3d05e9f4e4c831b9fa",
+      "level": "Level 4",
+      "question_sha256": "2c3d05e9f4e4c831b9fa7c96aa625e71e38dd070952b78c9d15eb96433876c00",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-8b7cd41b9d94eaf1e94f",
+      "level": "Level 3",
+      "question_sha256": "8b7cd41b9d94eaf1e94f0bec722cc67cd9362dd74e567f2085a21256bb15ca9e",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-1cb96452af30bba6b620",
+      "level": "Level 5",
+      "question_sha256": "1cb96452af30bba6b62097c330605c96eb9269241db89f116189ed5e42399513",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-54b7907d70665ed24d97",
+      "level": "Level 3",
+      "question_sha256": "54b7907d70665ed24d97ab4ab1fbfd717c1ad25426f145f2ef3acc97e4a7cc32",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-df3b2e0b90c25c77dcc5",
+      "level": "Level 5",
+      "question_sha256": "df3b2e0b90c25c77dcc5c192dca1a9ca88ee25f238d28c33b9d8723d86aa8563",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-bf2dfebe499c160ed8c6",
+      "level": "Level 4",
+      "question_sha256": "bf2dfebe499c160ed8c6ba35006c37e91808f48aa04956803fa5f8b2ec3ff631",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-9da6337eb5ae193559d4",
+      "level": "Level 4",
+      "question_sha256": "9da6337eb5ae193559d48c3db3fee29b17fc7b2e423030edb270b4ed15b279ed",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-7cdf9573d667f20c37d3",
+      "level": "Level 5",
+      "question_sha256": "7cdf9573d667f20c37d35e1c0f6e7048f2ec424f71ec3e7006e5417883aefca0",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-7379f90047859323b908",
+      "level": "Level 2",
+      "question_sha256": "7379f90047859323b908635eabe9ca593d4674c81db2d5181ec7a921e3b91f1e",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-7f5a20a110bd017e6f74",
+      "level": "Level 5",
+      "question_sha256": "7f5a20a110bd017e6f74b3db6d4142ef14422d1ec2a71ce28aedbbcad687f7b7",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-3ff924444201f1ef4f3d",
+      "level": "Level 5",
+      "question_sha256": "3ff924444201f1ef4f3d9c65dc5dd72fd4c36f70a37684b961ed08f32199cca8",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-15cee76f2b07bdcbe036",
+      "level": "Level 3",
+      "question_sha256": "15cee76f2b07bdcbe036508cf80546137b973079e34d766777b62c701c0284de",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-0458558c74a2d38a0366",
+      "level": "Level 3",
+      "question_sha256": "0458558c74a2d38a03662240f9789e88361f2ef082aca6c9e4552090ecb58139",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-87b035ef484d689b8186",
+      "level": "Level 3",
+      "question_sha256": "87b035ef484d689b81863a9c8f4676152bb6e9e4aaf488a9524240ef9ec1c07a",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-071544c95d08daf10828",
+      "level": "Level 5",
+      "question_sha256": "071544c95d08daf108287434c55e6ed3098b82e013e520269392bdaf9642801e",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-658b533170c46269e8ee",
+      "level": "Level 2",
+      "question_sha256": "658b533170c46269e8ee097d86ba2cc4a6f25a70d55f95e0e03d82d199787172",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-1a60594c9cca5e95593c",
+      "level": "Level 3",
+      "question_sha256": "1a60594c9cca5e95593c6c0cd041e41bfca4816f4972fcf2ce526321cb1a1bc9",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-1673a46a98f99f8075fd",
+      "level": "Level 5",
+      "question_sha256": "1673a46a98f99f8075fd6a9b1ac2140ff5dff9f027a1ed95261e0a23ecfac61c",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-7985551c42f55fce89fe",
+      "level": "Level 5",
+      "question_sha256": "7985551c42f55fce89fe7f225044aefed7857d834c05b22e3160464b1b911638",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-b4fbab7233d58aa1be08",
+      "level": "Level 5",
+      "question_sha256": "b4fbab7233d58aa1be081d6a84386ba1572c088e1211dd68ad338c1d6c59ec6d",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-088a3e5444694766b61e",
+      "level": "Level 1",
+      "question_sha256": "088a3e5444694766b61ef17b1da19ff9038137d54cdacb0193f4f48e85de2fab",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-9150c5fc7485a9815fdd",
+      "level": "Level 3",
+      "question_sha256": "9150c5fc7485a9815fddcb1e2750b63bab0e80f85720d549396b6bf4a6b66d14",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-9976a710af725ba29316",
+      "level": "Level 1",
+      "question_sha256": "9976a710af725ba2931661d3c9a03e43c555ad9cda6ed82b7519ee5965c37209",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-311b36344af55481c10c",
+      "level": "Level 2",
+      "question_sha256": "311b36344af55481c10c6018834b48c092ffb02ce40778667640117022d30a09",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-e2e19db9aa54e811fdfa",
+      "level": "Level 2",
+      "question_sha256": "e2e19db9aa54e811fdfa1eceb9ca618317ec2c1e4ebf73a72921a2de32542995",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-5a78012f90b1dc9405a7",
+      "level": "Level 5",
+      "question_sha256": "5a78012f90b1dc9405a7369bc74668f9a9b92de37ebdb79d6794b26393bb43e7",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-d290d6a39e60bcffff41",
+      "level": "Level 1",
+      "question_sha256": "d290d6a39e60bcffff41e13839b08b1ff257da1e823abff43564af6d0ff5d622",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-3ba216e470431469c983",
+      "level": "Level 2",
+      "question_sha256": "3ba216e470431469c98351d9d51cb57e6a95ba631e9a47d1ade84837e941d859",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-85ca2da21c9937efeab4",
+      "level": "Level 5",
+      "question_sha256": "85ca2da21c9937efeab4684a06b2be70f870a543779fc2d3a15e67bbdfdd025b",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-21d352db63647012e3ac",
+      "level": "Level 5",
+      "question_sha256": "21d352db63647012e3ac42098c7242e45d0c4905d9b44becffc134fbf7d33c44",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-da2a3c94eb61636bb6fc",
+      "level": "Level 3",
+      "question_sha256": "da2a3c94eb61636bb6fcfa88f824797b04ff9aeb9441eaaf21c8cf02b4f9b76f",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-73ed0a35623019c0d8cb",
+      "level": "Level 3",
+      "question_sha256": "73ed0a35623019c0d8cb4ecf92ca4cf23b2097c896284b288d238373ef8f4a7c",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-966362e167c516d64faa",
+      "level": "Level 5",
+      "question_sha256": "966362e167c516d64faaed7e41ad72909ee529d58f3cf9c6d5d478d4fce9aa73",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-2c541a4c04310caa88b0",
+      "level": "Level 1",
+      "question_sha256": "2c541a4c04310caa88b0a8ebd83d73d6647a48e5c5413aa4344aacc755f4786d",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-e93fd42cdf0ccce4fe91",
+      "level": "Level 3",
+      "question_sha256": "e93fd42cdf0ccce4fe919200cff08afe634adca7f1e993ae42f59531a5f3d4bb",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-099672bfe66102f055e2",
+      "level": "Level 2",
+      "question_sha256": "099672bfe66102f055e2d5cb9a4c6b89621d73f31e2087f36cbaf3cf58c8f59e",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-8ea7dfac53fda5470560",
+      "level": "Level 1",
+      "question_sha256": "8ea7dfac53fda547056016e5783f85a7cdf4d806c464049b9a6bef3a4c337561",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-559479d14709d4c7ecdd",
+      "level": "Level 3",
+      "question_sha256": "559479d14709d4c7ecdd1fbdca10e0801790bb58e7052bc8a9514c932d65b9e0",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-dada8a546ea7c96d5d20",
+      "level": "Level 2",
+      "question_sha256": "dada8a546ea7c96d5d20c608afba093fdd2e2f2f5ca9394cb3bb60c17d1cde18",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-c1e39aa47b4fd7fb707f",
+      "level": "Level 3",
+      "question_sha256": "c1e39aa47b4fd7fb707fe92109bb81bc3b1dd2764e40e31473ea72845b642d07",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-3a9de6b469f20578d79a",
+      "level": "Level 2",
+      "question_sha256": "3a9de6b469f20578d79ad931800ce36f3dc17c2067a74a8f4cbf4b0ffc61feec",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-db76ac2b5538a81bba02",
+      "level": "Level 5",
+      "question_sha256": "db76ac2b5538a81bba022b4d1f28e6f3ea7622ca4e014e37ff72aa4c65665148",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-f7ad1c9346177b9f97df",
+      "level": "Level 5",
+      "question_sha256": "f7ad1c9346177b9f97dfd879ab9541b6e80a40f1d3710d98fc27acb1c1ed5709",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-39946b35be4402ef18a0",
+      "level": "Level 5",
+      "question_sha256": "39946b35be4402ef18a0bd8216974ca66adda6df7fdcea18096d1c7e2e81cec1",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-0983414174e0d3268988",
+      "level": "Level 5",
+      "question_sha256": "0983414174e0d326898850bf5ebff4f17fb7a13285a5d7c607fa31fd3899c172",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-9f68a867a585e6515a06",
+      "level": "Level 4",
+      "question_sha256": "9f68a867a585e6515a066ac84b6f95b40b41af0cbb8642702259a67f875ac0db",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-3329276db66d43793864",
+      "level": "Level 5",
+      "question_sha256": "3329276db66d43793864914bf29bad8671b34199b169eb66d0dbd51aa671984f",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-735e0e0009fdf89570f6",
+      "level": "Level 5",
+      "question_sha256": "735e0e0009fdf89570f68984034b01feb235ab05f73652e969733b75941c0fdf",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-ca83b77b21f9b2bc4274",
+      "level": "Level 3",
+      "question_sha256": "ca83b77b21f9b2bc4274a467e1cc03c2315100930b83c6b52d0c108775a4b6a3",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-120df430ae7d1e555fbf",
+      "level": "Level 4",
+      "question_sha256": "120df430ae7d1e555fbf907a44c9df8b04f694f981e2cf257e59ba041612bac6",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-8b37ea6ee728c45c82c0",
+      "level": "Level 4",
+      "question_sha256": "8b37ea6ee728c45c82c0fcbafb9e6e1683da0fe1fd5ee0e1494f4217342eb65c",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-507de86412da20669866",
+      "level": "Level 1",
+      "question_sha256": "507de86412da2066986631afba022944bd17a1c261233ac2eb69ef07c39a69d8",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-9587d9d030223ec99223",
+      "level": "Level 3",
+      "question_sha256": "9587d9d030223ec99223b0780ed859b92f70177af2ce8cfcd9d63d1bd99f5002",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-c8e2c11814858c582fea",
+      "level": "Level 3",
+      "question_sha256": "c8e2c11814858c582feac788a62da0f05c9ed3f2c101991d377fddd0e1c91a87",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-f287738c284bf39e56f8",
+      "level": "Level 4",
+      "question_sha256": "f287738c284bf39e56f8b77cbc714282c61eec4426681cdcbd13c59a7de641d4",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-d72fb9da7c4e53bfde8d",
+      "level": "Level 3",
+      "question_sha256": "d72fb9da7c4e53bfde8d6e06a43b8a7ef8177090e1e759932b2c6ccbf4433766",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-3de80f85c7a498ed3c74",
+      "level": "Level 3",
+      "question_sha256": "3de80f85c7a498ed3c74dcc0a6d5fea71886bb62d7f19df002f60bd106adb247",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-59cd96a80cc83ee2c8bb",
+      "level": "Level 1",
+      "question_sha256": "59cd96a80cc83ee2c8bb6ea93c1cd641318ae8d149ee2c4933ab9ff62dea7670",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-175ebc33c133e66cc216",
+      "level": "Level 1",
+      "question_sha256": "175ebc33c133e66cc216b6ce93459b46fcbae6d7732b043a97202d4250538bd5",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-498111b98df074bd6422",
+      "level": "Level 2",
+      "question_sha256": "498111b98df074bd64228d7bb8e3406e23a88f2c60ad061e2b7fa40c23fa9967",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-a0e3983cefb7b27393a7",
+      "level": "Level 5",
+      "question_sha256": "a0e3983cefb7b27393a730f5afc8e27c10efa6c5410bf24f3b83688a117ff9f8",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-e09937229874096da56c",
+      "level": "Level 5",
+      "question_sha256": "e09937229874096da56c07811669a977172c1b3542595be19a53ca2ea5e1c7d6",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-f76e142c4c285ea429b0",
+      "level": "Level 2",
+      "question_sha256": "f76e142c4c285ea429b0b0b4c788e46aee0d3bc5565ba7c977f5b6510c82b6ee",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-6d47cb473b089884b905",
+      "level": "Level 3",
+      "question_sha256": "6d47cb473b089884b905e76c8f3b57acf1031c06d374591f9bd9a0b7039e3172",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-c1ed8045d56c5db70b5f",
+      "level": "Level 1",
+      "question_sha256": "c1ed8045d56c5db70b5f518cc82d7de256ca76cbea38c4f7203ba9a6e2272993",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-d52708b169c38a4976dc",
+      "level": "Level 1",
+      "question_sha256": "d52708b169c38a4976dc0ea9a321cf07b44e8de147ee72a01a5e1b29928be029",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-4d42f1259642673b711b",
+      "level": "Level 4",
+      "question_sha256": "4d42f1259642673b711b025f9b1c94b9822454242605d1bd7ed8462a88a50d2a",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-5193d18e4dcc5d15aed7",
+      "level": "Level 3",
+      "question_sha256": "5193d18e4dcc5d15aed777bf69b9c707d6449b8f7da3c4846eddad9db0ab64fa",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-90936e16f8df7ff7f16f",
+      "level": "Level 3",
+      "question_sha256": "90936e16f8df7ff7f16f339f27b0971e38274a5738b2a914dadde344d1f99182",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-f36d5ba3a9bd772d7a81",
+      "level": "Level 4",
+      "question_sha256": "f36d5ba3a9bd772d7a81ee993a35b0a8c260f46c011585c796175ceb694aa6b7",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-d40d3b3e2917d669dd63",
+      "level": "Level 3",
+      "question_sha256": "d40d3b3e2917d669dd6310952464a52387608dfd3fa13659a75b9d722e0f70bc",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-05e3471862795533cd9a",
+      "level": "Level 5",
+      "question_sha256": "05e3471862795533cd9ac17388ffe5a896b9689d2c2e02af61803700f51fe9ce",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-16f7c235248dea251f19",
+      "level": "Level 2",
+      "question_sha256": "16f7c235248dea251f19b52e4e1065fc5e597cc9c790d47070b1d4a554d4683a",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-99417f8358af44cd6d26",
+      "level": "Level 2",
+      "question_sha256": "99417f8358af44cd6d26e6aafe0b80e5e520343722906c6d4ed69264024c7d8c",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-1445b4b1e712ab948b12",
+      "level": "Level 3",
+      "question_sha256": "1445b4b1e712ab948b12145f8fc65f1e86fa96bd3f592078ff06a9272ab5df92",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-a4abd5cfcf1b1313e293",
+      "level": "Level 5",
+      "question_sha256": "a4abd5cfcf1b1313e29326638c4b75965d135f8fbc22ac69d15b64dd97776487",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-28b258f0f472f98cfa31",
+      "level": "Level 4",
+      "question_sha256": "28b258f0f472f98cfa3148e3a5ad712713376845a658ba940a9a5da1b8ef7ece",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-f1767bbba70f4b456f17",
+      "level": "Level 5",
+      "question_sha256": "f1767bbba70f4b456f17a6f8920ba729c8631d9c1ac002ad69b82f4737e2f2e4",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-5ebe9c83ba87afeb2190",
+      "level": "Level 2",
+      "question_sha256": "5ebe9c83ba87afeb2190c2227420b2f4e1256828b464fa7ece7efe5afab30a41",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-219ef37a4ee7950cff8d",
+      "level": "Level 1",
+      "question_sha256": "219ef37a4ee7950cff8d0f0467500a76be259e6d6e5228c99c31f27990e3e123",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-050c736b92a041ebac4e",
+      "level": "Level 5",
+      "question_sha256": "050c736b92a041ebac4e63b979728fb4a8dd234224a7bd72562fbdd573c2ecd8",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-d3c988720aceeef7aac1",
+      "level": "Level 4",
+      "question_sha256": "d3c988720aceeef7aac126d9201c0c39dc114ab708fd7dc43062a1a0595a05d5",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-5438a58eee9cb066ad3f",
+      "level": "Level 3",
+      "question_sha256": "5438a58eee9cb066ad3fc6feed8c5bbc60aca08f907772fdc6b8f74b505d4fcb",
+      "type": "Number Theory"
+    },
+    {
+      "item_id": "math-confirmation-42c620105b00a8b89009",
+      "level": "Level 2",
+      "question_sha256": "42c620105b00a8b89009c190285b5e4214a04580beddb27ead1f9e9caf05a8fe",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-eff82f5630903d069b5d",
+      "level": "Level 5",
+      "question_sha256": "eff82f5630903d069b5d78fd6bd862783ac0e14d95b24835a5a1a14190165010",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-25b5c0303a12bb351652",
+      "level": "Level 5",
+      "question_sha256": "25b5c0303a12bb3516523071d0f3e05f742c527455ffbfa657ea09a8b98d4ad0",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-20010d90cf74ad97c9af",
+      "level": "Level 4",
+      "question_sha256": "20010d90cf74ad97c9afebf5262c0aaec2c6ec4c72634d015485b03bfdb25d64",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-a20c9e691b5711422d2a",
+      "level": "Level 2",
+      "question_sha256": "a20c9e691b5711422d2a11ee15076a71f3234f9216e8bedfc942828df2a20e72",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-b4dbaeaff54b715a812f",
+      "level": "Level 2",
+      "question_sha256": "b4dbaeaff54b715a812f6c8837c9ad612180ae47d373a771b548f415de87354f",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-4b3169c42c9a44a68b02",
+      "level": "Level 3",
+      "question_sha256": "4b3169c42c9a44a68b029383ca1a117f2012f3848334fff3e7227389a92d3f1d",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-6e843cd84a12b0bd008c",
+      "level": "Level 5",
+      "question_sha256": "6e843cd84a12b0bd008c619f189f3ca2a52795cd0a9f967c383c52d7bc44829d",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-402966fed6e9b7df6688",
+      "level": "Level 3",
+      "question_sha256": "402966fed6e9b7df66885c8fa241e3d16f4e40aaaa99e6745cd65eaa86607e2a",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-af84f785de9215a721d1",
+      "level": "Level 3",
+      "question_sha256": "af84f785de9215a721d1a1fea3fb768bcb36a6b5656accef5ab521ca3ed423eb",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-61867006d1c54632773a",
+      "level": "Level 5",
+      "question_sha256": "61867006d1c54632773a6bb8af45828b08fbbc541c4b2f5e18e5310b9945c5a9",
+      "type": "Precalculus"
+    },
+    {
+      "item_id": "math-confirmation-37a24d5f5a1454531962",
+      "level": "Level 2",
+      "question_sha256": "37a24d5f5a14545319620392c0e448e114d731319f6181a39a4860c163727ce9",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-76d719f5dfc74d31f541",
+      "level": "Level 1",
+      "question_sha256": "76d719f5dfc74d31f54144e69a8702b722b29301b12dc2decaeb6566c01eb131",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-d5e5aea96628b1dd3194",
+      "level": "Level 4",
+      "question_sha256": "d5e5aea96628b1dd31941fa41247dab11fb341372e5517b801e4bedbcbd5b25d",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-99031a296f87a4f7ca60",
+      "level": "Level 4",
+      "question_sha256": "99031a296f87a4f7ca60b61255d3bac96aac5640e9631a008524780dfa0197fc",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-31aebda1e1506f59858c",
+      "level": "Level 3",
+      "question_sha256": "31aebda1e1506f59858cb350c535bff0f1122d719c7891ebf381f2c9b21b8067",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-9d17dc2c283f4db4f7f2",
+      "level": "Level 2",
+      "question_sha256": "9d17dc2c283f4db4f7f2b0d56605ab7eba5ea150ccaefdc3f0f410fd12957dd2",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-ab9bdacc2b8489141dff",
+      "level": "Level 1",
+      "question_sha256": "ab9bdacc2b8489141dffd7b90304dabd31dd110ca2e09471c4799c44f57249d3",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-1821a5328e7a2c7a90c5",
+      "level": "Level 1",
+      "question_sha256": "1821a5328e7a2c7a90c5eb58fa1ee922f60842afed03881a1d4533cae22d534e",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-e7b5cb9c2dfc09ca5239",
+      "level": "Level 3",
+      "question_sha256": "e7b5cb9c2dfc09ca52394a5e6837146958ad208752f567efbe0d4a596e85300b",
+      "type": "Counting & Probability"
+    },
+    {
+      "item_id": "math-confirmation-c7c5b4a8180e532d7ac2",
+      "level": "Level 5",
+      "question_sha256": "c7c5b4a8180e532d7ac2ae299f14c722bb90122b7a90432af131fb7a45803707",
+      "type": "Geometry"
+    },
+    {
+      "item_id": "math-confirmation-4ecb0afe23aebea3243a",
+      "level": "Level 3",
+      "question_sha256": "4ecb0afe23aebea3243a93a02af9527efc0b48b3361869efca1f958bf4185c1b",
+      "type": "Prealgebra"
+    },
+    {
+      "item_id": "math-confirmation-fcbf9d5f5ccd39466694",
+      "level": "Level 2",
+      "question_sha256": "fcbf9d5f5ccd3946669439af62a587528ec72769b89221c545424783d13e6571",
+      "type": "Algebra"
+    },
+    {
+      "item_id": "math-confirmation-b6e7bca355b8b4a66d30",
+      "level": "Level 5",
+      "question_sha256": "b6e7bca355b8b4a66d30593a08afd1082381ef3f875635a03d3ea6ea2654aca8",
+      "type": "Intermediate Algebra"
+    },
+    {
+      "item_id": "math-confirmation-61328f1a1525b663e660",
+      "level": "Level 2",
+      "question_sha256": "61328f1a1525b663e6604b97fcfe288346461a89d1ae1bdd288ae2908a416d8b",
+      "type": "Intermediate Algebra"
+    }
+  ],
+  "ordered_item_id_hash": "fcc6782404e68e7ac6e1ac1f5109f7e1c2635b84e294d50b1df093f15758ca50",
+  "protocol_path": "/root/murac-reviewer-v5-20260809/configs/experiment/reviewer_v5/confirmation_selection_v5.yaml",
+  "protocol_sha256": "3adddccab579e4fae15aee8bf69167c3cbf5d14c6d609a748cb655b3b9a2b040",
+  "selected_count": 200,
+  "selection_forbidden_inputs": [
+    "gold_answer",
+    "model_output",
+    "correctness",
+    "controller_score"
+  ],
+  "selection_inputs": [
+    "item_id",
+    "exact_question_hash"
+  ],
+  "selection_namespace": "murac/reviewer-v5/untouched-math-confirmation/2026-08-09",
+  "selection_rule": "ascending SHA-256(namespace + NUL + item_id)",
+  "status": "locked",
+  "stratum_counts": {
+    "Algebra|Level 1": 4,
+    "Algebra|Level 2": 11,
+    "Algebra|Level 3": 9,
+    "Algebra|Level 4": 7,
+    "Algebra|Level 5": 8,
+    "Counting & Probability|Level 1": 3,
+    "Counting & Probability|Level 2": 3,
+    "Counting & Probability|Level 3": 8,
+    "Counting & Probability|Level 4": 3,
+    "Counting & Probability|Level 5": 4,
+    "Geometry|Level 1": 4,
+    "Geometry|Level 2": 2,
+    "Geometry|Level 3": 10,
+    "Geometry|Level 4": 7,
+    "Geometry|Level 5": 4,
+    "Intermediate Algebra|Level 1": 3,
+    "Intermediate Algebra|Level 2": 6,
+    "Intermediate Algebra|Level 3": 6,
+    "Intermediate Algebra|Level 4": 7,
+    "Intermediate Algebra|Level 5": 12,
+    "Number Theory|Level 2": 2,
+    "Number Theory|Level 3": 3,
+    "Number Theory|Level 4": 2,
+    "Number Theory|Level 5": 7,
+    "Prealgebra|Level 1": 6,
+    "Prealgebra|Level 2": 5,
+    "Prealgebra|Level 3": 13,
+    "Prealgebra|Level 4": 4,
+    "Prealgebra|Level 5": 12,
+    "Precalculus|Level 1": 5,
+    "Precalculus|Level 2": 6,
+    "Precalculus|Level 3": 7,
+    "Precalculus|Level 4": 2,
+    "Precalculus|Level 5": 5
+  }
+}

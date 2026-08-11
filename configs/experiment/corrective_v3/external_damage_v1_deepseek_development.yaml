@@ -1,0 +1,26 @@
+run_id: murac-external-damage-v1-development-deepseek
+base_training_config: configs/experiment/corrective_v3/m3_controller_minimal_deepseek_llama_causal_v3.yaml
+base_evaluation_config: configs/experiment/corrective_v3/external_damage_v1_deepseek_base_replay.yaml
+variants:
+  # LEGACY CONFIGURATION ONLY: nested `bellman` overrides reproduce withdrawn
+  # historical runs; the primary v4 matrix uses `utility`.
+  - name: damage-full
+    purpose: Full MuRAC reference.
+  - name: damage-head-off
+    purpose: Remove auxiliary damage-head supervision while retaining the penalty.
+    training_overrides:
+      loss_weights:
+        damage: 0.0
+  - name: damage-penalty-off
+    purpose: Remove the decision-utility damage penalty while retaining damage supervision.
+    training_overrides:
+      bellman:
+        lambda_damage: 0.0
+  - name: damage-both-off
+    purpose: Remove both damage supervision and the decision-utility damage penalty.
+    training_overrides:
+      bellman:
+        lambda_damage: 0.0
+      loss_weights:
+        damage: 0.0
+output_dir: artifacts/external-damage-v1/development-deepseek

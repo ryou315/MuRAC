@@ -1,0 +1,91 @@
+\begin{table}[!tbp]
+\centering
+\caption{Horizon-adapted phenomenon and raw operating points from controllers trained on the same prospectively locked MATH-train development cohort. Qwen and DeepSeek denote Qwen3-8B and DeepSeek-R1-Distill-Llama-8B. Panel a reports controller-independent fixed-horizon model accuracy from the identical frozen MATH-500 trajectories under the accepted exact-checkpoint/carry-forward rule, and separates observed harmful continuation from damage-head predictability; AUPRC is the mean [minimum, maximum] over defined frozen controller-training seeds, with the number defined shown explicitly. Incidence and prevalence are point estimates; AUPRC brackets summarize optimizer-seed variation, while per-seed item-clustered intervals remain in the Supplement and compact reports. Panel b gives raw primary operating points as mean $\mathbin{\pm}$ sample SD across five seeds. Tokens follow the declared generated-output-token ledger. These are horizon-adapted estimands and are not pooled with the historical V5 zero-shot transfer estimates.}
+\label{tab:horizon-adapted-v6}
+\begingroup
+\setlength{\tabcolsep}{2.4pt}
+\small
+\textbf{a. Existence and predictability}\par\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Horizon & Full-budget acc. (\%) & Trajectory incidence (\%) & Adjacent-transition prevalence (\%) & Damage AUPRC \\
+\midrule
+Qwen & 1024 & $53.60$ & $7.30$ & $2.433$ & $0.059$ [$0.036$, $0.076$] ($n=5$) \\
+Qwen & 2048 & $61.30$ & $12.30$ & $3.231$ & $0.063$ [$0.060$, $0.066$] ($n=5$) \\
+Qwen & 4096 & $67.20$ & $16.10$ & $3.542$ & $0.059$ [$0.057$, $0.063$] ($n=5$) \\
+DeepSeek & 1024 & $47.30$ & $9.40$ & $3.394$ & $0.150$ [$0.135$, $0.160$] ($n=5$) \\
+DeepSeek & 2048 & $56.20$ & $11.70$ & $3.534$ & $0.117$ [$0.063$, $0.165$] ($n=5$) \\
+DeepSeek & 4096 & $61.20$ & $12.80$ & $3.470$ & $0.094$ [$0.075$, $0.123$] ($n=5$) \\
+\bottomrule
+\end{tabular}%
+}
+\par\medskip
+\textbf{b. Primary operating points}\par\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Horizon & Learned acc. (\%) & Learned tokens & Disabled acc. (\%) & Disabled tokens \\
+\midrule
+Qwen & 1024 & $23.40\mathbin{\pm}0.00$ & $133.6\mathbin{\pm}0.0$ & $26.26\mathbin{\pm}4.69$ & $187.6\mathbin{\pm}94.4$ \\
+Qwen & 2048 & $25.64\mathbin{\pm}3.44$ & $166.6\mathbin{\pm}48.4$ & $25.98\mathbin{\pm}3.64$ & $177.9\mathbin{\pm}69.6$ \\
+Qwen & 4096 & $29.80\mathbin{\pm}6.78$ & $259.2\mathbin{\pm}140.1$ & $28.44\mathbin{\pm}8.25$ & $240.9\mathbin{\pm}195.3$ \\
+DeepSeek & 1024 & $28.28\mathbin{\pm}1.88$ & $324.1\mathbin{\pm}20.2$ & $24.66\mathbin{\pm}8.87$ & $291.7\mathbin{\pm}130.1$ \\
+DeepSeek & 2048 & $34.04\mathbin{\pm}6.35$ & $403.3\mathbin{\pm}110.1$ & $27.42\mathbin{\pm}5.18$ & $315.5\mathbin{\pm}60.0$ \\
+DeepSeek & 4096 & $18.92\mathbin{\pm}5.01$ & $226.5\mathbin{\pm}47.7$ & $22.18\mathbin{\pm}7.38$ & $257.2\mathbin{\pm}83.0$ \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}
+
+\begin{table}[!tbp]
+\centering
+\caption{Horizon-adapted exact matched-frontier diagnostics. Panel d uses the rule-defined median matched-token target within the observed common overlap on exact observed curves with the strict caliper and reports the number of defined seeds. Panel e uses the corresponding rule-defined common-overlap matched-accuracy target and reports the generated-output-token contrast. Panel f reports in how many of the five training seeds each controller contributes at least one exact nondominated operating point. Brackets summarize optimizer-seed variation; per-seed item-clustered intervals are reported in the Supplement and compact reports. No interpolation or extrapolation is used.}
+\label{tab:horizon-adapted-v6-matched}
+\begingroup
+\setlength{\tabcolsep}{2.4pt}
+\small
+\textbf{d. Matched-token learned intervention}\par\smallskip
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model & Horizon & Target tokens & $\Delta$accuracy (pp) \\
+\midrule
+Qwen & 1024 & $581.3$ & $-1.46$ [$-2.30$, $-0.40$] ($n=5$) \\
+Qwen & 2048 & $1033.7$ & $+0.04$ [$-0.70$, $+0.90$] ($n=5$) \\
+Qwen & 4096 & $1592.0$ & $+0.20$ [$-2.30$, $+4.00$] ($n=5$) \\
+DeepSeek & 1024 & $506.8$ & $+0.50$ [$-3.90$, $+3.90$] ($n=5$) \\
+DeepSeek & 2048 & $741.7$ & $+0.28$ [$-0.20$, $+1.10$] ($n=5$) \\
+DeepSeek & 4096 & $1037.1$ & $-0.40$ [$-1.70$, $+0.70$] ($n=5$) \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textbf{e. Matched-accuracy learned intervention}\par\smallskip
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model & Horizon & Target accuracy & $\Delta$tokens \\
+\midrule
+Qwen & 1024 & $0.40$ & $+56.8$ [$-3.7$, $+107.9$] ($n=5$) \\
+Qwen & 2048 & $0.45$ & $+7.2$ [$-104.7$, $+56.8$] ($n=5$) \\
+Qwen & 4096 & $0.45$ & $-22.2$ [$-61.4$, $+23.1$] ($n=5$) \\
+DeepSeek & 1024 & $0.30$ & $-3.7$ [$-72.2$, $+52.3$] ($n=5$) \\
+DeepSeek & 2048 & $0.35$ & $-3.2$ [$-65.0$, $+28.9$] ($n=5$) \\
+DeepSeek & 4096 & $0.40$ & $+35.9$ [$-28.6$, $+121.5$] ($n=5$) \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textbf{f. Exact Pareto contribution}\par\smallskip
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Horizon & Learned seeds & Disabled seeds & Full-budget seeds \\
+\midrule
+Qwen & 1024 & 5/5 & 5/5 & 0/5 \\
+Qwen & 2048 & 5/5 & 5/5 & 0/5 \\
+Qwen & 4096 & 5/5 & 5/5 & 1/5 \\
+DeepSeek & 1024 & 5/5 & 5/5 & 0/5 \\
+DeepSeek & 2048 & 5/5 & 5/5 & 0/5 \\
+DeepSeek & 4096 & 5/5 & 5/5 & 1/5 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

@@ -1,0 +1,124 @@
+schema_version: 1
+experiment_id: murac-reviewer-v6-oracle-damage-positive-control
+frozen_before_outcomes: true
+scientific_question: >-
+  Does perfect retrospective information about the paper's exact adjacent
+  correct-to-incorrect harmful-continuation event provide independent stopping
+  value under the frozen checkpoint-control formulation?
+analysis_role: retrospective_clairvoyant_positive_control_not_deployable
+frozen_v5_commit: b57c5903ac7aac41c677551e25c575e6cdc4ee60
+accepted_seed_experiment_commit: e8fa44d0a5850b535a16f82df3f96c4076d5716d
+v5_result_root: /root/murac-reviewer-v5-results-20260809
+output_root: /root/murac-reviewer-v6-results-20260810/oracle-damage
+
+models:
+  - qwen3-8b
+  - deepseek-r1-distill-llama-8b
+controller_training_seeds: [20260804, 20260811, 20260818, 20260825, 20260901]
+cohorts:
+  math500:
+    source_family: margin-stability
+    expected_items_per_model: 500
+    expected_trajectories_per_model: 1000
+    label_family: frozen_math500
+  confirmation_corrected:
+    source_family: confirmation-replays-gold-corrected
+    expected_items_per_model: 200
+    expected_trajectories_per_model: 400
+    label_family: confirmation_corrected
+    disclosure: >-
+      Cohort membership, generated payloads, controller configurations and
+      margins were prospectively locked. Gold extraction, scoring and derived
+      transition annotations use the disclosed deterministic post-outcome
+      correction; no payload or controller decision was regenerated.
+
+methods:
+  primary:
+    - murac-full
+    - murac-damage-disabled
+    - murac-oracle-damage
+  supplemental:
+    - murac-learned-damage-plugin
+    - fixed-512
+
+oracle_definition:
+  base_controller: murac-damage-disabled
+  harmful_target: current_stop_correct_and_next_stop_incorrect
+  action_scope: adjacent_continue_only
+  allow_long: false
+  lambda_damage: 0.5
+  stop_score: disabled_action_value_stop
+  continue_score: disabled_action_value_continue_minus_lambda_damage_times_binary_oracle_target
+  terminal_rule: force_stop_when_no_valid_continuation
+  natural_termination_rule: never_create_a_future_label_or_action
+  excluded_oracle: realized_suffix_bellman_oracle
+
+learned_plugin_definition:
+  role: supplemental_mechanistic_bridge
+  base_controller: murac-damage-disabled
+  predictor: sigmoid_of_same_seed_murac_full_damage_short_logit
+  lambda_damage: 0.5
+  continue_score: disabled_action_value_continue_minus_lambda_damage_times_prediction
+  interpretation: >-
+    This isolates test-time integration of the learned adjacent-damage score;
+    it is not the separately trained murac-full controller and is not a new
+    development-selected deployment policy.
+
+operating_curve:
+  primary_construction: exact_deterministic_margin_enumeration
+  gap: stop_action_value_minus_maximum_valid_continuation_action_value
+  candidates: every_unique_finite_gap_and_nextafter_toward_positive_infinity
+  deduplicate_by: complete_trajectory_stop_index_signature
+  extrapolation: forbidden
+  interpolation: none
+  frozen_grid_for_sensitivity: [-1.0, -0.5, 0.0, 0.5, 1.0, 1.5]
+  frozen_primary_margins:
+    qwen3-8b: 0.0
+    deepseek-r1-distill-llama-8b: 0.5
+
+uncertainty:
+  paired_unit: item
+  decoder_seeds: nested_within_item
+  controller_training_seeds: analyzed_separately
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260804
+  confidence_level: 0.95
+  sparse_event_sensitivity: item_any_event_clopper_pearson
+  multiple_comparison_adjustment: holm_within_each_prespecified_metric_family
+
+required_metrics:
+  - accuracy
+  - mean_reasoning_tokens
+  - mean_finalization_tokens
+  - mean_total_tokens
+  - negative_flip_incident_rate
+  - positive_flip_capture_rate
+  - premature_stop_error_rate
+  - prevented_full_budget_damage_rate
+  - common_evaluation_utility
+
+required_exports:
+  - checkpoint_scores.jsonl
+  - operating_points.csv
+  - oracle_damage_report.json
+  - input_output_sha256.json
+
+fail_closed_invariants:
+  - full_and_disabled_inputs_have_identical_item_seed_checkpoint_keys
+  - checkpoint_label_matches_frozen_damage_short_definition
+  - continuation_penalty_applies_only_to_valid_adjacent_continue_actions
+  - lambda_damage_zero_exactly_reproduces_disabled_stop_indices
+  - oracle_stop_index_is_never_later_than_disabled_at_the_same_margin
+  - oracle_correctness_is_never_lower_than_disabled_at_the_same_margin
+  - no_question_answer_prompt_generation_text_token_ids_or_hidden_states_are_exported
+  - confirmation_uses_only_confirmation_corrected_labels
+  - every_output_records_input_and_protocol_hashes
+
+interpretation_boundaries:
+  - The oracle is retrospective and clairvoyant, not deployable.
+  - The oracle tests only the paper's adjacent harmful-continuation target.
+  - Full-versus-oracle differences do not identify prediction error alone because
+    murac-full and murac-damage-disabled were trained with different objectives.
+  - The learned plug-in is the narrower diagnostic bridge for prediction versus
+    score integration.
+  - GPQA is excluded because author-supplied historical compliance evidence is absent.

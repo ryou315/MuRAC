@@ -1,0 +1,9 @@
+run_id: murac-m2-oracle-pilot-qwen3-8b
+input_records: artifacts/m1/label-pilot-qwen3-8b/merged/m1_records.jsonl
+checkpoints: [128, 256, 512, 1024]
+lambda_cost_grid: [0.0, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 3.2]
+lambda_damage: 0.0
+controller_overhead_tokens: 0.0
+accuracy_noninferiority_margin: 0.005
+bootstrap_resamples: 2000
+output_dir: artifacts/m2/oracle-pilot-qwen3-8b

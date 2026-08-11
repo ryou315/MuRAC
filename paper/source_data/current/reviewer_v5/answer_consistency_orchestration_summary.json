@@ -1,0 +1,104 @@
+{
+  "answer_consistency_report": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/evaluation/answer_consistency_report.json",
+  "answer_consistency_report_sha256": "d04a9586301199faa2314520fc43d3a4b6d7b77f311b1eb0de626c90c7899c86",
+  "code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+  "completed_at_utc": "2026-08-09T15:10:46.170470+00:00",
+  "devices": [
+    "cuda:0",
+    "cuda:1",
+    "cuda:2",
+    "cuda:3",
+    "cuda:4"
+  ],
+  "executed_shards": 5,
+  "experiment_id": "murac-reviewer-v5-answer-consistency-near-native",
+  "implementation_fidelity": {
+    "deviations": [
+      "deterministic visible-punctuation boundaries replace NLTK Punkt sentence segmentation",
+      "replay uses already-sampled Qwen3-8B trajectories rather than the paper's model versions",
+      "the frozen matched prompt and 1024-token horizon replace the paper's prompt and longer horizon",
+      "offline prefix replay measures token outcomes but not native online serving latency"
+    ],
+    "equivalence_claim": false,
+    "matched": [
+      "cumulative sentence-like reasoning prefixes",
+      "greedy answer readout after closing the reasoning turn",
+      "three identical consecutive predicted answers as the stop signal",
+      "no ground-truth label used by the stopping decision",
+      "fallback to the last partial chain when convergence is not reached",
+      "all greedy answer-readout output tokens through the stopping decision are charged"
+    ]
+  },
+  "input_records": "/root/murac/artifacts/final/math500-qwen3-8b/merged/m1_records.jsonl",
+  "input_records_sha256": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada",
+  "manifest": "/root/murac-reviewer-v5-nearnative-v2-20260809/configs/experiment/reviewer_v5/answer_consistency_near_native_v5.yaml",
+  "manifest_sha256": "358fbdf135cb5392f0b5374c2d822e059e99182357340842fc2586c92b5c5233",
+  "method_status": "ok",
+  "published_method": {
+    "doi": "10.18653/v1/2025.emnlp-main.904",
+    "name": "Early Stopping via Answer Consistency",
+    "official_repository": "https://github.com/launchnlp/reasoning_earlystop",
+    "official_repository_commit": "0ff83811e409bc28cf2e06b5cd51ac4eac553f80",
+    "paper": "Answer Convergence as a Signal for Early Stopping in Reasoning",
+    "venue": "EMNLP 2025"
+  },
+  "results": [
+    {
+      "completed_at_utc": "2026-08-09T15:10:38.645968+00:00",
+      "device": "cuda:0",
+      "returncode": 0,
+      "started_at_utc": "2026-08-09T13:24:03.899820+00:00",
+      "stderr": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-0.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-0.stdout.log",
+      "unit": "sentence-recheckpoint-shard-0"
+    },
+    {
+      "completed_at_utc": "2026-08-09T15:07:30.622890+00:00",
+      "device": "cuda:1",
+      "returncode": 0,
+      "started_at_utc": "2026-08-09T13:24:03.900075+00:00",
+      "stderr": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-1.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-1.stdout.log",
+      "unit": "sentence-recheckpoint-shard-1"
+    },
+    {
+      "completed_at_utc": "2026-08-09T14:56:52.662623+00:00",
+      "device": "cuda:2",
+      "returncode": 0,
+      "started_at_utc": "2026-08-09T13:24:03.900324+00:00",
+      "stderr": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-2.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-2.stdout.log",
+      "unit": "sentence-recheckpoint-shard-2"
+    },
+    {
+      "completed_at_utc": "2026-08-09T15:03:35.409380+00:00",
+      "device": "cuda:3",
+      "returncode": 0,
+      "started_at_utc": "2026-08-09T13:24:03.900630+00:00",
+      "stderr": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-3.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-3.stdout.log",
+      "unit": "sentence-recheckpoint-shard-3"
+    },
+    {
+      "completed_at_utc": "2026-08-09T15:04:21.995269+00:00",
+      "device": "cuda:4",
+      "returncode": 0,
+      "started_at_utc": "2026-08-09T13:24:03.901086+00:00",
+      "stderr": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-4.stderr.log",
+      "stdout": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/orchestrator/logs/shard-4.stdout.log",
+      "unit": "sentence-recheckpoint-shard-4"
+    }
+  ],
+  "semantic_records": "/root/murac-reviewer-v5-results-20260809/answer-consistency-near-native-v2/semantic/merged/m1_records.jsonl",
+  "semantic_records_sha256": "35a8f881abc0e1f413b3cbee612b92a12a0395342e2ece55d9713b529b4c701d",
+  "skipped_shards": [],
+  "start_gate": {
+    "code_commit": "5a22b59ef643b3af9ef3cf06a40f665bbbfc3b8e",
+    "created_at_utc": "2026-08-09T05:00:48.978164+00:00",
+    "input_records_sha256": "cd144279e16bb24933366d12e21eefb796fa8efabe162680a4d24229060d3ada",
+    "manifest_sha256": "358fbdf135cb5392f0b5374c2d822e059e99182357340842fc2586c92b5c5233",
+    "status": "locked_before_near_native_outcomes"
+  },
+  "start_gate_sha256": "c9d166f350e2c08ce4d717e6477dbe1131a5c5f7dac6b8a787a9f1cf8b82a0b0",
+  "status": "ok"
+}
